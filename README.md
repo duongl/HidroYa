@@ -1,0 +1,70 @@
+# HidroYa
+
+Ứng dụng Next.js và TypeScript cho người học tiếng Nhật, Trung, Anh và Việt. Học thử không cần tài khoản. Giao diện dùng Montserrat từ BenLuc Review và font hệ thống cho chữ Nhật, Trung. Tệp giấy phép ở [public/Montserrat-OFL.txt](public/Montserrat-OFL.txt).
+
+## Chạy trên máy
+
+Dùng Node.js 24 và npm. Tại thư mục dự án, chạy `npm ci`, sau đó `npm run dev` và mở [localhost](http://localhost:3000). Khi phụ thuộc đã được cài, có thể bỏ qua bước đầu. Chạy `npm run build` rồi `npm start` để xem bản production.
+
+- Trong 26 nhóm học, mỗi nhóm có 3 mục từ, ví dụ, lời giải thích và bài tập 4 kỹ năng. Các nhóm IELTS, TOEIC là hướng luyện thi riêng. HSK 7–9 dùng chung một nhóm. Cấp độ do HidroYa gợi ý, chưa kiểm định từng từ theo danh mục thi.
+- Đổi ngôn ngữ bằng bộ chọn trên đầu trang. Chọn **Luyện phát âm** ngay trên trang chủ hoặc qua **Ôn luyện** để mở bảng âm, khẩu hình 3D hoặc 2D và video. Mục Từ vựng và mẫu câu ở N5 có đoạn hội thoại.
+- Khi chưa đăng nhập, tiến độ, sổ tay và giọng đọc được lưu trên trình duyệt. Sau đăng nhập các mục này dùng dữ liệu tài khoản riêng trên Supabase. Bản ghi của học viên chỉ phát trên thiết bị. Mic cần localhost hoặc HTTPS. Chọn nút loa cạnh Luyện tập kỹ năng để nghe thử OmniVoice.
+- Từ điển hiển thị dữ liệu bài học và liên kết tra thêm trên [Jisho](https://jisho.org/), [MDBG](https://www.mdbg.net/chinese/dictionary), [Cambridge](https://dictionary.cambridge.org/dictionary/english-vietnamese/) và [Wiktionary](https://vi.wiktionary.org/). Video, đề mẫu và từ điển ngoài cần mạng.
+- Bài tiếng Nhật tham khảo cấu trúc [日本語大好き 1 — 愛學日本語](https://www.books.com.tw/products/0010870267). Hiện mới có ảnh bìa và mô tả công khai. Các câu do HidroYa biên soạn. Khi có mục lục, đối chiếu lại trình tự và tên bài.
+- Nguồn luyện thi gồm [JLPT](https://samplequestions.jlpt.jp/e/index.cgi), [HSK](https://www.chinesetest.cn/), [IELTS](https://ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test), [TOEIC](https://www.ets.org/toeic/test-takers/prepare.html) và [đề mẫu tiếng Việt](https://vietnamesestudies.tdtu.edu.vn/danh-gia-nang-luc-tieng-viet/de-thi-mau).
+
+## Hiệu ứng theo ngôn ngữ
+
+Trang chủ có cánh anh đào rơi khi học tiếng Nhật, lá trúc khi học tiếng Trung, lá vàng khi học tiếng Anh và hoa mai xen hoa đào khi học tiếng Việt. Trong **Lộ trình học** và **Luyện phát âm**, mỗi ngôn ngữ có một cảnh chuyển động riêng gồm tàu Nhật, gia đình gấu trúc, xe buýt hai tầng London hoặc rồng bay.
+
+Dùng nút **Tạm dừng hiệu ứng** ở góc ảnh trang chủ hoặc cạnh nút đóng cửa sổ để dừng cảnh trang trí. Chọn **Bật hiệu ứng** để tiếp tục. Nếu thiết bị bật chế độ giảm chuyển động, cảnh bắt đầu ở trạng thái tĩnh. Các nút này không dừng âm thanh hay bài tập.
+
+## Luyện phát âm
+
+Chạm vào một ô để nghe và xem cách đặt môi, hàm, lưỡi. Dùng **Nghe chậm** để lặp lại. Có thể đổi cách xem ngay khi đang nghe mà vẫn giữ âm đã chọn. Trình duyệt ghi nhớ lựa chọn cho lần học sau.
+
+- **Mô hình 3D** có hai góc nhìn. Chọn **Cắt nghiêng** để quan sát lưỡi so với răng và vòm miệng, hoặc **Chính diện** để xem độ mở và độ tròn của môi.
+- **Nét vẽ 2D** hiển thị mặt cắt với lưỡi màu hồng. Các chấm xanh minh họa luồng hơi qua miệng hoặc mũi. Thử so sánh âm /b/ và /m/ trong tiếng Anh. Cả hai đều khép môi nhưng khi phát âm /m/, hơi đi qua mũi. Chọn **Ẩn chú thích** để nhìn rõ chuyển động, rồi **Hiện chú thích** để xem lại tên từng bộ phận. Trình duyệt thiếu WebGL 2 tự dùng chế độ này.
+
+Hai chế độ minh họa âm đang học, không đồng bộ từng âm tiết của cả bản ghi. Khi thiết bị bật chế độ giảm chuyển động, cả hai giữ tư thế đầu.
+
+- Tiếng Anh có 26 chữ hoa và thường. IPA dưới mỗi ô là tên chữ. Ví dụ, chữ A có tên /eɪ/, còn âm cần luyện trong *apple* là /æ/.
+- Tiếng Việt có [29 chữ cái](https://learningvietnamese.edu.vn/wp-content/uploads/2026/09/Tieng-Viet-123-Student-book-Demo.pdf#page=5), 11 tổ hợp chữ và 6 thanh. Chọn giọng Bắc, Trung hoặc Nam trước khi nghe. Mô hình dùng chung cho ba vùng.
+- Tiếng Trung dùng Pinyin với [21 thanh mẫu và 39 vận mẫu](https://www.tup.tsinghua.edu.cn/upload/books/yz/084825-01.pdf#page=19). Hai ký hiệu y và w ở cuối bảng thanh mẫu. Hai ô -i phân biệt âm trong zì và shì. Nhóm thanh điệu gồm bốn thanh chính và thanh nhẹ.
+- Tiếng Nhật có 46 chữ cơ bản trong mỗi bảng Hiragana và Katakana. Bản đọc phát cả âm tiết. Mô hình tập trung vào nguyên âm hoặc âm mũi ん / ン.
+
+## Dữ liệu và OmniVoice
+
+[Hướng dẫn dựng giọng](voice/README.md) mô tả các bước huấn luyện, điều chỉnh độ dài, cân âm lượng và kiểm tra. Dùng Node 24. Khi thay đổi danh sách bài, chạy `node voice/manifest.mjs`, tạo âm thanh còn thiếu, nghe duyệt bản đã cân âm theo hướng dẫn rồi chạy `node database/build.mjs`. Cập nhật cấu trúc trong trình tạo trước khi tạo lại `database/schema.sql`. Tệp này chứa cả các bảng lẫn dữ liệu học, dùng được cho dự án mới và dự án có bảng profiles ban đầu.
+
+API `/api/catalog` dùng PostgreSQL khi có DATABASE_URL và SQLite chỉ đọc khi chưa cấu hình. Nếu mất kết nối, giao diện có dữ liệu bài đóng gói dự phòng. Không lưu tài khoản trong SQLite. `/api/study` yêu cầu phiên đăng nhập và lưu tiến độ từng kỹ năng, số lần hoàn thành, từ đã lưu và lựa chọn giọng Việt. Không có dữ liệu mẫu của người dùng.
+
+## Kết nối riêng cho HidroYa
+
+1. Tạo tổ chức và dự án HidroYa ở [Supabase](https://supabase.com/dashboard/organizations). Trong SQL Editor của **dự án mới**, sao chép toàn bộ [database/schema.sql](database/schema.sql) và chạy. Đây là tệp cập nhật tích lũy. Mỗi thay đổi cơ sở dữ liệu phải được thêm vào chính tệp này và chạy lại được trên dữ liệu cũ.
+2. Sao chép `.env.example` thành `.env.local`. Điền `DATABASE_URL` bằng chuỗi PostgreSQL của pooler trong mục Connect. Dùng tài khoản chủ bảng trên server. Mã kết nối xác minh chứng thư TLS. Nếu cần, thêm CA PEM của dự án vào `DATABASE_CA` với các dấu xuống dòng dạng `\n`.
+3. Tạo hai giá trị độc lập cho `SESSION_SECRET` và `PROFILE_KEY`. Chạy lệnh dưới đây **hai lần** và lưu mỗi kết quả trong kho bí mật. Giữ bản sao an toàn của PROFILE_KEY vì thay khóa khi chưa chuyển dữ liệu sẽ khiến hồ sơ cũ không đọc được.
+4. Dùng [Google Cloud](https://console.cloud.google.com/auth/clients) tạo OAuth Client loại Web application cho HidroYa. Khai báo redirect URI là `http://localhost:3000/api/auth/google/callback` khi chạy tại máy và `https://TEN-MIEN/api/auth/google/callback` trên production. Điền `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` và `APP_ORIGIN` đúng giao thức, tên miền và cổng. APP_ORIGIN không bao gồm đường dẫn callback. Nếu ứng dụng Google ở trạng thái thử nghiệm, thêm tài khoản thử vào danh sách được phép.
+5. Khởi động lại ứng dụng. Đăng nhập, lưu hồ sơ thử với dữ liệu giả, tải lại và đăng xuất. Kiểm tra tài khoản thứ hai không thấy hồ sơ đầu. Kiểm tra lại thông báo quyền riêng tư, chính sách lưu giữ và xóa dữ liệu trước khi thu thập thông tin thật như căn cước.
+
+```powershell
+node -e "console.log(require('node:crypto').randomBytes(32).toString('hex'))"
+```
+
+HidroYa dùng Google OAuth trực tiếp, PKCE, xác minh ID token và cookie HttpOnly có hạn 7 ngày. Máy chủ truy cập PostgreSQL của Supabase bằng pg. Hồ sơ được mã hóa AES-256-GCM với mã chủ sở hữu làm dữ liệu xác thực. Bảng nằm ở schema riêng, bật RLS, thu hồi quyền client. Ảnh đại diện được thu nhỏ trước khi gửi. Không đưa khóa vào biến NEXT_PUBLIC, Git hoặc mã trình duyệt.
+
+## Phát hành
+
+Dùng GitHub Desktop để thêm kho cục bộ, sau đó Publish repository vào tài khoản duongl. Nên để kho riêng tư. Tại [Vercel](https://vercel.com/duongls-projects), nhập kho HidroYa, chọn Next.js, thư mục gốc và nhánh main. Có thể triển khai bản học thử trước, sau đó thêm các biến môi trường production, kiểm tra lại địa chỉ callback Google và triển khai lại. Dùng dự án và khóa riêng cho môi trường thử.
+
+## Kiểm tra
+
+```powershell
+npm run check
+node tests/content.mjs
+node tests/profile.mjs
+node tests/catalog.mjs
+npm run build
+```
+
+Khi máy chủ đang chạy, dùng `node tests/http.mjs http://localhost:3000`. Kiểm thử hồ sơ sử dụng bộ nhớ giả lập, không gọi Google hoặc truy vấn tài khoản Supabase thật.

@@ -1,0 +1,3086 @@
+{
+  "ja": [
+    {
+      "text": "今日はいい天気ですね。",
+      "spoken": "今日はいい天気ですね。",
+      "kind": "line",
+      "name": "ca85537997168fea"
+    },
+    {
+      "text": "桜",
+      "spoken": "さくら",
+      "kind": "word",
+      "name": "7d4ab2ee98981b14"
+    },
+    {
+      "text": "桜が咲きました。",
+      "spoken": "桜が咲きました。",
+      "kind": "line",
+      "name": "66664cbb869e477d"
+    },
+    {
+      "text": "学生",
+      "spoken": "がくせい",
+      "kind": "word",
+      "name": "34f22a62e4ee06c1"
+    },
+    {
+      "text": "私は学生です。",
+      "spoken": "私は学生です。",
+      "kind": "line",
+      "name": "749074ba9be6a4cb"
+    },
+    {
+      "text": "本",
+      "spoken": "ほん",
+      "kind": "word",
+      "name": "def6dc4c433afc1c"
+    },
+    {
+      "text": "本を読みます。",
+      "spoken": "本を読みます。",
+      "kind": "line",
+      "name": "85ad3c9061b418bc"
+    },
+    {
+      "text": "友達",
+      "spoken": "ともだち",
+      "kind": "word",
+      "name": "b8754522ba7956f7"
+    },
+    {
+      "text": "友達と駅で会います。",
+      "spoken": "友達と駅で会います。",
+      "kind": "line",
+      "name": "128d9357a0555e21"
+    },
+    {
+      "text": "準備",
+      "spoken": "じゅんび",
+      "kind": "word",
+      "name": "8493154b3fa3da72"
+    },
+    {
+      "text": "旅行の準備をしています。",
+      "spoken": "旅行の準備をしています。",
+      "kind": "line",
+      "name": "570b90e362cd00b0"
+    },
+    {
+      "text": "約束",
+      "spoken": "やくそく",
+      "kind": "word",
+      "name": "ff7f209a8fca5275"
+    },
+    {
+      "text": "約束を守ってください。",
+      "spoken": "約束を守ってください。",
+      "kind": "line",
+      "name": "9f42ecf461ce4eb1"
+    },
+    {
+      "text": "経験",
+      "spoken": "けいけん",
+      "kind": "word",
+      "name": "48e9e0956d2b3af5"
+    },
+    {
+      "text": "この経験を生かしたいです。",
+      "spoken": "この経験を生かしたいです。",
+      "kind": "line",
+      "name": "04f7892d5468cfca"
+    },
+    {
+      "text": "自然",
+      "spoken": "しぜん",
+      "kind": "word",
+      "name": "f8f43f0d13ad1b8b"
+    },
+    {
+      "text": "自然を大切にしましょう。",
+      "spoken": "自然を大切にしましょう。",
+      "kind": "line",
+      "name": "9388c7a96bc51770"
+    },
+    {
+      "text": "成長",
+      "spoken": "せいちょう",
+      "kind": "word",
+      "name": "d95ae6ee7ffff779"
+    },
+    {
+      "text": "失敗は成長につながる。",
+      "spoken": "失敗は成長につながる。",
+      "kind": "line",
+      "name": "e163a290d81f4b40"
+    },
+    {
+      "text": "柔軟",
+      "spoken": "じゅうなん",
+      "kind": "word",
+      "name": "f136b35d126431e6"
+    },
+    {
+      "text": "柔軟な対応が求められる。",
+      "spoken": "柔軟な対応が求められる。",
+      "kind": "line",
+      "name": "873942037d585841"
+    },
+    {
+      "text": "検討",
+      "spoken": "けんとう",
+      "kind": "word",
+      "name": "c71589bf4b2ed5d8"
+    },
+    {
+      "text": "提案を検討した上で決めます。",
+      "spoken": "提案を検討した上で決めます。",
+      "kind": "line",
+      "name": "02c5d2ce0299a11c"
+    },
+    {
+      "text": "貢献",
+      "spoken": "こうけん",
+      "kind": "word",
+      "name": "786e04bec31d82d1"
+    },
+    {
+      "text": "地域に貢献したい。",
+      "spoken": "地域に貢献したい。",
+      "kind": "line",
+      "name": "e422d8b9a11c317f"
+    },
+    {
+      "text": "洞察",
+      "spoken": "どうさつ",
+      "kind": "word",
+      "name": "f702ad2ad5649792"
+    },
+    {
+      "text": "鋭い洞察が解決の糸口になった。",
+      "spoken": "鋭い洞察が解決の糸口になった。",
+      "kind": "line",
+      "name": "3196e5551a90659a"
+    },
+    {
+      "text": "懸念",
+      "spoken": "けねん",
+      "kind": "word",
+      "name": "d0a80f961c37a7e1"
+    },
+    {
+      "text": "影響が懸念されている。",
+      "spoken": "影響が懸念されている。",
+      "kind": "line",
+      "name": "2d2b43d11301aea0"
+    },
+    {
+      "text": "妥協",
+      "spoken": "だきょう",
+      "kind": "word",
+      "name": "a2a5af0948bcb6e3"
+    },
+    {
+      "text": "品質に関しては妥協を許さない。",
+      "spoken": "品質に関しては妥協を許さない。",
+      "kind": "line",
+      "name": "1f77691d8c75dffa"
+    },
+    {
+      "text": "こんにちは。学生ですか。",
+      "spoken": "こんにちは。学生ですか。",
+      "kind": "line",
+      "name": "6b1574d9ff22d6ab"
+    },
+    {
+      "text": "はい、そうです。",
+      "spoken": "はい、そうです。",
+      "kind": "line",
+      "name": "afd1cb06ccad4813"
+    },
+    {
+      "text": "それは何の本ですか。",
+      "spoken": "それは何の本ですか。",
+      "kind": "line",
+      "name": "b2bba67a7c8c27c6"
+    },
+    {
+      "text": "日本語の本です。",
+      "spoken": "日本語の本です。",
+      "kind": "line",
+      "name": "c8314fa1ac5b6e94"
+    },
+    {
+      "text": "あ",
+      "spoken": "あ",
+      "kind": "kana",
+      "name": "6d928d7a5fb28835"
+    },
+    {
+      "text": "い",
+      "spoken": "い",
+      "kind": "kana",
+      "name": "de487bc979cd6f5d"
+    },
+    {
+      "text": "う",
+      "spoken": "う",
+      "kind": "kana",
+      "name": "7131aaeac3fe3742"
+    },
+    {
+      "text": "え",
+      "spoken": "え",
+      "kind": "kana",
+      "name": "4c9cefe8510a01a4"
+    },
+    {
+      "text": "お",
+      "spoken": "お",
+      "kind": "kana",
+      "name": "7ad4cf7291a945a9"
+    },
+    {
+      "text": "か",
+      "spoken": "か",
+      "kind": "kana",
+      "name": "8ae41e17003c84db"
+    },
+    {
+      "text": "き",
+      "spoken": "き",
+      "kind": "kana",
+      "name": "3fd6c4966246da89"
+    },
+    {
+      "text": "く",
+      "spoken": "く",
+      "kind": "kana",
+      "name": "dc625e070a127008"
+    },
+    {
+      "text": "け",
+      "spoken": "け",
+      "kind": "kana",
+      "name": "cb0fab956fc20f92"
+    },
+    {
+      "text": "こ",
+      "spoken": "こ",
+      "kind": "kana",
+      "name": "dd919b4b894e8888"
+    },
+    {
+      "text": "さ",
+      "spoken": "さ",
+      "kind": "kana",
+      "name": "8faf55ec47f8b258"
+    },
+    {
+      "text": "し",
+      "spoken": "し",
+      "kind": "kana",
+      "name": "f4f2ad4f5a391e18"
+    },
+    {
+      "text": "す",
+      "spoken": "す",
+      "kind": "kana",
+      "name": "ff17cb5f5daa512c"
+    },
+    {
+      "text": "せ",
+      "spoken": "せ",
+      "kind": "kana",
+      "name": "5be0baa469a84fec"
+    },
+    {
+      "text": "そ",
+      "spoken": "そ",
+      "kind": "kana",
+      "name": "d55c6495598d7756"
+    },
+    {
+      "text": "た",
+      "spoken": "た",
+      "kind": "kana",
+      "name": "7044b75cb4295aa6"
+    },
+    {
+      "text": "ち",
+      "spoken": "ち",
+      "kind": "kana",
+      "name": "aa809f63cd2ceac2"
+    },
+    {
+      "text": "つ",
+      "spoken": "つ",
+      "kind": "kana",
+      "name": "9f81c5d36ffb9daa"
+    },
+    {
+      "text": "て",
+      "spoken": "て",
+      "kind": "kana",
+      "name": "a80396b5801eb319"
+    },
+    {
+      "text": "と",
+      "spoken": "と",
+      "kind": "kana",
+      "name": "e9236ce3825ac448"
+    },
+    {
+      "text": "な",
+      "spoken": "な",
+      "kind": "kana",
+      "name": "8d1723e46fadd4dc"
+    },
+    {
+      "text": "に",
+      "spoken": "に",
+      "kind": "kana",
+      "name": "1356417e8c90febe"
+    },
+    {
+      "text": "ぬ",
+      "spoken": "ぬ",
+      "kind": "kana",
+      "name": "13a99316559d7671"
+    },
+    {
+      "text": "ね",
+      "spoken": "ね",
+      "kind": "kana",
+      "name": "9862071c86a8ae03"
+    },
+    {
+      "text": "の",
+      "spoken": "の",
+      "kind": "kana",
+      "name": "3e8dd8eafb6ddf0d"
+    },
+    {
+      "text": "は",
+      "spoken": "は",
+      "kind": "kana",
+      "name": "512c2cd4050ed00a"
+    },
+    {
+      "text": "ひ",
+      "spoken": "ひ",
+      "kind": "kana",
+      "name": "c804bf896037e87f"
+    },
+    {
+      "text": "ふ",
+      "spoken": "ふ",
+      "kind": "kana",
+      "name": "f867090745874325"
+    },
+    {
+      "text": "へ",
+      "spoken": "へ",
+      "kind": "kana",
+      "name": "c84e4586655dd2c8"
+    },
+    {
+      "text": "ほ",
+      "spoken": "ほ",
+      "kind": "kana",
+      "name": "3b141d1176131c51"
+    },
+    {
+      "text": "ま",
+      "spoken": "ま",
+      "kind": "kana",
+      "name": "37f4633216cc3d0e"
+    },
+    {
+      "text": "み",
+      "spoken": "み",
+      "kind": "kana",
+      "name": "7631f8ab1fc5fbe5"
+    },
+    {
+      "text": "む",
+      "spoken": "む",
+      "kind": "kana",
+      "name": "8306d6f19e4498c6"
+    },
+    {
+      "text": "め",
+      "spoken": "め",
+      "kind": "kana",
+      "name": "10a5227a1d23c69d"
+    },
+    {
+      "text": "も",
+      "spoken": "も",
+      "kind": "kana",
+      "name": "bb0d23e8bce38d27"
+    },
+    {
+      "text": "や",
+      "spoken": "や",
+      "kind": "kana",
+      "name": "13026c527e153567"
+    },
+    {
+      "text": "ゆ",
+      "spoken": "ゆ",
+      "kind": "kana",
+      "name": "c1f3d46f93812a55"
+    },
+    {
+      "text": "よ",
+      "spoken": "よ",
+      "kind": "kana",
+      "name": "73bab2ba1d9fbe9e"
+    },
+    {
+      "text": "ら",
+      "spoken": "ら",
+      "kind": "kana",
+      "name": "66097a0be12c4a92"
+    },
+    {
+      "text": "り",
+      "spoken": "り",
+      "kind": "kana",
+      "name": "fa45fba075d9bb41"
+    },
+    {
+      "text": "る",
+      "spoken": "る",
+      "kind": "kana",
+      "name": "678f3f415e09eee1"
+    },
+    {
+      "text": "れ",
+      "spoken": "れ",
+      "kind": "kana",
+      "name": "6eb2a2e02082ddeb"
+    },
+    {
+      "text": "ろ",
+      "spoken": "ろ",
+      "kind": "kana",
+      "name": "670603b11fbb14da"
+    },
+    {
+      "text": "わ",
+      "spoken": "わ",
+      "kind": "kana",
+      "name": "d15bc83576ebb682"
+    },
+    {
+      "text": "を",
+      "spoken": "お",
+      "kind": "kana",
+      "name": "7ad4cf7291a945a9"
+    },
+    {
+      "text": "ん",
+      "spoken": "ん",
+      "kind": "kana",
+      "name": "0602a598940e1b73"
+    }
+  ],
+  "zh": [
+    {
+      "text": "今天天气很好。",
+      "spoken": "今天天气很好。",
+      "kind": "line",
+      "name": "29acf5536bd8a228"
+    },
+    {
+      "text": "你好",
+      "spoken": "你好",
+      "kind": "word",
+      "name": "6f82d7c822c27557"
+    },
+    {
+      "text": "你好，我叫安。",
+      "spoken": "你好，我叫安。",
+      "kind": "line",
+      "name": "c72e65d80d57309c"
+    },
+    {
+      "text": "水",
+      "spoken": "水",
+      "kind": "word",
+      "name": "681dd3a7ec2f981c"
+    },
+    {
+      "text": "我想喝水。",
+      "spoken": "我想喝水。",
+      "kind": "line",
+      "name": "572e5c8811a57e30"
+    },
+    {
+      "text": "书",
+      "spoken": "书",
+      "kind": "word",
+      "name": "a8bffde98dc62ab1"
+    },
+    {
+      "text": "这是我的书。",
+      "spoken": "这是我的书。",
+      "kind": "line",
+      "name": "f5d67b635c654a52"
+    },
+    {
+      "text": "时间",
+      "spoken": "时间",
+      "kind": "word",
+      "name": "4e61315eff66000b"
+    },
+    {
+      "text": "你有时间吗？",
+      "spoken": "你有时间吗？",
+      "kind": "line",
+      "name": "5b8a93f3c759d119"
+    },
+    {
+      "text": "快乐",
+      "spoken": "快乐",
+      "kind": "word",
+      "name": "50d0cfb1d4a47e09"
+    },
+    {
+      "text": "祝你生日快乐！",
+      "spoken": "祝你生日快乐！",
+      "kind": "line",
+      "name": "177242ba9f59cd78"
+    },
+    {
+      "text": "帮助",
+      "spoken": "帮助",
+      "kind": "word",
+      "name": "009cbc210628e242"
+    },
+    {
+      "text": "谢谢你的帮助。",
+      "spoken": "谢谢你的帮助。",
+      "kind": "line",
+      "name": "e2207c0543a93e6d"
+    },
+    {
+      "text": "环境",
+      "spoken": "环境",
+      "kind": "word",
+      "name": "9d7f8f18f689fd76"
+    },
+    {
+      "text": "这里的环境很好。",
+      "spoken": "这里的环境很好。",
+      "kind": "line",
+      "name": "26201c4ef4e1b7b7"
+    },
+    {
+      "text": "选择",
+      "spoken": "选择",
+      "kind": "word",
+      "name": "c9ef8ad8cf5ef7f5"
+    },
+    {
+      "text": "这是我的选择。",
+      "spoken": "这是我的选择。",
+      "kind": "line",
+      "name": "13839acf58b7d042"
+    },
+    {
+      "text": "习惯",
+      "spoken": "习惯",
+      "kind": "word",
+      "name": "7899fce39c82d424"
+    },
+    {
+      "text": "我习惯早起。",
+      "spoken": "我习惯早起。",
+      "kind": "line",
+      "name": "4fb4fd30eec4096a"
+    },
+    {
+      "text": "坚持",
+      "spoken": "坚持",
+      "kind": "word",
+      "name": "de18298aaf3f77ce"
+    },
+    {
+      "text": "坚持练习就会进步。",
+      "spoken": "坚持练习就会进步。",
+      "kind": "line",
+      "name": "92725c8350b6a51f"
+    },
+    {
+      "text": "目标",
+      "spoken": "目标",
+      "kind": "word",
+      "name": "8124739bc8d51571"
+    },
+    {
+      "text": "我们有共同的目标。",
+      "spoken": "我们有共同的目标。",
+      "kind": "line",
+      "name": "6052d3eb4d936228"
+    },
+    {
+      "text": "影响",
+      "spoken": "影响",
+      "kind": "word",
+      "name": "8a87b78a6b509563"
+    },
+    {
+      "text": "天气影响了比赛。",
+      "spoken": "天气影响了比赛。",
+      "kind": "line",
+      "name": "5d2cb166232d57bf"
+    },
+    {
+      "text": "趋势",
+      "spoken": "趋势",
+      "kind": "word",
+      "name": "0cee39ada2fcfc3a"
+    },
+    {
+      "text": "这种趋势正在改变。",
+      "spoken": "这种趋势正在改变。",
+      "kind": "line",
+      "name": "fbb3f76123d3952d"
+    },
+    {
+      "text": "效率",
+      "spoken": "效率",
+      "kind": "word",
+      "name": "0fee3939a1ebbafb"
+    },
+    {
+      "text": "我们需要提高效率。",
+      "spoken": "我们需要提高效率。",
+      "kind": "line",
+      "name": "fc64f09892e49a13"
+    },
+    {
+      "text": "价值",
+      "spoken": "价值",
+      "kind": "word",
+      "name": "791cc51eaacb4c62"
+    },
+    {
+      "text": "这本书很有价值。",
+      "spoken": "这本书很有价值。",
+      "kind": "line",
+      "name": "eb1c8c7973276983"
+    },
+    {
+      "text": "谨慎",
+      "spoken": "谨慎",
+      "kind": "word",
+      "name": "d86d9b053b7ce01b"
+    },
+    {
+      "text": "做决定时要谨慎。",
+      "spoken": "做决定时要谨慎。",
+      "kind": "line",
+      "name": "ea0063c09997dc7a"
+    },
+    {
+      "text": "突破",
+      "spoken": "突破",
+      "kind": "word",
+      "name": "8415c9ea3e5e3d52"
+    },
+    {
+      "text": "研究取得了突破。",
+      "spoken": "研究取得了突破。",
+      "kind": "line",
+      "name": "b496fd0b434b18da"
+    },
+    {
+      "text": "协调",
+      "spoken": "协调",
+      "kind": "word",
+      "name": "cfec1baff82ad657"
+    },
+    {
+      "text": "她负责协调工作。",
+      "spoken": "她负责协调工作。",
+      "kind": "line",
+      "name": "c1d00ef0d6b24832"
+    },
+    {
+      "text": "斟酌",
+      "spoken": "斟酌",
+      "kind": "word",
+      "name": "ba8b4b3963f83c5a"
+    },
+    {
+      "text": "措辞还需反复斟酌。",
+      "spoken": "措辞还需反复斟酌。",
+      "kind": "line",
+      "name": "2749fd89d10e4409"
+    },
+    {
+      "text": "洞悉",
+      "spoken": "洞悉",
+      "kind": "word",
+      "name": "5e73fa266b7a919b"
+    },
+    {
+      "text": "他能够洞悉市场变化。",
+      "spoken": "他能够洞悉市场变化。",
+      "kind": "line",
+      "name": "da71f2d342ce5956"
+    },
+    {
+      "text": "权衡",
+      "spoken": "权衡",
+      "kind": "word",
+      "name": "2ea3527c8f5a888c"
+    },
+    {
+      "text": "权衡利弊后再做决定。",
+      "spoken": "权衡利弊后再做决定。",
+      "kind": "line",
+      "name": "5b15003ddf10aa9d"
+    },
+    {
+      "text": "ā",
+      "spoken": "啊",
+      "kind": "word",
+      "name": "9a6b1063383afe5d"
+    },
+    {
+      "text": "八",
+      "spoken": "八",
+      "kind": "alphabet",
+      "name": "9eef034da0d3583c"
+    },
+    {
+      "text": "爬",
+      "spoken": "爬",
+      "kind": "alphabet",
+      "name": "b04c2c7c7775ed57"
+    },
+    {
+      "text": "妈",
+      "spoken": "妈",
+      "kind": "alphabet",
+      "name": "3a801e588f4db2bd"
+    },
+    {
+      "text": "飞",
+      "spoken": "飞",
+      "kind": "alphabet",
+      "name": "61fcc2b0d333e5e2"
+    },
+    {
+      "text": "大",
+      "spoken": "大",
+      "kind": "alphabet",
+      "name": "17a86796cf1446fe"
+    },
+    {
+      "text": "他",
+      "spoken": "他",
+      "kind": "alphabet",
+      "name": "16e6501f6d94bcd2"
+    },
+    {
+      "text": "你",
+      "spoken": "你",
+      "kind": "alphabet",
+      "name": "cca1faf56a8a9790"
+    },
+    {
+      "text": "来",
+      "spoken": "来",
+      "kind": "alphabet",
+      "name": "6ffc4387dc760bd7"
+    },
+    {
+      "text": "歌",
+      "spoken": "歌",
+      "kind": "alphabet",
+      "name": "12d246ffdd22f78d"
+    },
+    {
+      "text": "口",
+      "spoken": "口",
+      "kind": "alphabet",
+      "name": "4a173d59bb8c4d5d"
+    },
+    {
+      "text": "好",
+      "spoken": "好",
+      "kind": "alphabet",
+      "name": "c0e8479621d0bebf"
+    },
+    {
+      "text": "鸡",
+      "spoken": "鸡",
+      "kind": "alphabet",
+      "name": "4880b5331aecd354"
+    },
+    {
+      "text": "七",
+      "spoken": "七",
+      "kind": "alphabet",
+      "name": "2cc81c65a7a24b42"
+    },
+    {
+      "text": "西",
+      "spoken": "西",
+      "kind": "alphabet",
+      "name": "0b51ea7623fb25c3"
+    },
+    {
+      "text": "中",
+      "spoken": "中",
+      "kind": "alphabet",
+      "name": "82b41c49731a1a55"
+    },
+    {
+      "text": "车",
+      "spoken": "车",
+      "kind": "alphabet",
+      "name": "7834e765483ea480"
+    },
+    {
+      "text": "日",
+      "spoken": "日",
+      "kind": "alphabet",
+      "name": "b0b8862aebb61e0b"
+    },
+    {
+      "text": "早",
+      "spoken": "早",
+      "kind": "alphabet",
+      "name": "0fc74709b9b1d075"
+    },
+    {
+      "text": "菜",
+      "spoken": "菜",
+      "kind": "alphabet",
+      "name": "59c51e73126b307f"
+    },
+    {
+      "text": "三",
+      "spoken": "三",
+      "kind": "alphabet",
+      "name": "bd121ec8b4318302"
+    },
+    {
+      "text": "一",
+      "spoken": "一",
+      "kind": "alphabet",
+      "name": "8e543476734684cf"
+    },
+    {
+      "text": "五",
+      "spoken": "五",
+      "kind": "alphabet",
+      "name": "2578253d6809c840"
+    },
+    {
+      "text": "啊",
+      "spoken": "啊",
+      "kind": "alphabet",
+      "name": "9a6b1063383afe5d"
+    },
+    {
+      "text": "波",
+      "spoken": "波",
+      "kind": "alphabet",
+      "name": "4b91e4bb9a465786"
+    },
+    {
+      "text": "米",
+      "spoken": "米",
+      "kind": "alphabet",
+      "name": "05826f3eaa1bdcdf"
+    },
+    {
+      "text": "鱼",
+      "spoken": "鱼",
+      "kind": "alphabet",
+      "name": "d29383fe540b8602"
+    },
+    {
+      "text": "爱",
+      "spoken": "爱",
+      "kind": "alphabet",
+      "name": "2dcc342878dc69a0"
+    },
+    {
+      "text": "杯",
+      "spoken": "杯",
+      "kind": "alphabet",
+      "name": "8c7172f93b465ac4"
+    },
+    {
+      "text": "安",
+      "spoken": "安",
+      "kind": "alphabet",
+      "name": "8cef9ba994ae6fab"
+    },
+    {
+      "text": "门",
+      "spoken": "门",
+      "kind": "alphabet",
+      "name": "26efd960504eaed7"
+    },
+    {
+      "text": "忙",
+      "spoken": "忙",
+      "kind": "alphabet",
+      "name": "7d25a465e10faf4f"
+    },
+    {
+      "text": "风",
+      "spoken": "风",
+      "kind": "alphabet",
+      "name": "3ac49347052ba3a8"
+    },
+    {
+      "text": "东",
+      "spoken": "东",
+      "kind": "alphabet",
+      "name": "4104d65370bb3905"
+    },
+    {
+      "text": "二",
+      "spoken": "二",
+      "kind": "alphabet",
+      "name": "d17c0f44a36bc9c7"
+    },
+    {
+      "text": "家",
+      "spoken": "家",
+      "kind": "alphabet",
+      "name": "42e9b1720b05ea40"
+    },
+    {
+      "text": "写",
+      "spoken": "写",
+      "kind": "alphabet",
+      "name": "bce21a79fca7fe80"
+    },
+    {
+      "text": "小",
+      "spoken": "小",
+      "kind": "alphabet",
+      "name": "2f75369cdf99d8ec"
+    },
+    {
+      "text": "六",
+      "spoken": "六",
+      "kind": "alphabet",
+      "name": "a5802072fa71df94"
+    },
+    {
+      "text": "天",
+      "spoken": "天",
+      "kind": "alphabet",
+      "name": "2218b2d0d31aeeaa"
+    },
+    {
+      "text": "心",
+      "spoken": "心",
+      "kind": "alphabet",
+      "name": "d4865082e095f848"
+    },
+    {
+      "text": "香",
+      "spoken": "香",
+      "kind": "alphabet",
+      "name": "570fd2ee670b1aa3"
+    },
+    {
+      "text": "星",
+      "spoken": "星",
+      "kind": "alphabet",
+      "name": "877f21d04376c3a3"
+    },
+    {
+      "text": "熊",
+      "spoken": "熊",
+      "kind": "alphabet",
+      "name": "a06f38cbc5ff5e31"
+    },
+    {
+      "text": "花",
+      "spoken": "花",
+      "kind": "alphabet",
+      "name": "a478b45054c3b913"
+    },
+    {
+      "text": "果",
+      "spoken": "果",
+      "kind": "alphabet",
+      "name": "77bffc1865fc3cbe"
+    },
+    {
+      "text": "快",
+      "spoken": "快",
+      "kind": "alphabet",
+      "name": "891936d4b7528e0c"
+    },
+    {
+      "text": "船",
+      "spoken": "船",
+      "kind": "alphabet",
+      "name": "b73ac05b0120ad52"
+    },
+    {
+      "text": "春",
+      "spoken": "春",
+      "kind": "alphabet",
+      "name": "0e09a4aa3b837caf"
+    },
+    {
+      "text": "光",
+      "spoken": "光",
+      "kind": "alphabet",
+      "name": "bc4f673dbd2c0558"
+    },
+    {
+      "text": "翁",
+      "spoken": "翁",
+      "kind": "alphabet",
+      "name": "bf15f72643cd3f2e"
+    },
+    {
+      "text": "月",
+      "spoken": "月",
+      "kind": "alphabet",
+      "name": "f4d691548212a5fa"
+    },
+    {
+      "text": "元",
+      "spoken": "元",
+      "kind": "alphabet",
+      "name": "737a13584e3d1011"
+    },
+    {
+      "text": "云",
+      "spoken": "云",
+      "kind": "alphabet",
+      "name": "6e68fdaa6b610396"
+    },
+    {
+      "text": "诶",
+      "spoken": "诶",
+      "kind": "alphabet",
+      "name": "f49030eec4ebcf5a"
+    },
+    {
+      "text": "字",
+      "spoken": "字",
+      "kind": "alphabet",
+      "name": "1eb9a087ee9a8f80"
+    },
+    {
+      "text": "是",
+      "spoken": "是",
+      "kind": "alphabet",
+      "name": "a5929d36aa7da3dc"
+    },
+    {
+      "text": "麻",
+      "spoken": "麻",
+      "kind": "alphabet",
+      "name": "0baec897eb0810fb"
+    },
+    {
+      "text": "马",
+      "spoken": "马",
+      "kind": "alphabet",
+      "name": "2f9de7f1dd3ca12f"
+    },
+    {
+      "text": "骂",
+      "spoken": "骂",
+      "kind": "alphabet",
+      "name": "c3e4a463d1b7755d"
+    },
+    {
+      "text": "好吗？",
+      "spoken": "好吗？",
+      "kind": "alphabet",
+      "name": "c5d4b327ce5c2e54"
+    }
+  ],
+  "en": [
+    {
+      "text": "It’s a beautiful day today.",
+      "spoken": "It’s a beautiful day today.",
+      "kind": "line",
+      "name": "de899ae06030f1be"
+    },
+    {
+      "text": "book",
+      "spoken": "book",
+      "kind": "word",
+      "name": "84e7cf5f844f0b62"
+    },
+    {
+      "text": "I read a book every day.",
+      "spoken": "I read a book every day.",
+      "kind": "line",
+      "name": "40a29d215e6277b5"
+    },
+    {
+      "text": "friend",
+      "spoken": "friend",
+      "kind": "word",
+      "name": "87f888b9db0ff019"
+    },
+    {
+      "text": "This is my friend.",
+      "spoken": "This is my friend.",
+      "kind": "line",
+      "name": "b34e2ce086175803"
+    },
+    {
+      "text": "cat",
+      "spoken": "cat",
+      "kind": "word",
+      "name": "048e56013661ab54"
+    },
+    {
+      "text": "The cat is asleep.",
+      "spoken": "The cat is asleep.",
+      "kind": "line",
+      "name": "8a638bd5de9fa2d3"
+    },
+    {
+      "text": "journey",
+      "spoken": "journey",
+      "kind": "word",
+      "name": "76a8288793ead0b1"
+    },
+    {
+      "text": "How was your journey?",
+      "spoken": "How was your journey?",
+      "kind": "line",
+      "name": "6f0fcca16358cd1d"
+    },
+    {
+      "text": "weather",
+      "spoken": "weather",
+      "kind": "word",
+      "name": "6d9b2f5b248996f0"
+    },
+    {
+      "text": "The weather is warm.",
+      "spoken": "The weather is warm.",
+      "kind": "line",
+      "name": "2fc0d478f36416da"
+    },
+    {
+      "text": "invite",
+      "spoken": "invite",
+      "kind": "word",
+      "name": "8b05b02283599908"
+    },
+    {
+      "text": "I will invite her to dinner.",
+      "spoken": "I will invite her to dinner.",
+      "kind": "line",
+      "name": "358300a2c688528b"
+    },
+    {
+      "text": "improve",
+      "spoken": "improve",
+      "kind": "word",
+      "name": "b09ed0334e55274f"
+    },
+    {
+      "text": "Practice improves fluency.",
+      "spoken": "Practice improves fluency.",
+      "kind": "line",
+      "name": "3fdc0c023fcf67be"
+    },
+    {
+      "text": "advice",
+      "spoken": "advice",
+      "kind": "word",
+      "name": "407f66ecfade985c"
+    },
+    {
+      "text": "I need some advice.",
+      "spoken": "I need some advice.",
+      "kind": "line",
+      "name": "86f75e2b048a1e7e"
+    },
+    {
+      "text": "achieve",
+      "spoken": "achieve",
+      "kind": "word",
+      "name": "9bbaee0f49a5c47f"
+    },
+    {
+      "text": "We achieved our goal.",
+      "spoken": "We achieved our goal.",
+      "kind": "line",
+      "name": "6cff4a872a8fd501"
+    },
+    {
+      "text": "evidence",
+      "spoken": "evidence",
+      "kind": "word",
+      "name": "7365ba0720a9d690"
+    },
+    {
+      "text": "The evidence supports this view.",
+      "spoken": "The evidence supports this view.",
+      "kind": "line",
+      "name": "66a21c78fa2215a6"
+    },
+    {
+      "text": "approach",
+      "spoken": "approach",
+      "kind": "word",
+      "name": "7b7e1b1cd70ed4ce"
+    },
+    {
+      "text": "We need a new approach.",
+      "spoken": "We need a new approach.",
+      "kind": "line",
+      "name": "48f70df39b5834a8"
+    },
+    {
+      "text": "reliable",
+      "spoken": "reliable",
+      "kind": "word",
+      "name": "95d88860406c6c6c"
+    },
+    {
+      "text": "Is this source reliable?",
+      "spoken": "Is this source reliable?",
+      "kind": "line",
+      "name": "2bd1b60bb8cef47e"
+    },
+    {
+      "text": "insight",
+      "spoken": "insight",
+      "kind": "word",
+      "name": "023d4cf48e8e4803"
+    },
+    {
+      "text": "The study offers insight into memory.",
+      "spoken": "The study offers insight into memory.",
+      "kind": "line",
+      "name": "037416c072fcea67"
+    },
+    {
+      "text": "sustain",
+      "spoken": "sustain",
+      "kind": "word",
+      "name": "7135972e00dbe1b4"
+    },
+    {
+      "text": "Can we sustain this growth?",
+      "spoken": "Can we sustain this growth?",
+      "kind": "line",
+      "name": "1465121ef57aced9"
+    },
+    {
+      "text": "ambiguous",
+      "spoken": "ambiguous",
+      "kind": "word",
+      "name": "fd1b0cd6c1555de0"
+    },
+    {
+      "text": "The wording was ambiguous.",
+      "spoken": "The wording was ambiguous.",
+      "kind": "line",
+      "name": "f8b241cc88499973"
+    },
+    {
+      "text": "nuance",
+      "spoken": "nuance",
+      "kind": "word",
+      "name": "76b385025b68c6f1"
+    },
+    {
+      "text": "The translation lost a subtle nuance.",
+      "spoken": "The translation lost a subtle nuance.",
+      "kind": "line",
+      "name": "b1d41846f1843f0b"
+    },
+    {
+      "text": "scrutiny",
+      "spoken": "scrutiny",
+      "kind": "word",
+      "name": "c6fe250b14321cd4"
+    },
+    {
+      "text": "The policy came under scrutiny.",
+      "spoken": "The policy came under scrutiny.",
+      "kind": "line",
+      "name": "5b811ed0cf17315e"
+    },
+    {
+      "text": "plausible",
+      "spoken": "plausible",
+      "kind": "word",
+      "name": "3e5de32769deddbe"
+    },
+    {
+      "text": "That is a plausible explanation.",
+      "spoken": "That is a plausible explanation.",
+      "kind": "line",
+      "name": "15ccc440506699d2"
+    },
+    {
+      "text": "fluctuate",
+      "spoken": "fluctuate",
+      "kind": "word",
+      "name": "e9679483baf81029"
+    },
+    {
+      "text": "Prices fluctuate throughout the year.",
+      "spoken": "Prices fluctuate throughout the year.",
+      "kind": "line",
+      "name": "7e409b10adc5fb51"
+    },
+    {
+      "text": "proportion",
+      "spoken": "proportion",
+      "kind": "word",
+      "name": "76b7e0a6040825aa"
+    },
+    {
+      "text": "A large proportion chose rail.",
+      "spoken": "A large proportion chose rail.",
+      "kind": "line",
+      "name": "1ed3534a5506e46d"
+    },
+    {
+      "text": "decline",
+      "spoken": "decline",
+      "kind": "word",
+      "name": "2a818affa6368f9d"
+    },
+    {
+      "text": "There was a steady decline in sales.",
+      "spoken": "There was a steady decline in sales.",
+      "kind": "line",
+      "name": "c3b1ca55f51373a3"
+    },
+    {
+      "text": "invoice",
+      "spoken": "invoice",
+      "kind": "word",
+      "name": "73aec200ccb4a102"
+    },
+    {
+      "text": "Please send the invoice by Friday.",
+      "spoken": "Please send the invoice by Friday.",
+      "kind": "line",
+      "name": "ed051a096d623fc1"
+    },
+    {
+      "text": "schedule",
+      "spoken": "schedule",
+      "kind": "word",
+      "name": "3f67de806b831932"
+    },
+    {
+      "text": "We are ahead of schedule.",
+      "spoken": "We are ahead of schedule.",
+      "kind": "line",
+      "name": "4b2bd646012dc21a"
+    },
+    {
+      "text": "refund",
+      "spoken": "refund",
+      "kind": "word",
+      "name": "9fbace45f8e1d72d"
+    },
+    {
+      "text": "You can request a refund.",
+      "spoken": "You can request a refund.",
+      "kind": "line",
+      "name": "27a554cb6951a847"
+    },
+    {
+      "text": "A, apple.",
+      "spoken": "A, apple.",
+      "kind": "alphabet",
+      "name": "9cf0d1ff8d514123"
+    },
+    {
+      "text": "B, book.",
+      "spoken": "B, book.",
+      "kind": "alphabet",
+      "name": "7e8442cd7fb20ce0"
+    },
+    {
+      "text": "C, cat.",
+      "spoken": "C, cat.",
+      "kind": "alphabet",
+      "name": "b87d5b6b9c86a2a4"
+    },
+    {
+      "text": "D, dog.",
+      "spoken": "D, dog.",
+      "kind": "alphabet",
+      "name": "c383796c83d962d1"
+    },
+    {
+      "text": "E, egg.",
+      "spoken": "E, egg.",
+      "kind": "alphabet",
+      "name": "3e4bd96878a05828"
+    },
+    {
+      "text": "F, fish.",
+      "spoken": "F, fish.",
+      "kind": "alphabet",
+      "name": "45d1ba94ae2e078e"
+    },
+    {
+      "text": "G, go.",
+      "spoken": "G, go.",
+      "kind": "alphabet",
+      "name": "2ef90cad54e80f08"
+    },
+    {
+      "text": "H, hat.",
+      "spoken": "H, hat.",
+      "kind": "alphabet",
+      "name": "7f9497a583cf604d"
+    },
+    {
+      "text": "I, ink.",
+      "spoken": "I, ink.",
+      "kind": "alphabet",
+      "name": "dbd99a32e0ef89a0"
+    },
+    {
+      "text": "J, jam.",
+      "spoken": "J, jam.",
+      "kind": "alphabet",
+      "name": "a88ba9e6ce4d8452"
+    },
+    {
+      "text": "K, kite.",
+      "spoken": "K, kite.",
+      "kind": "alphabet",
+      "name": "a114e6aa2942bc34"
+    },
+    {
+      "text": "L, lamp.",
+      "spoken": "L, lamp.",
+      "kind": "alphabet",
+      "name": "3e61ece577d8dc83"
+    },
+    {
+      "text": "M, moon.",
+      "spoken": "M, moon.",
+      "kind": "alphabet",
+      "name": "8fa5dd9f02623ba4"
+    },
+    {
+      "text": "N, nose.",
+      "spoken": "N, nose.",
+      "kind": "alphabet",
+      "name": "22a3521c22342da3"
+    },
+    {
+      "text": "O, orange.",
+      "spoken": "O, orange.",
+      "kind": "alphabet",
+      "name": "f4c32dec4efba770"
+    },
+    {
+      "text": "P, pen.",
+      "spoken": "P, pen.",
+      "kind": "alphabet",
+      "name": "469fd37c8c1c808f"
+    },
+    {
+      "text": "Q, queen.",
+      "spoken": "Q, queen.",
+      "kind": "alphabet",
+      "name": "a1830312143ae4f2"
+    },
+    {
+      "text": "R, red.",
+      "spoken": "R, red.",
+      "kind": "alphabet",
+      "name": "e7de8d33f2a2740f"
+    },
+    {
+      "text": "S, sun.",
+      "spoken": "S, sun.",
+      "kind": "alphabet",
+      "name": "5c749294a6e02349"
+    },
+    {
+      "text": "T, tea.",
+      "spoken": "T, tea.",
+      "kind": "alphabet",
+      "name": "ccbd4891234f1911"
+    },
+    {
+      "text": "U, umbrella.",
+      "spoken": "U, umbrella.",
+      "kind": "alphabet",
+      "name": "a233996a59aea0d4"
+    },
+    {
+      "text": "V, van.",
+      "spoken": "V, van.",
+      "kind": "alphabet",
+      "name": "beb1b4e94265dca4"
+    },
+    {
+      "text": "W, water.",
+      "spoken": "W, water.",
+      "kind": "alphabet",
+      "name": "a382a77528421f3d"
+    },
+    {
+      "text": "X, box.",
+      "spoken": "X, box.",
+      "kind": "alphabet",
+      "name": "ad1f0498b0b1f324"
+    },
+    {
+      "text": "Y, yes.",
+      "spoken": "Y, yes.",
+      "kind": "alphabet",
+      "name": "f7afd5b64ae316e8"
+    },
+    {
+      "text": "Z, zoo.",
+      "spoken": "Z, zoo.",
+      "kind": "alphabet",
+      "name": "391b1600e9bf7203"
+    }
+  ],
+  "vi-north": [
+    {
+      "text": "Sáng nay trời thật đẹp, chúng ta đi dạo nhé.",
+      "spoken": "Sáng nay trời thật đẹp, chúng ta đi dạo nhé.",
+      "kind": "line",
+      "name": "67222b58b9ff0538"
+    },
+    {
+      "text": "xin chào",
+      "spoken": "xin chào",
+      "kind": "word",
+      "name": "c827082123a72f2f"
+    },
+    {
+      "text": "Xin chào các bạn!",
+      "spoken": "Xin chào các bạn!",
+      "kind": "line",
+      "name": "2b277547fcd01144"
+    },
+    {
+      "text": "nhà",
+      "spoken": "nhà",
+      "kind": "word",
+      "name": "5513fb8e63af1594"
+    },
+    {
+      "text": "Đây là nhà tôi.",
+      "spoken": "Đây là nhà tôi.",
+      "kind": "line",
+      "name": "196a8b3fe958aff6"
+    },
+    {
+      "text": "bạn",
+      "spoken": "bạn",
+      "kind": "word",
+      "name": "c968700115013f2d"
+    },
+    {
+      "text": "Bạn tôi tên An.",
+      "spoken": "Bạn tôi tên An.",
+      "kind": "line",
+      "name": "c26befb5f1ec5536"
+    },
+    {
+      "text": "bữa sáng",
+      "spoken": "bữa sáng",
+      "kind": "word",
+      "name": "743153a973370a24"
+    },
+    {
+      "text": "Bữa sáng có bánh mì.",
+      "spoken": "Bữa sáng có bánh mì.",
+      "kind": "line",
+      "name": "63c1037a489bb9b0"
+    },
+    {
+      "text": "đường phố",
+      "spoken": "đường phố",
+      "kind": "word",
+      "name": "89c096cdeed5c743"
+    },
+    {
+      "text": "Đường phố đông vui.",
+      "spoken": "Đường phố đông vui.",
+      "kind": "line",
+      "name": "487be80febf78763"
+    },
+    {
+      "text": "thăm hỏi",
+      "spoken": "thăm hỏi",
+      "kind": "word",
+      "name": "124805f6c6808877"
+    },
+    {
+      "text": "Tôi đến thăm hỏi ông bà.",
+      "spoken": "Tôi đến thăm hỏi ông bà.",
+      "kind": "line",
+      "name": "a1be62cf9657d6dc"
+    },
+    {
+      "text": "quê hương",
+      "spoken": "quê hương",
+      "kind": "word",
+      "name": "468946f694f09cca"
+    },
+    {
+      "text": "Tôi nhớ quê hương.",
+      "spoken": "Tôi nhớ quê hương.",
+      "kind": "line",
+      "name": "44b99c90e619501d"
+    },
+    {
+      "text": "hải đảo",
+      "spoken": "hải đảo",
+      "kind": "word",
+      "name": "c93aedc3f7a03205"
+    },
+    {
+      "text": "Hải đảo đón nắng sớm.",
+      "spoken": "Hải đảo đón nắng sớm.",
+      "kind": "line",
+      "name": "f2f87db04c604465"
+    },
+    {
+      "text": "gìn giữ",
+      "spoken": "gìn giữ",
+      "kind": "word",
+      "name": "040e5b253c1c960f"
+    },
+    {
+      "text": "Ta cùng gìn giữ tiếng Việt.",
+      "spoken": "Ta cùng gìn giữ tiếng Việt.",
+      "kind": "line",
+      "name": "9e4c005cb34f5efd"
+    },
+    {
+      "text": "kiên trì",
+      "spoken": "kiên trì",
+      "kind": "word",
+      "name": "6f068b2d2bc077ab"
+    },
+    {
+      "text": "Nhờ kiên trì, cô ấy đã tiến bộ.",
+      "spoken": "Nhờ kiên trì, cô ấy đã tiến bộ.",
+      "kind": "line",
+      "name": "32baf8787f8b7c7f"
+    },
+    {
+      "text": "trách nhiệm",
+      "spoken": "trách nhiệm",
+      "kind": "word",
+      "name": "4f5d35e634d0fb3c"
+    },
+    {
+      "text": "Ai cũng có trách nhiệm với cộng đồng.",
+      "spoken": "Ai cũng có trách nhiệm với cộng đồng.",
+      "kind": "line",
+      "name": "5d9a5b05b576e095"
+    },
+    {
+      "text": "gắn kết",
+      "spoken": "gắn kết",
+      "kind": "word",
+      "name": "7d2999b2927db51f"
+    },
+    {
+      "text": "Âm nhạc gắn kết mọi người.",
+      "spoken": "Âm nhạc gắn kết mọi người.",
+      "kind": "line",
+      "name": "971785acd86f45df"
+    },
+    {
+      "text": "bền vững",
+      "spoken": "bền vững",
+      "kind": "word",
+      "name": "3cc0edc9bb523bce"
+    },
+    {
+      "text": "Cần phát triển bền vững.",
+      "spoken": "Cần phát triển bền vững.",
+      "kind": "line",
+      "name": "5b1a366233f7a26c"
+    },
+    {
+      "text": "giao thoa",
+      "spoken": "giao thoa",
+      "kind": "word",
+      "name": "f5730175021fc7fe"
+    },
+    {
+      "text": "Đây là nơi giao thoa văn hóa.",
+      "spoken": "Đây là nơi giao thoa văn hóa.",
+      "kind": "line",
+      "name": "e9da4deee7771df7"
+    },
+    {
+      "text": "đa dạng",
+      "spoken": "đa dạng",
+      "kind": "word",
+      "name": "8a4602b99ab9b7b0"
+    },
+    {
+      "text": "Hệ sinh thái ở đây rất đa dạng.",
+      "spoken": "Hệ sinh thái ở đây rất đa dạng.",
+      "kind": "line",
+      "name": "d59ba5c165901783"
+    },
+    {
+      "text": "hàm súc",
+      "spoken": "hàm súc",
+      "kind": "word",
+      "name": "65014a66d85b122b"
+    },
+    {
+      "text": "Câu thơ ngắn mà hàm súc.",
+      "spoken": "Câu thơ ngắn mà hàm súc.",
+      "kind": "line",
+      "name": "608c26c03abdee48"
+    },
+    {
+      "text": "chiêm nghiệm",
+      "spoken": "chiêm nghiệm",
+      "kind": "word",
+      "name": "fdd4660bff2832ce"
+    },
+    {
+      "text": "Ông chiêm nghiệm về đời người.",
+      "spoken": "Ông chiêm nghiệm về đời người.",
+      "kind": "line",
+      "name": "083c984c17ac88cd"
+    },
+    {
+      "text": "tinh tế",
+      "spoken": "tinh tế",
+      "kind": "word",
+      "name": "b21a449f1910d7de"
+    },
+    {
+      "text": "Cách ứng xử ấy thật tinh tế.",
+      "spoken": "Cách ứng xử ấy thật tinh tế.",
+      "kind": "line",
+      "name": "56392fb6405b5d56"
+    },
+    {
+      "text": "ba",
+      "spoken": "ba",
+      "kind": "word",
+      "name": "f1e6f1eb8da6383e"
+    },
+    {
+      "text": "A, áo.",
+      "spoken": "A, áo.",
+      "kind": "alphabet",
+      "name": "ffb717b04006b081"
+    },
+    {
+      "text": "Á, ăn.",
+      "spoken": "Á, ăn.",
+      "kind": "alphabet",
+      "name": "df742be7a8f3c166"
+    },
+    {
+      "text": "Ớ, ấm.",
+      "spoken": "Ớ, ấm.",
+      "kind": "alphabet",
+      "name": "3a08e958aecf0941"
+    },
+    {
+      "text": "Bê, ba.",
+      "spoken": "Bê, ba.",
+      "kind": "alphabet",
+      "name": "43d68d838afc024f"
+    },
+    {
+      "text": "Xê, cá.",
+      "spoken": "Xê, cá.",
+      "kind": "alphabet",
+      "name": "4a9cbf5c35e798b9"
+    },
+    {
+      "text": "Dê, con dê.",
+      "spoken": "Dê, con dê.",
+      "kind": "alphabet",
+      "name": "6ca38e7446ed20fd"
+    },
+    {
+      "text": "Đê, đèn.",
+      "spoken": "Đê, đèn.",
+      "kind": "alphabet",
+      "name": "714af64f6bc9b236"
+    },
+    {
+      "text": "E, em.",
+      "spoken": "E, em.",
+      "kind": "alphabet",
+      "name": "6cb435f0060f74af"
+    },
+    {
+      "text": "Ê, ếch.",
+      "spoken": "Ê, ếch.",
+      "kind": "alphabet",
+      "name": "0d745f173706c857"
+    },
+    {
+      "text": "Giê, gà.",
+      "spoken": "Giê, gà.",
+      "kind": "alphabet",
+      "name": "422c86d1057cf436"
+    },
+    {
+      "text": "Hát, hoa.",
+      "spoken": "Hát, hoa.",
+      "kind": "alphabet",
+      "name": "4f5163fcdfb7dcce"
+    },
+    {
+      "text": "I ngắn, in.",
+      "spoken": "I ngắn, in.",
+      "kind": "alphabet",
+      "name": "811483047c03484a"
+    },
+    {
+      "text": "Ca, kem.",
+      "spoken": "Ca, kem.",
+      "kind": "alphabet",
+      "name": "544a672283af9e91"
+    },
+    {
+      "text": "E lờ, lá.",
+      "spoken": "E lờ, lá.",
+      "kind": "alphabet",
+      "name": "f2c226e4ff191260"
+    },
+    {
+      "text": "Em mờ, mây.",
+      "spoken": "Em mờ, mây.",
+      "kind": "alphabet",
+      "name": "0fde074b92269e26"
+    },
+    {
+      "text": "En nờ, nón.",
+      "spoken": "En nờ, nón.",
+      "kind": "alphabet",
+      "name": "fbdcb3b56207dc35"
+    },
+    {
+      "text": "O, ong.",
+      "spoken": "O, ong.",
+      "kind": "alphabet",
+      "name": "fa4df3ed8ab21ee0"
+    },
+    {
+      "text": "Ô, ô tô.",
+      "spoken": "Ô, ô tô.",
+      "kind": "alphabet",
+      "name": "d41184502674f7a3"
+    },
+    {
+      "text": "Ơ, ớt.",
+      "spoken": "Ơ, ớt.",
+      "kind": "alphabet",
+      "name": "06ae35aeff597739"
+    },
+    {
+      "text": "Pê, pin.",
+      "spoken": "Pê, pin.",
+      "kind": "alphabet",
+      "name": "31356241a127ce56"
+    },
+    {
+      "text": "Quy, quả.",
+      "spoken": "Quy, quả.",
+      "kind": "alphabet",
+      "name": "2cb8e30046146c60"
+    },
+    {
+      "text": "E rờ, rổ.",
+      "spoken": "E rờ, rổ.",
+      "kind": "alphabet",
+      "name": "d46c0627954b46a5"
+    },
+    {
+      "text": "Ét xì, sữa.",
+      "spoken": "Ét xì, sữa.",
+      "kind": "alphabet",
+      "name": "a644f83a3cabb857"
+    },
+    {
+      "text": "Tê, tay.",
+      "spoken": "Tê, tay.",
+      "kind": "alphabet",
+      "name": "f7b978fb7eb4139b"
+    },
+    {
+      "text": "U, uống.",
+      "spoken": "U, uống.",
+      "kind": "alphabet",
+      "name": "33947e65d9f27699"
+    },
+    {
+      "text": "Ư, ướt.",
+      "spoken": "Ư, ướt.",
+      "kind": "alphabet",
+      "name": "d07fca171962b515"
+    },
+    {
+      "text": "Vê, voi.",
+      "spoken": "Vê, voi.",
+      "kind": "alphabet",
+      "name": "8567ca83437d3947"
+    },
+    {
+      "text": "Ích xì, xe.",
+      "spoken": "Ích xì, xe.",
+      "kind": "alphabet",
+      "name": "348043f9a2e2a95b"
+    },
+    {
+      "text": "I dài, y tá.",
+      "spoken": "I dài, y tá.",
+      "kind": "alphabet",
+      "name": "41ffe4dad7e098ff"
+    },
+    {
+      "text": "Con chim.",
+      "spoken": "Con chim.",
+      "kind": "alphabet",
+      "name": "cc540116acc91e31"
+    },
+    {
+      "text": "Cái ghế.",
+      "spoken": "Cái ghế.",
+      "kind": "alphabet",
+      "name": "be545b29959b7240"
+    },
+    {
+      "text": "Cơn gió.",
+      "spoken": "Cơn gió.",
+      "kind": "alphabet",
+      "name": "a9946d6d526aebc9"
+    },
+    {
+      "text": "Cái khăn.",
+      "spoken": "Cái khăn.",
+      "kind": "alphabet",
+      "name": "a6d2bf28f75d05ff"
+    },
+    {
+      "text": "Bắp ngô.",
+      "spoken": "Bắp ngô.",
+      "kind": "alphabet",
+      "name": "dfd154bf40214260"
+    },
+    {
+      "text": "Nghỉ ngơi.",
+      "spoken": "Nghỉ ngơi.",
+      "kind": "alphabet",
+      "name": "3844788242e72b54"
+    },
+    {
+      "text": "Ngôi nhà.",
+      "spoken": "Ngôi nhà.",
+      "kind": "alphabet",
+      "name": "029784c86874fc65"
+    },
+    {
+      "text": "Đường phố.",
+      "spoken": "Đường phố.",
+      "kind": "alphabet",
+      "name": "a84217d9d2403b5a"
+    },
+    {
+      "text": "Quả cam.",
+      "spoken": "Quả cam.",
+      "kind": "alphabet",
+      "name": "1c735813b3cabcaf"
+    },
+    {
+      "text": "Con thỏ.",
+      "spoken": "Con thỏ.",
+      "kind": "alphabet",
+      "name": "891f1d32018aad5e"
+    },
+    {
+      "text": "Cây tre.",
+      "spoken": "Cây tre.",
+      "kind": "alphabet",
+      "name": "35676e19ced3977e"
+    },
+    {
+      "text": "Con ma.",
+      "spoken": "Con ma.",
+      "kind": "alphabet",
+      "name": "9d681fb5646ba528"
+    },
+    {
+      "text": "Mặn mà.",
+      "spoken": "Mặn mà.",
+      "kind": "alphabet",
+      "name": "af6682cf43615e92"
+    },
+    {
+      "text": "Gò má.",
+      "spoken": "Gò má.",
+      "kind": "alphabet",
+      "name": "d9a6c2b13b98c3d2"
+    },
+    {
+      "text": "Mồ mả.",
+      "spoken": "Mồ mả.",
+      "kind": "alphabet",
+      "name": "aeb5d23538be1c02"
+    },
+    {
+      "text": "Mã số.",
+      "spoken": "Mã số.",
+      "kind": "alphabet",
+      "name": "5218e264dd971d69"
+    },
+    {
+      "text": "Cây mạ.",
+      "spoken": "Cây mạ.",
+      "kind": "alphabet",
+      "name": "ab4ff9d9e90faa22"
+    }
+  ],
+  "vi-central": [
+    {
+      "text": "Sáng nay trời thật đẹp, chúng ta đi dạo nhé.",
+      "spoken": "Sáng nay trời thật đẹp, chúng ta đi dạo nhé.",
+      "kind": "line",
+      "name": "8cf22f167dc5c807"
+    },
+    {
+      "text": "xin chào",
+      "spoken": "xin chào",
+      "kind": "word",
+      "name": "e4f4973a16824d5c"
+    },
+    {
+      "text": "Xin chào các bạn!",
+      "spoken": "Xin chào các bạn!",
+      "kind": "line",
+      "name": "1e65f6750e886600"
+    },
+    {
+      "text": "nhà",
+      "spoken": "nhà",
+      "kind": "word",
+      "name": "dad6ea089aa230a4"
+    },
+    {
+      "text": "Đây là nhà tôi.",
+      "spoken": "Đây là nhà tôi.",
+      "kind": "line",
+      "name": "9d1b940145b67c18"
+    },
+    {
+      "text": "bạn",
+      "spoken": "bạn",
+      "kind": "word",
+      "name": "06471d37942b4366"
+    },
+    {
+      "text": "Bạn tôi tên An.",
+      "spoken": "Bạn tôi tên An.",
+      "kind": "line",
+      "name": "523fcbe71d5ddc39"
+    },
+    {
+      "text": "bữa sáng",
+      "spoken": "bữa sáng",
+      "kind": "word",
+      "name": "227d3ff194f10aca"
+    },
+    {
+      "text": "Bữa sáng có bánh mì.",
+      "spoken": "Bữa sáng có bánh mì.",
+      "kind": "line",
+      "name": "1f83ca791ce3f366"
+    },
+    {
+      "text": "đường phố",
+      "spoken": "đường phố",
+      "kind": "word",
+      "name": "5674f291ead8e44b"
+    },
+    {
+      "text": "Đường phố đông vui.",
+      "spoken": "Đường phố đông vui.",
+      "kind": "line",
+      "name": "ddf871d9fe1cf2e7"
+    },
+    {
+      "text": "thăm hỏi",
+      "spoken": "thăm hỏi",
+      "kind": "word",
+      "name": "31fadf35f648fbc0"
+    },
+    {
+      "text": "Tôi đến thăm hỏi ông bà.",
+      "spoken": "Tôi đến thăm hỏi ông bà.",
+      "kind": "line",
+      "name": "07f2c7d23ed817af"
+    },
+    {
+      "text": "quê hương",
+      "spoken": "quê hương",
+      "kind": "word",
+      "name": "4b2233e1d6c99eda"
+    },
+    {
+      "text": "Tôi nhớ quê hương.",
+      "spoken": "Tôi nhớ quê hương.",
+      "kind": "line",
+      "name": "5618eddd00f80786"
+    },
+    {
+      "text": "hải đảo",
+      "spoken": "hải đảo",
+      "kind": "word",
+      "name": "171967c167cf1eb3"
+    },
+    {
+      "text": "Hải đảo đón nắng sớm.",
+      "spoken": "Hải đảo đón nắng sớm.",
+      "kind": "line",
+      "name": "1d48116899e08d25"
+    },
+    {
+      "text": "gìn giữ",
+      "spoken": "gìn giữ",
+      "kind": "word",
+      "name": "b3b0eb31bdf9cf31"
+    },
+    {
+      "text": "Ta cùng gìn giữ tiếng Việt.",
+      "spoken": "Ta cùng gìn giữ tiếng Việt.",
+      "kind": "line",
+      "name": "8869496be85cc66d"
+    },
+    {
+      "text": "kiên trì",
+      "spoken": "kiên trì",
+      "kind": "word",
+      "name": "386a5bced8929914"
+    },
+    {
+      "text": "Nhờ kiên trì, cô ấy đã tiến bộ.",
+      "spoken": "Nhờ kiên trì, cô ấy đã tiến bộ.",
+      "kind": "line",
+      "name": "62c5541299117c67"
+    },
+    {
+      "text": "trách nhiệm",
+      "spoken": "trách nhiệm",
+      "kind": "word",
+      "name": "c5aa3f2147cbcd04"
+    },
+    {
+      "text": "Ai cũng có trách nhiệm với cộng đồng.",
+      "spoken": "Ai cũng có trách nhiệm với cộng đồng.",
+      "kind": "line",
+      "name": "970569023368bb7e"
+    },
+    {
+      "text": "gắn kết",
+      "spoken": "gắn kết",
+      "kind": "word",
+      "name": "097a336af73fddcf"
+    },
+    {
+      "text": "Âm nhạc gắn kết mọi người.",
+      "spoken": "Âm nhạc gắn kết mọi người.",
+      "kind": "line",
+      "name": "97cc78155500c9c4"
+    },
+    {
+      "text": "bền vững",
+      "spoken": "bền vững",
+      "kind": "word",
+      "name": "8f7ff26b2c8a45fa"
+    },
+    {
+      "text": "Cần phát triển bền vững.",
+      "spoken": "Cần phát triển bền vững.",
+      "kind": "line",
+      "name": "234d716c8bd4a66e"
+    },
+    {
+      "text": "giao thoa",
+      "spoken": "giao thoa",
+      "kind": "word",
+      "name": "64e48380144424c4"
+    },
+    {
+      "text": "Đây là nơi giao thoa văn hóa.",
+      "spoken": "Đây là nơi giao thoa văn hóa.",
+      "kind": "line",
+      "name": "cd6a63a4153248b4"
+    },
+    {
+      "text": "đa dạng",
+      "spoken": "đa dạng",
+      "kind": "word",
+      "name": "48540bcf5228ea7d"
+    },
+    {
+      "text": "Hệ sinh thái ở đây rất đa dạng.",
+      "spoken": "Hệ sinh thái ở đây rất đa dạng.",
+      "kind": "line",
+      "name": "c3ae4beebc1b1dc5"
+    },
+    {
+      "text": "hàm súc",
+      "spoken": "hàm súc",
+      "kind": "word",
+      "name": "e243aaa41f308de1"
+    },
+    {
+      "text": "Câu thơ ngắn mà hàm súc.",
+      "spoken": "Câu thơ ngắn mà hàm súc.",
+      "kind": "line",
+      "name": "995a9ccf526ffbc6"
+    },
+    {
+      "text": "chiêm nghiệm",
+      "spoken": "chiêm nghiệm",
+      "kind": "word",
+      "name": "0b3df0d014f347be"
+    },
+    {
+      "text": "Ông chiêm nghiệm về đời người.",
+      "spoken": "Ông chiêm nghiệm về đời người.",
+      "kind": "line",
+      "name": "c60fe312dc0c1b85"
+    },
+    {
+      "text": "tinh tế",
+      "spoken": "tinh tế",
+      "kind": "word",
+      "name": "892be26eeb62f70b"
+    },
+    {
+      "text": "Cách ứng xử ấy thật tinh tế.",
+      "spoken": "Cách ứng xử ấy thật tinh tế.",
+      "kind": "line",
+      "name": "c11bbdfa57ce8b7e"
+    },
+    {
+      "text": "ba",
+      "spoken": "ba",
+      "kind": "word",
+      "name": "102c579d58765b0c"
+    },
+    {
+      "text": "A, áo.",
+      "spoken": "A, áo.",
+      "kind": "alphabet",
+      "name": "ed1de995102a45b0"
+    },
+    {
+      "text": "Á, ăn.",
+      "spoken": "Á, ăn.",
+      "kind": "alphabet",
+      "name": "3de70e6ccf273006"
+    },
+    {
+      "text": "Ớ, ấm.",
+      "spoken": "Ớ, ấm.",
+      "kind": "alphabet",
+      "name": "5fa6a909c927407e"
+    },
+    {
+      "text": "Bê, ba.",
+      "spoken": "Bê, ba.",
+      "kind": "alphabet",
+      "name": "f1f41a95fb5a3157"
+    },
+    {
+      "text": "Xê, cá.",
+      "spoken": "Xê, cá.",
+      "kind": "alphabet",
+      "name": "de804d556280a2dc"
+    },
+    {
+      "text": "Dê, con dê.",
+      "spoken": "Dê, con dê.",
+      "kind": "alphabet",
+      "name": "3fa0833038ce0ca0"
+    },
+    {
+      "text": "Đê, đèn.",
+      "spoken": "Đê, đèn.",
+      "kind": "alphabet",
+      "name": "063ebb28f4043bce"
+    },
+    {
+      "text": "E, em.",
+      "spoken": "E, em.",
+      "kind": "alphabet",
+      "name": "f9dd3442803af363"
+    },
+    {
+      "text": "Ê, ếch.",
+      "spoken": "Ê, ếch.",
+      "kind": "alphabet",
+      "name": "73cbe838b46eed62"
+    },
+    {
+      "text": "Giê, gà.",
+      "spoken": "Giê, gà.",
+      "kind": "alphabet",
+      "name": "fe555771a3252b9b"
+    },
+    {
+      "text": "Hát, hoa.",
+      "spoken": "Hát, hoa.",
+      "kind": "alphabet",
+      "name": "b8823a3228a20540"
+    },
+    {
+      "text": "I ngắn, in.",
+      "spoken": "I ngắn, in.",
+      "kind": "alphabet",
+      "name": "d045ee2eaa1781e6"
+    },
+    {
+      "text": "Ca, kem.",
+      "spoken": "Ca, kem.",
+      "kind": "alphabet",
+      "name": "11038e07cebda4d1"
+    },
+    {
+      "text": "E lờ, lá.",
+      "spoken": "E lờ, lá.",
+      "kind": "alphabet",
+      "name": "0a1997ca3debfdfb"
+    },
+    {
+      "text": "Em mờ, mây.",
+      "spoken": "Em mờ, mây.",
+      "kind": "alphabet",
+      "name": "eb8775f727462703"
+    },
+    {
+      "text": "En nờ, nón.",
+      "spoken": "En nờ, nón.",
+      "kind": "alphabet",
+      "name": "7a525e06c7e2f7e5"
+    },
+    {
+      "text": "O, ong.",
+      "spoken": "O, ong.",
+      "kind": "alphabet",
+      "name": "b5132aa1990feeab"
+    },
+    {
+      "text": "Ô, ô tô.",
+      "spoken": "Ô, ô tô.",
+      "kind": "alphabet",
+      "name": "b9413b00571229fb"
+    },
+    {
+      "text": "Ơ, ớt.",
+      "spoken": "Ơ, ớt.",
+      "kind": "alphabet",
+      "name": "4af34a74386e874f"
+    },
+    {
+      "text": "Pê, pin.",
+      "spoken": "Pê, pin.",
+      "kind": "alphabet",
+      "name": "fc143e9415d943a0"
+    },
+    {
+      "text": "Quy, quả.",
+      "spoken": "Quy, quả.",
+      "kind": "alphabet",
+      "name": "37689c1a527fe5b2"
+    },
+    {
+      "text": "E rờ, rổ.",
+      "spoken": "E rờ, rổ.",
+      "kind": "alphabet",
+      "name": "9d27c7c2267c6f89"
+    },
+    {
+      "text": "Ét xì, sữa.",
+      "spoken": "Ét xì, sữa.",
+      "kind": "alphabet",
+      "name": "c65b86ae98a727d5"
+    },
+    {
+      "text": "Tê, tay.",
+      "spoken": "Tê, tay.",
+      "kind": "alphabet",
+      "name": "7e3a6f0a275d7bfc"
+    },
+    {
+      "text": "U, uống.",
+      "spoken": "U, uống.",
+      "kind": "alphabet",
+      "name": "e08a1850a8b070f0"
+    },
+    {
+      "text": "Ư, ướt.",
+      "spoken": "Ư, ướt.",
+      "kind": "alphabet",
+      "name": "ba3bddb08d3d5f42"
+    },
+    {
+      "text": "Vê, voi.",
+      "spoken": "Vê, voi.",
+      "kind": "alphabet",
+      "name": "e296b4ab6a5f00fa"
+    },
+    {
+      "text": "Ích xì, xe.",
+      "spoken": "Ích xì, xe.",
+      "kind": "alphabet",
+      "name": "e9c2794536705fc2"
+    },
+    {
+      "text": "I dài, y tá.",
+      "spoken": "I dài, y tá.",
+      "kind": "alphabet",
+      "name": "a97011e8675feb6a"
+    },
+    {
+      "text": "Con chim.",
+      "spoken": "Con chim.",
+      "kind": "alphabet",
+      "name": "70cd15449073c01f"
+    },
+    {
+      "text": "Cái ghế.",
+      "spoken": "Cái ghế.",
+      "kind": "alphabet",
+      "name": "73c9ba588e0a9506"
+    },
+    {
+      "text": "Cơn gió.",
+      "spoken": "Cơn gió.",
+      "kind": "alphabet",
+      "name": "de343e0afd29a3cf"
+    },
+    {
+      "text": "Cái khăn.",
+      "spoken": "Cái khăn.",
+      "kind": "alphabet",
+      "name": "ea28467001fe60a4"
+    },
+    {
+      "text": "Bắp ngô.",
+      "spoken": "Bắp ngô.",
+      "kind": "alphabet",
+      "name": "39ff1266d1993deb"
+    },
+    {
+      "text": "Nghỉ ngơi.",
+      "spoken": "Nghỉ ngơi.",
+      "kind": "alphabet",
+      "name": "b6e92b10834416ef"
+    },
+    {
+      "text": "Ngôi nhà.",
+      "spoken": "Ngôi nhà.",
+      "kind": "alphabet",
+      "name": "34c6895a7b3aecea"
+    },
+    {
+      "text": "Đường phố.",
+      "spoken": "Đường phố.",
+      "kind": "alphabet",
+      "name": "ed623fd7fc2ead74"
+    },
+    {
+      "text": "Quả cam.",
+      "spoken": "Quả cam.",
+      "kind": "alphabet",
+      "name": "4ed7249dd7bfe3d1"
+    },
+    {
+      "text": "Con thỏ.",
+      "spoken": "Con thỏ.",
+      "kind": "alphabet",
+      "name": "a6477f443c55f9a8"
+    },
+    {
+      "text": "Cây tre.",
+      "spoken": "Cây tre.",
+      "kind": "alphabet",
+      "name": "93f8621ebaf2b899"
+    },
+    {
+      "text": "Con ma.",
+      "spoken": "Con ma.",
+      "kind": "alphabet",
+      "name": "ec06e4429861f75e"
+    },
+    {
+      "text": "Mặn mà.",
+      "spoken": "Mặn mà.",
+      "kind": "alphabet",
+      "name": "dd3834f7ea3f21fa"
+    },
+    {
+      "text": "Gò má.",
+      "spoken": "Gò má.",
+      "kind": "alphabet",
+      "name": "cf49ab8df7b7d41e"
+    },
+    {
+      "text": "Mồ mả.",
+      "spoken": "Mồ mả.",
+      "kind": "alphabet",
+      "name": "dc8f589221d8e285"
+    },
+    {
+      "text": "Mã số.",
+      "spoken": "Mã số.",
+      "kind": "alphabet",
+      "name": "f501457a4b10f933"
+    },
+    {
+      "text": "Cây mạ.",
+      "spoken": "Cây mạ.",
+      "kind": "alphabet",
+      "name": "36c81a1714f63879"
+    }
+  ],
+  "vi-south": [
+    {
+      "text": "Sáng nay trời thật đẹp, chúng ta đi dạo nhé.",
+      "spoken": "Sáng nay trời thật đẹp, chúng ta đi dạo nhé.",
+      "kind": "line",
+      "name": "79ecd6032c91a9bb"
+    },
+    {
+      "text": "xin chào",
+      "spoken": "xin chào",
+      "kind": "word",
+      "name": "7af4239e9654e154"
+    },
+    {
+      "text": "Xin chào các bạn!",
+      "spoken": "Xin chào các bạn!",
+      "kind": "line",
+      "name": "f01b7abf24d70cb1"
+    },
+    {
+      "text": "nhà",
+      "spoken": "nhà",
+      "kind": "word",
+      "name": "9e768c300594845c"
+    },
+    {
+      "text": "Đây là nhà tôi.",
+      "spoken": "Đây là nhà tôi.",
+      "kind": "line",
+      "name": "48aeee219608f541"
+    },
+    {
+      "text": "bạn",
+      "spoken": "bạn",
+      "kind": "word",
+      "name": "d2a01cc6ee812183"
+    },
+    {
+      "text": "Bạn tôi tên An.",
+      "spoken": "Bạn tôi tên An.",
+      "kind": "line",
+      "name": "f64b13289a9d55d8"
+    },
+    {
+      "text": "bữa sáng",
+      "spoken": "bữa sáng",
+      "kind": "word",
+      "name": "15954366d645a109"
+    },
+    {
+      "text": "Bữa sáng có bánh mì.",
+      "spoken": "Bữa sáng có bánh mì.",
+      "kind": "line",
+      "name": "8c6bf77c1f8241c6"
+    },
+    {
+      "text": "đường phố",
+      "spoken": "đường phố",
+      "kind": "word",
+      "name": "7de8ff49c36847b2"
+    },
+    {
+      "text": "Đường phố đông vui.",
+      "spoken": "Đường phố đông vui.",
+      "kind": "line",
+      "name": "ef232da32a99b391"
+    },
+    {
+      "text": "thăm hỏi",
+      "spoken": "thăm hỏi",
+      "kind": "word",
+      "name": "140e342791b6de8d"
+    },
+    {
+      "text": "Tôi đến thăm hỏi ông bà.",
+      "spoken": "Tôi đến thăm hỏi ông bà.",
+      "kind": "line",
+      "name": "f560ef4bdae67b76"
+    },
+    {
+      "text": "quê hương",
+      "spoken": "quê hương",
+      "kind": "word",
+      "name": "585312754e3e771a"
+    },
+    {
+      "text": "Tôi nhớ quê hương.",
+      "spoken": "Tôi nhớ quê hương.",
+      "kind": "line",
+      "name": "c60fc6582cc63953"
+    },
+    {
+      "text": "hải đảo",
+      "spoken": "hải đảo",
+      "kind": "word",
+      "name": "def6be7759d0b637"
+    },
+    {
+      "text": "Hải đảo đón nắng sớm.",
+      "spoken": "Hải đảo đón nắng sớm.",
+      "kind": "line",
+      "name": "65ceba09da34f14d"
+    },
+    {
+      "text": "gìn giữ",
+      "spoken": "gìn giữ",
+      "kind": "word",
+      "name": "3f7b30c25446fb97"
+    },
+    {
+      "text": "Ta cùng gìn giữ tiếng Việt.",
+      "spoken": "Ta cùng gìn giữ tiếng Việt.",
+      "kind": "line",
+      "name": "c127e52fb04f9fc5"
+    },
+    {
+      "text": "kiên trì",
+      "spoken": "kiên trì",
+      "kind": "word",
+      "name": "1e899128a6dc8f12"
+    },
+    {
+      "text": "Nhờ kiên trì, cô ấy đã tiến bộ.",
+      "spoken": "Nhờ kiên trì, cô ấy đã tiến bộ.",
+      "kind": "line",
+      "name": "7dcd49777a7ce290"
+    },
+    {
+      "text": "trách nhiệm",
+      "spoken": "trách nhiệm",
+      "kind": "word",
+      "name": "c7857141ede2bdad"
+    },
+    {
+      "text": "Ai cũng có trách nhiệm với cộng đồng.",
+      "spoken": "Ai cũng có trách nhiệm với cộng đồng.",
+      "kind": "line",
+      "name": "679b1b367fdcc3f2"
+    },
+    {
+      "text": "gắn kết",
+      "spoken": "gắn kết",
+      "kind": "word",
+      "name": "e9c47391e039960e"
+    },
+    {
+      "text": "Âm nhạc gắn kết mọi người.",
+      "spoken": "Âm nhạc gắn kết mọi người.",
+      "kind": "line",
+      "name": "53e3aba7ac24ea4c"
+    },
+    {
+      "text": "bền vững",
+      "spoken": "bền vững",
+      "kind": "word",
+      "name": "496fc1e23d15b31c"
+    },
+    {
+      "text": "Cần phát triển bền vững.",
+      "spoken": "Cần phát triển bền vững.",
+      "kind": "line",
+      "name": "65f73bb88644143f"
+    },
+    {
+      "text": "giao thoa",
+      "spoken": "giao thoa",
+      "kind": "word",
+      "name": "c8feeb13eabfc31a"
+    },
+    {
+      "text": "Đây là nơi giao thoa văn hóa.",
+      "spoken": "Đây là nơi giao thoa văn hóa.",
+      "kind": "line",
+      "name": "ebb16b02dab1f938"
+    },
+    {
+      "text": "đa dạng",
+      "spoken": "đa dạng",
+      "kind": "word",
+      "name": "32d10b7976e664d8"
+    },
+    {
+      "text": "Hệ sinh thái ở đây rất đa dạng.",
+      "spoken": "Hệ sinh thái ở đây rất đa dạng.",
+      "kind": "line",
+      "name": "d06da77834c538ee"
+    },
+    {
+      "text": "hàm súc",
+      "spoken": "hàm súc",
+      "kind": "word",
+      "name": "515fddd2bfc9463c"
+    },
+    {
+      "text": "Câu thơ ngắn mà hàm súc.",
+      "spoken": "Câu thơ ngắn mà hàm súc.",
+      "kind": "line",
+      "name": "13abe80cba810b2f"
+    },
+    {
+      "text": "chiêm nghiệm",
+      "spoken": "chiêm nghiệm",
+      "kind": "word",
+      "name": "55fcf8327948a515"
+    },
+    {
+      "text": "Ông chiêm nghiệm về đời người.",
+      "spoken": "Ông chiêm nghiệm về đời người.",
+      "kind": "line",
+      "name": "59c49d116e76f090"
+    },
+    {
+      "text": "tinh tế",
+      "spoken": "tinh tế",
+      "kind": "word",
+      "name": "35da2441fb0a527a"
+    },
+    {
+      "text": "Cách ứng xử ấy thật tinh tế.",
+      "spoken": "Cách ứng xử ấy thật tinh tế.",
+      "kind": "line",
+      "name": "a6784532b147e154"
+    },
+    {
+      "text": "ba",
+      "spoken": "ba",
+      "kind": "word",
+      "name": "7a534387349bf23b"
+    },
+    {
+      "text": "A, áo.",
+      "spoken": "A, áo.",
+      "kind": "alphabet",
+      "name": "75d17c88e4aee7e8"
+    },
+    {
+      "text": "Á, ăn.",
+      "spoken": "Á, ăn.",
+      "kind": "alphabet",
+      "name": "ae5041485cb32c9f"
+    },
+    {
+      "text": "Ớ, ấm.",
+      "spoken": "Ớ, ấm.",
+      "kind": "alphabet",
+      "name": "ee12f20ee524843e"
+    },
+    {
+      "text": "Bê, ba.",
+      "spoken": "Bê, ba.",
+      "kind": "alphabet",
+      "name": "81cf3dcdd62f5c39"
+    },
+    {
+      "text": "Xê, cá.",
+      "spoken": "Xê, cá.",
+      "kind": "alphabet",
+      "name": "765d6507191b83da"
+    },
+    {
+      "text": "Dê, con dê.",
+      "spoken": "Dê, con dê.",
+      "kind": "alphabet",
+      "name": "557d804f0d1953c6"
+    },
+    {
+      "text": "Đê, đèn.",
+      "spoken": "Đê, đèn.",
+      "kind": "alphabet",
+      "name": "5fe7e9f71bb62cb3"
+    },
+    {
+      "text": "E, em.",
+      "spoken": "E, em.",
+      "kind": "alphabet",
+      "name": "64e5ef5979675144"
+    },
+    {
+      "text": "Ê, ếch.",
+      "spoken": "Ê, ếch.",
+      "kind": "alphabet",
+      "name": "e2b51084bccfbc25"
+    },
+    {
+      "text": "Giê, gà.",
+      "spoken": "Giê, gà.",
+      "kind": "alphabet",
+      "name": "eb50adafc2e48b53"
+    },
+    {
+      "text": "Hát, hoa.",
+      "spoken": "Hát, hoa.",
+      "kind": "alphabet",
+      "name": "732d5d3d8db17878"
+    },
+    {
+      "text": "I ngắn, in.",
+      "spoken": "I ngắn, in.",
+      "kind": "alphabet",
+      "name": "0d57807df2f56fa9"
+    },
+    {
+      "text": "Ca, kem.",
+      "spoken": "Ca, kem.",
+      "kind": "alphabet",
+      "name": "29e52efeccdfde01"
+    },
+    {
+      "text": "E lờ, lá.",
+      "spoken": "E lờ, lá.",
+      "kind": "alphabet",
+      "name": "0704f69978865eea"
+    },
+    {
+      "text": "Em mờ, mây.",
+      "spoken": "Em mờ, mây.",
+      "kind": "alphabet",
+      "name": "9bf51b1a125368e7"
+    },
+    {
+      "text": "En nờ, nón.",
+      "spoken": "En nờ, nón.",
+      "kind": "alphabet",
+      "name": "c4dc192cdd04c198"
+    },
+    {
+      "text": "O, ong.",
+      "spoken": "O, ong.",
+      "kind": "alphabet",
+      "name": "09c39b679a0aac09"
+    },
+    {
+      "text": "Ô, ô tô.",
+      "spoken": "Ô, ô tô.",
+      "kind": "alphabet",
+      "name": "18977b775682347f"
+    },
+    {
+      "text": "Ơ, ớt.",
+      "spoken": "Ơ, ớt.",
+      "kind": "alphabet",
+      "name": "14029e07433f1dda"
+    },
+    {
+      "text": "Pê, pin.",
+      "spoken": "Pê, pin.",
+      "kind": "alphabet",
+      "name": "ccb18b1b20bcdab5"
+    },
+    {
+      "text": "Quy, quả.",
+      "spoken": "Quy, quả.",
+      "kind": "alphabet",
+      "name": "c3c396593263618c"
+    },
+    {
+      "text": "E rờ, rổ.",
+      "spoken": "E rờ, rổ.",
+      "kind": "alphabet",
+      "name": "c2c994d914064924"
+    },
+    {
+      "text": "Ét xì, sữa.",
+      "spoken": "Ét xì, sữa.",
+      "kind": "alphabet",
+      "name": "c1ce7a5350c44b5d"
+    },
+    {
+      "text": "Tê, tay.",
+      "spoken": "Tê, tay.",
+      "kind": "alphabet",
+      "name": "72386dc084b3b6c6"
+    },
+    {
+      "text": "U, uống.",
+      "spoken": "U, uống.",
+      "kind": "alphabet",
+      "name": "2c89f1ebc4e2061e"
+    },
+    {
+      "text": "Ư, ướt.",
+      "spoken": "Ư, ướt.",
+      "kind": "alphabet",
+      "name": "acfd95891d0d9826"
+    },
+    {
+      "text": "Vê, voi.",
+      "spoken": "Vê, voi.",
+      "kind": "alphabet",
+      "name": "8ecaa0f7a575211a"
+    },
+    {
+      "text": "Ích xì, xe.",
+      "spoken": "Ích xì, xe.",
+      "kind": "alphabet",
+      "name": "6d065c310efde6bf"
+    },
+    {
+      "text": "I dài, y tá.",
+      "spoken": "I dài, y tá.",
+      "kind": "alphabet",
+      "name": "bc7c32cacf1b2408"
+    },
+    {
+      "text": "Con chim.",
+      "spoken": "Con chim.",
+      "kind": "alphabet",
+      "name": "8739d864fe40b123"
+    },
+    {
+      "text": "Cái ghế.",
+      "spoken": "Cái ghế.",
+      "kind": "alphabet",
+      "name": "cef42ea59fcf46de"
+    },
+    {
+      "text": "Cơn gió.",
+      "spoken": "Cơn gió.",
+      "kind": "alphabet",
+      "name": "020e5680dd5356fc"
+    },
+    {
+      "text": "Cái khăn.",
+      "spoken": "Cái khăn.",
+      "kind": "alphabet",
+      "name": "8fb8740828f75f05"
+    },
+    {
+      "text": "Bắp ngô.",
+      "spoken": "Bắp ngô.",
+      "kind": "alphabet",
+      "name": "4b72549f7e4dd0ff"
+    },
+    {
+      "text": "Nghỉ ngơi.",
+      "spoken": "Nghỉ ngơi.",
+      "kind": "alphabet",
+      "name": "8a3f5aebdde9ebd3"
+    },
+    {
+      "text": "Ngôi nhà.",
+      "spoken": "Ngôi nhà.",
+      "kind": "alphabet",
+      "name": "9280fb1d55ee5859"
+    },
+    {
+      "text": "Đường phố.",
+      "spoken": "Đường phố.",
+      "kind": "alphabet",
+      "name": "48598ec59d7fa59e"
+    },
+    {
+      "text": "Quả cam.",
+      "spoken": "Quả cam.",
+      "kind": "alphabet",
+      "name": "baac8c4a3b148f8c"
+    },
+    {
+      "text": "Con thỏ.",
+      "spoken": "Con thỏ.",
+      "kind": "alphabet",
+      "name": "61f345d51ff27cdb"
+    },
+    {
+      "text": "Cây tre.",
+      "spoken": "Cây tre.",
+      "kind": "alphabet",
+      "name": "2dd998e854edc172"
+    },
+    {
+      "text": "Con ma.",
+      "spoken": "Con ma.",
+      "kind": "alphabet",
+      "name": "e9630d7c92235370"
+    },
+    {
+      "text": "Mặn mà.",
+      "spoken": "Mặn mà.",
+      "kind": "alphabet",
+      "name": "2c0e5e6fdd4b8ab6"
+    },
+    {
+      "text": "Gò má.",
+      "spoken": "Gò má.",
+      "kind": "alphabet",
+      "name": "3f0977b4e8facf16"
+    },
+    {
+      "text": "Mồ mả.",
+      "spoken": "Mồ mả.",
+      "kind": "alphabet",
+      "name": "2437c59e0bb94947"
+    },
+    {
+      "text": "Mã số.",
+      "spoken": "Mã số.",
+      "kind": "alphabet",
+      "name": "26f0b7abe5a02d61"
+    },
+    {
+      "text": "Cây mạ.",
+      "spoken": "Cây mạ.",
+      "kind": "alphabet",
+      "name": "c1be2e1a48d1faad"
+    }
+  ]
+}

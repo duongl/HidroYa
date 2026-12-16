@@ -1,0 +1,72 @@
+import assert from "node:assert/strict";
+import { existsSync } from "node:fs";
+import { codes, languages, lexicon, skills } from "../src/data.ts";
+import { alphabets } from "../src/phonetics.ts";
+import { poses, guidance, articulation } from "../src/app/articulation.ts";
+import { hira, ids } from "../src/voices.ts";
+import audio from "../src/audio.json" with { type: "json" };
+
+const labels = (group) => group.items.map((item) => item.label).join("");
+assert.equal(labels(alphabets.en[0]), "ABCDEFGHIJKLMNOPQRSTUVWXYZ");
+assert.equal(labels(alphabets.vi[0]), "AĂÂBCDĐEÊGHIKLMNOÔƠPQRSTUƯVXY");
+assert.deepEqual(
+  alphabets.vi.map((g) => g.items.length),
+  [29, 11, 6],
+);
+assert.deepEqual(
+  alphabets.zh.map((g) => g.items.length),
+  [23, 39, 5],
+);
+assert.equal(alphabets.zh[1].items.filter((s) => s.label === "-i").length, 2);
+for (const name of ["nasal", "n", "ng", "nh"]) {
+  assert.equal(articulation(name, null).nasal, 1);
+  assert.equal(articulation(name, 1.6).closure, 0);
+}
+for (const name of ["closed", "tip", "back", "palatal"]) {
+  assert.equal(articulation(name, 0.5).closure, 1);
+  assert.equal(articulation(name, 1.65).closure, 0);
+}
+assert.equal(articulation("lip", null).bite, 1);
+assert.equal(articulation("i-open-ng", 2.5).nasal, 0.5);
+assert.equal(articulation("i-open-ng", 3).nasal, 1);
+for (const id of ids) {
+  if (id === "ja") {
+    for (const c of hira.replaceAll(" ", "")) {
+      assert(audio.ja[c]);
+      assert.equal(
+        audio.ja[c],
+        audio.ja[String.fromCharCode(c.charCodeAt(0) + 96)],
+      );
+    }
+    continue;
+  }
+  for (const group of alphabets[id.slice(0, 2)]) {
+    for (const item of group.items) {
+      assert(audio[id][item.audio], id + " " + item.label);
+      for (const key of item.pose.split("-")) assert(poses[key], key);
+      for (const t of [null, 0, 0.25, 0.8, 1.3, 2.1, 4]) {
+        const frame = articulation(item.pose, t);
+        assert(frame.pose.every(Number.isFinite), item.pose);
+        if (t === null || t === 4) assert(frame.done);
+      }
+      assert.doesNotMatch(guidance(item.pose), /undefined/);
+    }
+  }
+}
+assert.equal(codes.length, 4);
+assert.equal(skills.length, 4);
+for (const code of codes) {
+  const course = languages[code],
+    words = lexicon(code);
+  assert.equal(words.length, course.levels.length * 3);
+  assert.equal(new Set(words.map((w) => w.word)).size, words.length);
+  assert(existsSync("public/" + code + ".webp"));
+  assert.equal(course.words.split(" ").length, 4);
+  for (const w of words)
+    assert(
+      Object.values(w).every(
+        (v) => typeof v === "string" && v.trim().length > 0,
+      ),
+    );
+  console.log(code, course.levels.length, "groups", words.length, "entries");
+}

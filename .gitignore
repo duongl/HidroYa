@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.env*
+!.env.example
+.vercel/
+*.tsbuildinfo
+*.b64
+*.log
+tmp/
+next-env.d.ts
+*.bundle
+__pycache__/
