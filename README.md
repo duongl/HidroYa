@@ -2,6 +2,30 @@
 
 Ứng dụng Next.js và TypeScript cho người học tiếng Nhật, Trung, Anh và Việt. Học thử không cần tài khoản. Giao diện dùng Montserrat từ BenLuc Review và font hệ thống cho chữ Nhật, Trung. Tệp giấy phép ở [public/Montserrat-OFL.txt](public/Montserrat-OFL.txt).
 
+## Khám phá HidroYa
+
+[Học thử trên website](https://hidroya.vercel.app) · [Thư viện 204 ảnh](assets/pr/README.md) · [Gợi ý bài đăng Facebook](assets/pr/bai-dang.txt)
+
+| [Tiếng Nhật](assets/pr/nhat/README.md) | [Tiếng Trung](assets/pr/trung/README.md) |
+| --- | --- |
+| ![Học tiếng Nhật](assets/pr/nhat/05-trang-chu.jpg) | ![Học tiếng Trung](assets/pr/trung/05-trang-chu.jpg) |
+| **[Tiếng Anh](assets/pr/anh/README.md)** | **[Tiếng Việt](assets/pr/viet/README.md)** |
+| ![Học tiếng Anh](assets/pr/anh/05-trang-chu.jpg) | ![Học tiếng Việt](assets/pr/viet/05-trang-chu.jpg) |
+
+| Khẩu hình 3D khi đọc kana | Luồng hơi khi đọc vận mẫu Pinyin |
+| --- | --- |
+| ![Mặt cắt 3D](assets/pr/nhat/30-mo-hinh-3d.jpg) | ![Nét vẽ 2D](assets/pr/trung/33-van-mau.jpg) |
+
+<details>
+<summary>Xem bốn ảnh chụp gốc của chủ dự án</summary>
+
+![Nhật](assets/pr/anh-goc/01-tieng-nhat.png)
+![Trung](assets/pr/anh-goc/02-tieng-trung.png)
+![Anh](assets/pr/anh-goc/03-tieng-anh.png)
+![Việt](assets/pr/anh-goc/04-tieng-viet.png)
+
+</details>
+
 ## Chạy trên máy
 
 Dùng Node.js 24 và npm. Tại thư mục dự án, chạy `npm ci`, sau đó `npm run dev` và mở [localhost](http://localhost:3000). Khi phụ thuộc đã được cài, có thể bỏ qua bước đầu. Chạy `npm run build` rồi `npm start` để xem bản production.

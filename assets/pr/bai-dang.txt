@@ -1,0 +1,10 @@
+Nếu có 5 phút để học một từ mới, bạn sẽ chọn tiếng Nhật, Trung, Anh hay Việt? 🌸
+
+Mình vừa làm HidroYa để mọi người có thể nghe một từ, xem cách đặt lưỡi qua hình 2D hoặc 3D rồi tự ghi âm và nghe lại. Gặp từ muốn ôn, bạn chỉ cần bấm dấu trang để lưu vào sổ tay.
+
+Bạn có thể học thử ngay, hoặc đăng nhập Google để mở lại sổ tay trên thiết bị khác.
+
+Thử một bài tại https://hidroya.vercel.app
+Bạn muốn mình bổ sung chủ đề nào tiếp theo?
+
+#HidroYa #HocNgoaiNgu #LuyenPhatAm

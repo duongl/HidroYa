@@ -1,0 +1,197 @@
+# Tiếng Anh
+
+[Tất cả chủ đề](../README.md)
+
+Chọn ảnh để xem kích thước gốc. Các thao tác ghi âm dùng tín hiệu thử của Chrome.
+
+### Ảnh bìa dọc
+
+[![Ảnh bìa dọc](01-bia.jpg)](01-bia.jpg)
+
+### Trang chủ trên điện thoại
+
+[![Trang chủ trên điện thoại](02-story.jpg)](02-story.jpg)
+
+### Toàn trang trên điện thoại
+
+[![Toàn trang trên điện thoại](03-dien-thoai.jpg)](03-dien-thoai.jpg)
+
+### Menu điện thoại
+
+[![Menu điện thoại](04-menu.jpg)](04-menu.jpg)
+
+### Trang chủ máy tính
+
+[![Trang chủ máy tính](05-trang-chu.jpg)](05-trang-chu.jpg)
+
+### Toàn trang máy tính
+
+[![Toàn trang máy tính](06-toan-trang.jpg)](06-toan-trang.jpg)
+
+### Chuyển ngôn ngữ
+
+[![Chuyển ngôn ngữ](07-ngon-ngu.jpg)](07-ngon-ngu.jpg)
+
+### Tạm dừng hiệu ứng
+
+[![Tạm dừng hiệu ứng](08-tam-dung.jpg)](08-tam-dung.jpg)
+
+### Giới thiệu
+
+[![Giới thiệu](09-gioi-thieu.jpg)](09-gioi-thieu.jpg)
+
+### Lộ trình học
+
+[![Lộ trình học](10-lo-trinh.jpg)](10-lo-trinh.jpg)
+
+### Ôn luyện theo cấp độ
+
+[![Ôn luyện theo cấp độ](11-on-luyen.jpg)](11-on-luyen.jpg)
+
+### Tài liệu ôn thi và đề mẫu
+
+[![Tài liệu ôn thi và đề mẫu](12-tai-lieu.jpg)](12-tai-lieu.jpg)
+
+### Giọng đọc OmniVoice
+
+[![Giọng đọc OmniVoice](13-giong-doc.jpg)](13-giong-doc.jpg)
+
+### Từ vựng và mẫu câu
+
+[![Từ vựng và mẫu câu](14-tu-vung.jpg)](14-tu-vung.jpg)
+
+### Đổi từ vựng hôm nay
+
+[![Đổi từ vựng hôm nay](15-tu-hom-nay.jpg)](15-tu-hom-nay.jpg)
+
+### Sổ tay trước khi lưu
+
+[![Sổ tay trước khi lưu](16-so-trong.jpg)](16-so-trong.jpg)
+
+### Tra từ, phiên âm, nghĩa và ví dụ
+
+[![Tra từ, phiên âm, nghĩa và ví dụ](17-tu-dien.jpg)](17-tu-dien.jpg)
+
+### Sổ tay đã lưu từ
+
+[![Sổ tay đã lưu từ](18-so-tay.jpg)](18-so-tay.jpg)
+
+### Tra từ ngay khi gõ
+
+[![Tra từ ngay khi gõ](18-tra-nhanh.jpg)](18-tra-nhanh.jpg)
+
+### Đăng nhập ở chế độ khách
+
+[![Đăng nhập ở chế độ khách](19-dang-nhap.jpg)](19-dang-nhap.jpg)
+
+### Thông tin cá nhân trước đăng nhập
+
+[![Thông tin cá nhân trước đăng nhập](19-ho-so.jpg)](19-ho-so.jpg)
+
+### Luyện nghe
+
+[![Luyện nghe](20-nghe.jpg)](20-nghe.jpg)
+
+### Hoàn thành bài nghe
+
+[![Hoàn thành bài nghe](20-nghe-xong.jpg)](20-nghe-xong.jpg)
+
+### Luyện nói
+
+[![Luyện nói](21-noi.jpg)](21-noi.jpg)
+
+### Đang ghi âm bằng mic thử nghiệm
+
+[![Đang ghi âm bằng mic thử nghiệm](21-noi-ghi.jpg)](21-noi-ghi.jpg)
+
+### Nghe lại bản ghi thử
+
+[![Nghe lại bản ghi thử](21-noi-phat-lai.jpg)](21-noi-phat-lai.jpg)
+
+### Hoàn thành bài nói
+
+[![Hoàn thành bài nói](21-noi-xong.jpg)](21-noi-xong.jpg)
+
+### Luyện đọc
+
+[![Luyện đọc](22-doc.jpg)](22-doc.jpg)
+
+### Hoàn thành bài đọc
+
+[![Hoàn thành bài đọc](22-doc-xong.jpg)](22-doc-xong.jpg)
+
+### Luyện viết
+
+[![Luyện viết](23-viet.jpg)](23-viet.jpg)
+
+### Mở gợi ý khi viết
+
+[![Mở gợi ý khi viết](23-viet-goi-y.jpg)](23-viet-goi-y.jpg)
+
+### Phản hồi khi nhập sai
+
+[![Phản hồi khi nhập sai](23-viet-thu-lai.jpg)](23-viet-thu-lai.jpg)
+
+### Hoàn thành bài viết
+
+[![Hoàn thành bài viết](23-viet-xong.jpg)](23-viet-xong.jpg)
+
+### Đã luyện đủ bốn kỹ năng
+
+[![Đã luyện đủ bốn kỹ năng](24-tien-do.jpg)](24-tien-do.jpg)
+
+### Khẩu hình 3D cắt nghiêng
+
+[![Khẩu hình 3D cắt nghiêng](30-mo-hinh-3d.jpg)](30-mo-hinh-3d.jpg)
+
+### Khẩu hình 3D chính diện
+
+[![Khẩu hình 3D chính diện](31-chinh-dien.jpg)](31-chinh-dien.jpg)
+
+### Nét vẽ 2D · Chữ cái và IPA
+
+[![Nét vẽ 2D · Chữ cái và IPA](32-chu-cai.jpg)](32-chu-cai.jpg)
+
+### Ẩn chú thích khẩu hình
+
+[![Ẩn chú thích khẩu hình](35-an-nhan.jpg)](35-an-nhan.jpg)
+
+### Phím chuyển âm và nghe chậm trên điện thoại
+
+[![Phím chuyển âm và nghe chậm trên điện thoại](36-nghe-cham.jpg)](36-nghe-cham.jpg)
+
+### Tra từ trực tiếp từ bảng âm
+
+[![Tra từ trực tiếp từ bảng âm](37-tra-tu-theo-am.jpg)](37-tra-tu-theo-am.jpg)
+
+### Khu vực video phát âm và liên kết YouTube
+
+[![Khu vực video phát âm và liên kết YouTube](38-video.jpg)](38-video.jpg)
+
+### Từ vựng và mẫu câu · A2
+
+[![Từ vựng và mẫu câu · A2](41-mau-cau.jpg)](41-mau-cau.jpg)
+
+### Từ vựng và mẫu câu · B1
+
+[![Từ vựng và mẫu câu · B1](42-mau-cau.jpg)](42-mau-cau.jpg)
+
+### Từ vựng và mẫu câu · B2
+
+[![Từ vựng và mẫu câu · B2](43-mau-cau.jpg)](43-mau-cau.jpg)
+
+### Từ vựng và mẫu câu · C1
+
+[![Từ vựng và mẫu câu · C1](44-mau-cau.jpg)](44-mau-cau.jpg)
+
+### Từ vựng và mẫu câu · C2
+
+[![Từ vựng và mẫu câu · C2](45-mau-cau.jpg)](45-mau-cau.jpg)
+
+### Từ vựng và mẫu câu · IELTS
+
+[![Từ vựng và mẫu câu · IELTS](46-mau-cau.jpg)](46-mau-cau.jpg)
+
+### Từ vựng và mẫu câu · TOEIC
+
+[![Từ vựng và mẫu câu · TOEIC](47-mau-cau.jpg)](47-mau-cau.jpg)
