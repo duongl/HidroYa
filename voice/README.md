@@ -1,6 +1,6 @@
 # Giọng đọc HidroYa
 
-Nút loa phát MP3 được dựng trước bằng [OmniVoice](https://github.com/k2-fsa/OmniVoice). Trình duyệt dùng cùng bộ âm thanh trên mọi máy. Khi nghe chậm, trình phát giảm tốc độ và giữ cao độ. Hệ thống hiện đọc các từ và câu có trong bài học. Không có API gửi văn bản tự do đến GPU.
+Nút loa phát MP3 được dựng trước bằng [OmniVoice](https://github.com/k2-fsa/OmniVoice). Trình duyệt dùng cùng bộ âm thanh trên mọi máy. Khi nghe chậm, trình phát giảm tốc độ và giữ cao độ. Kho MP3 gồm từ, câu trong bài học và từ gợi ý của bảng âm. Văn bản tự nhập ngoài kho dùng chức năng đọc của trình duyệt. Không có API gửi văn bản tự do đến GPU.
 
 ## Nguồn và giới hạn
 

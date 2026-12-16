@@ -213,7 +213,9 @@ function Mouth({
 export function Pronounce({
   code,
   onLookup,
+  accents,
 }: {
+  accents: React.ReactNode;
   code: Lang;
   onLookup: (word: string) => void;
 }) {
@@ -235,8 +237,6 @@ export function Pronounce({
   function select(i: number) {
     setIndex(i);
     play(group.items[i]);
-    if (matchMedia("(max-width: 800px)").matches)
-      detail.current?.scrollIntoView({ block: "start" });
   }
   function move(direction: number, vertical = false) {
     const table = grid.current;
@@ -269,8 +269,11 @@ export function Pronounce({
     const active = table.children[next] as HTMLButtonElement;
     if (table.contains(document.activeElement))
       active.focus({ preventScroll: true });
-    if (matchMedia("(min-width: 801px)").matches)
-      active.scrollIntoView({ block: "nearest" });
+    const offset =
+      active.getBoundingClientRect().top - table.getBoundingClientRect().top;
+    if (offset < 0) table.scrollTop += offset;
+    else if (offset + active.offsetHeight > table.clientHeight)
+      table.scrollTop += offset + active.offsetHeight - table.clientHeight;
   }
   const onArrow = useEffectEvent((e: KeyboardEvent) => {
     if (
@@ -350,23 +353,6 @@ export function Pronounce({
               </button>
             </div>
           </div>
-          <div className="sound-words">
-            <span>
-              <BookOpen size={16} />
-              Tra từ
-            </span>
-            {soundWords(code, sound.example).map(({ word, reading }, slot) => (
-              <button
-                key={slot}
-                onClick={() => onLookup(word)}
-                aria-haspopup="dialog"
-                title={"Tra từ " + word}
-              >
-                <b lang={code}>{word}</b>
-                {reading && reading !== word && <span>{reading}</span>}
-              </button>
-            ))}
-          </div>
           <Mouth sound={sound} playback={playback} />
           <div className="sound-controls">
             <button className="primary" onClick={() => play(sound)}>
@@ -378,9 +364,6 @@ export function Pronounce({
               Nghe chậm
             </button>
           </div>
-          <p>
-            {guidance(sound.pose)} {sound.note}
-          </p>
         </div>
         <section className="sound-chart">
           <h3>
@@ -400,6 +383,7 @@ export function Pronounce({
                     stopVoice();
                     setIndex(0);
                     setTab(i);
+                    if (grid.current) grid.current.scrollTop = 0;
                     setPlayback(null);
                   }}
                 >
@@ -408,8 +392,10 @@ export function Pronounce({
               ))}
             </div>
           )}
-          <p>{group.description}</p>
+          {accents}
           <div
+            key={tab}
+            aria-label="Bảng âm, cuộn để xem thêm"
             ref={grid}
             className={"sound-grid " + (code === "ja" ? "five" : "")}
           >
@@ -432,6 +418,37 @@ export function Pronounce({
             )}
           </div>
         </section>
+      </div>
+      <div className="sound-extra">
+        <div className="sound-words">
+          <span>
+            <BookOpen size={16} />
+            Tra từ
+          </span>
+          {soundWords(code, sound.example).map(({ word, reading }, slot) => (
+            <span className="word-pair" key={slot}>
+              <button
+                onClick={() => onLookup(word)}
+                aria-haspopup="dialog"
+                title={"Tra từ " + word}
+              >
+                <b lang={code}>{word}</b>
+                {reading && reading !== word && <span>{reading}</span>}
+              </button>
+              <button
+                className="round"
+                aria-label={"Nghe " + word}
+                onClick={() => listen(word, lang.voice)}
+              >
+                <Volume2 size={16} />
+              </button>
+            </span>
+          ))}
+        </div>
+        <p>
+          {guidance(sound.pose)} {sound.note}
+        </p>
+        <p>{group.description}</p>
       </div>
       <div className="sound-video">
         {video ? (

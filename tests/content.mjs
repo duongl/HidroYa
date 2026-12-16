@@ -111,3 +111,36 @@ for (const code of codes) {
     );
   console.log(code, course.levels.length, "groups", words.length, "entries");
 }
+
+import { recognizer, latin } from "../src/ink.ts";
+import { readFileSync } from "node:fs";
+for (const [term, word] of [
+  ["ni3hao3", "你好"],
+  ["nǐhǎo", "你好"],
+  ["NI HAO", "你好"],
+  ["pa2 shan1", "爬山"],
+  ["xiao4lv4", "效率"],
+  ["xiao4lu:4", "效率"],
+]) {
+  const entries = [...lexicon("zh"), ...soundGlossary("zh")];
+  assert.equal(searchEntries(entries, term, "zh")[0].word, word);
+}
+for (const id of ids)
+  for (const entry of soundGlossary(id.slice(0, 2)))
+    assert(audio[id][entry.word], id + entry.word);
+for (const code of ["ja", "zh"]) {
+  const { letters } = JSON.parse(
+    readFileSync("public/strokes/" + code + ".json", "utf8"),
+  );
+  const recognize = recognizer(letters);
+  for (const { word } of lexicon(code))
+    for (const c of word) {
+      assert(letters[c]?.length, c);
+      const scaled = letters[c].map((line) =>
+        line.map(([x, y]) => [x * 0.8 + 3, y * 0.8 + 7]),
+      );
+      assert.equal(recognize(scaled)[0], c);
+    }
+}
+for (const ch of Object.keys(latin))
+  assert.equal(recognizer(latin)(latin[ch])[0], ch);

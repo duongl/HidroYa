@@ -4,7 +4,7 @@
 
 ## Khám phá HidroYa
 
-[Học thử trên website](https://hidroya.vercel.app) · [Thư viện 204 ảnh](assets/pr/README.md) · [Gợi ý bài đăng Facebook](assets/pr/bai-dang.txt)
+[Học thử trên website](https://hidroya.vercel.app) · [Thư viện 208 ảnh](assets/pr/README.md) · [Gợi ý bài đăng Facebook](assets/pr/bai-dang.txt)
 
 | [Tiếng Nhật](assets/pr/nhat/README.md) | [Tiếng Trung](assets/pr/trung/README.md) |
 | --- | --- |
@@ -38,6 +38,18 @@ Dùng Node.js 24 và npm. Tại thư mục dự án, chạy `npm ci`, sau đó `
 - Sau khi đăng nhập Google, mở **Cá nhân → Đã lưu** rồi chọn ngôn ngữ. Dùng nút **Nhập từ đã lưu trên máy** để chuyển sổ tay khách vào tài khoản đang mở. Các từ lưu khi đã đăng nhập tự đồng bộ với Supabase. Xem [quyền riêng tư](https://hidroya.vercel.app/quyen-rieng-tu).
 - Ở tiếng Nhật, vào **Bổ sung → Tiếng Nhật học đường** từ trang chủ, Ôn luyện hoặc Lộ trình học. Bài “Gặp bạn ở trường” có bốn câu nghe, phần chọn nghĩa và hội thoại song ngữ. Điểm chỉ tính trong lượt ôn, độc lập với JLPT N5–N1. HidroYa tự soạn bài để học kèm [日本語大好き 1 · 愛學日本語](https://www.jlbooks.com.tw/book/book_more.asp?Booksid=1367), chưa đối chiếu nội dung từng trang sách.
 - Nguồn luyện thi gồm [JLPT](https://samplequestions.jlpt.jp/e/index.cgi), [HSK](https://www.chinesetest.cn/), [IELTS](https://ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test), [TOEIC](https://www.ets.org/toeic/test-takers/prepare.html) và [đề mẫu tiếng Việt](https://vietnamesestudies.tdtu.edu.vn/danh-gia-nang-luc-tieng-viet/de-thi-mau).
+
+## Tra từ, nghe và viết tay
+
+- Trong **Tra từ nhanh** và **Từ điển** tiếng Trung, gõ `nǐ hǎo`, `nihao` hoặc `ni3hao3` để tìm 你好. Có thể thay ü bằng v hoặc u:. Kết quả ưu tiên cách đọc khớp thanh điệu, sau đó mở rộng sang các từ gần giống trong kho.
+- Với cả bốn kỹ năng, chọn **Nghe từ**, **Nghe câu**, **Nghe chậm** hoặc **Nghe cụm từ khác**. Nút loa bên cạnh phương án phát từ tương ứng mà không chọn đáp án. Các bài và từ gợi ý dùng MP3 có sẵn. Cụm tự nhập ngoài kho dùng chức năng đọc của trình duyệt, phụ thuộc giọng được hỗ trợ trên máy.
+- Chọn **Viết → Viết tay**. Viết rời từng chữ bằng ngón tay, bút cảm ứng hoặc chuột rồi chọn một trong năm gợi ý gần nhất. Khi viết tiếng Anh và tiếng Việt, viết chữ thường, thêm dấu và khoảng cách qua các nút. Nét bút được so khớp cục bộ theo hình, hướng và thứ tự, có thể nhận sai khi viết liền hoặc khác mẫu.
+- Chọn **Thứ tự nét** trong bài Nhật hoặc Trung để xem mẫu cho từng chữ của đáp án. Chấm màu đánh dấu điểm bắt đầu. Bấm nút phát hoặc đi từng nét bằng hai mũi tên. Mẫu bao phủ từ trong bài, dùng [KanjiVG](https://kanjivg.tagaini.net/) và [Hanzi Writer Data](https://github.com/chanind/hanzi-writer-data). Xem [nguồn và giấy phép](public/strokes/nguon.txt).
+- Trên điện thoại, năm mục điều hướng ở cạnh dưới. Tài khoản ở góc trên bên phải. Trong **Luyện phát âm**, vuốt trong bảng âm để tìm các hàng tiếp theo và giữ khẩu hình trong tầm mắt. Vuốt bên ngoài bảng để xem từ gợi ý, hướng dẫn và video.
+
+| Viết tay tiếng Nhật | Thứ tự nét tiếng Trung |
+| --- | --- |
+| ![Luyện chữ Nhật](assets/pr/nhat/23-viet-viet-tay.jpg) | ![Luyện chữ Hán](assets/pr/trung/23-viet-viet-tay.jpg) |
 
 ## Hiệu ứng theo ngôn ngữ
 
@@ -82,6 +94,8 @@ from pg_tables
 where schemaname = 'hidroya'
 order by tablename;
 ```
+
+[Tệp mẫu OAuth](google-oauth.example.json) chỉ mô tả cấu trúc và địa chỉ chuyển hướng. Lưu tệp thật ngoài thư mục dự án. Ứng dụng đọc thông tin đăng nhập từ biến môi trường, không đọc khóa từ tệp mẫu.
 
 ### Thiết lập dự án mới
 

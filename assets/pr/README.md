@@ -2,7 +2,7 @@
 
 Mở từng album để xem trang chủ trên máy tính và điện thoại, menu, lộ trình, tài liệu, từ điển, sổ tay, các bài tập và bảng phát âm. Tên tệp bắt đầu bằng số để dễ so sánh cùng một thao tác giữa bốn ngôn ngữ.
 
-| [Tiếng Nhật · 51 ảnh](nhat/README.md) | [Tiếng Trung · 49 ảnh](trung/README.md) | [Tiếng Anh · 48 ảnh](anh/README.md) | [Tiếng Việt · 50 ảnh](viet/README.md) |
+| [Tiếng Nhật · 52 ảnh](nhat/README.md) | [Tiếng Trung · 50 ảnh](trung/README.md) | [Tiếng Anh · 49 ảnh](anh/README.md) | [Tiếng Việt · 51 ảnh](viet/README.md) |
 | --- | --- | --- | --- |
 | ![Nhật](nhat/01-bia.jpg) | ![Trung](trung/01-bia.jpg) | ![Anh](anh/01-bia.jpg) | ![Việt](viet/01-bia.jpg) |
 
@@ -21,9 +21,9 @@ Mở từng album để xem trang chủ trên máy tính và điện thoại, me
 
 ## Phạm vi
 
-198 ảnh chụp từ [website công khai](https://hidroya.vercel.app) trong phiên khách, bao gồm các nhóm từ vựng của 26 cấp độ và hướng luyện thi. Các bài tập dùng lượt học mẫu. Mic dùng tín hiệu thử của Chrome. Phần video chỉ chụp giao diện HidroYa. [Trang quyền riêng tư](nhat/50-quyen-rieng-tu.jpg) dùng chung cho bốn ngôn ngữ.
+202 ảnh chụp từ [website công khai](https://hidroya.vercel.app) trong phiên khách, bao gồm các nhóm từ vựng của 26 cấp độ và hướng luyện thi. Các bài tập dùng lượt học mẫu. Mic dùng tín hiệu thử của Chrome. Phần video chỉ chụp giao diện HidroYa. [Trang quyền riêng tư](nhat/50-quyen-rieng-tu.jpg) dùng chung cho bốn ngôn ngữ.
 
-Hai ảnh [tài khoản](minh-hoa/01-tai-khoan.jpg) và [sổ tay sau khi nhập](minh-hoa/02-so-tay.jpg) dùng hồ sơ giả lập trong trình duyệt. Không có thông tin cá nhân, màn hình chọn tài khoản Google hay nội dung riêng của học viên. Cộng thêm bốn ảnh PNG gốc, thư viện có 204 ảnh.
+Hai ảnh [tài khoản](minh-hoa/01-tai-khoan.jpg) và [sổ tay sau khi nhập](minh-hoa/02-so-tay.jpg) dùng hồ sơ giả lập trong trình duyệt. Không có thông tin cá nhân, màn hình chọn tài khoản Google hay nội dung riêng của học viên. Cộng thêm bốn ảnh PNG gốc, thư viện có 208 ảnh.
 
 ## Chụp lại
 

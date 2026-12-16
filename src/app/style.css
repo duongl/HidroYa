@@ -234,8 +234,7 @@ nav > * {
     linear-gradient(-34deg, transparent 43%, white 43% 57%, transparent 57%),
     #20367b;
 }
-.choices,
-nav.expanded {
+.choices {
   position: absolute;
   top: calc(100% + 9px);
   background: white;
@@ -306,7 +305,7 @@ nav.expanded {
   gap: 7px;
   box-shadow: none;
 }
-.onlySmall {
+nav svg {
   display: none;
 }
 .hero {
@@ -920,25 +919,36 @@ audio {
   .top {
     height: 68px;
   }
-  .onlySmall {
-    display: inline-flex;
+  .site:not(.privacy) {
+    padding-bottom: calc(62px + env(safe-area-inset-bottom));
   }
   nav {
-    display: none;
-  }
-  nav.expanded {
-    display: flex;
-    flex-direction: column;
-    gap: 0;
-    align-items: stretch;
-    right: 4%;
+    position: fixed;
+    inset: auto 0 0;
     height: auto;
-    top: 95%;
-    width: 244px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0;
+    background: white;
+    border-top: 1px solid var(--line);
+    box-shadow: 0 -4px 18px #2426450a;
+    padding-bottom: env(safe-area-inset-bottom);
+    color: #62657a;
+    font-size: clamp(10px, 2.78vw, 13px);
   }
-  nav.expanded > * {
-    padding: 14px;
-    justify-content: start;
+  nav > * {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 5px;
+    min-height: 61px;
+  }
+  nav svg {
+    display: block;
+  }
+  .nav-long {
+    display: none;
   }
   .active:after {
     display: none;
@@ -1518,12 +1528,7 @@ dialog.pronunciation {
 .sound-detail {
   scroll-margin-top: 80px;
 }
-@media (min-width: 801px) and (min-height: 760px) {
-  .sound-detail {
-    position: sticky;
-    top: 82px;
-  }
-}
+
 .sound-title {
   display: flex;
   align-items: center;
@@ -1918,4 +1923,498 @@ dialog.pronunciation {
 .privacy p a {
   color: #ab2352;
   text-decoration: underline;
+}
+
+/* Luyá»‡n phÃ¡t Ã¢m: giá»¯ mÃ´ hÃ¬nh vÃ  cÃ¡c phÃ­m trong cÃ¹ng vÃ¹ng nhÃ¬n. */
+dialog.pronunciation {
+  max-height: 95dvh;
+}
+.pronunciation .inside {
+  padding: 0 clamp(12px, 2vw, 24px) 14px;
+}
+.pronunciation .modalTitle {
+  padding: 9px 0;
+}
+.pronunciation .journey {
+  margin-bottom: 8px;
+  height: 56px;
+}
+.pronunciation .journey .traveller {
+  scale: 0.8;
+  transform-origin: bottom left;
+}
+.sound-lab {
+  gap: 20px;
+}
+.sound-title {
+  margin-bottom: 7px;
+}
+.sound-title > b {
+  min-width: 51px;
+  min-height: 44px;
+  padding: 4px 10px;
+  font-size: 22px;
+  border-radius: 12px;
+}
+.sound-title strong {
+  font-size: 16px;
+  margin: 0;
+}
+.sound-title div > span {
+  font-size: 12px;
+}
+.sound-controls {
+  margin-top: 7px;
+}
+.sound-controls :is(.primary, .secondary) {
+  min-height: 37px;
+  font-size: 13px;
+}
+.mouth-mode {
+  margin-bottom: 6px;
+  padding: 3px;
+}
+.mouth-mode button {
+  min-height: 32px;
+}
+.mouth {
+  padding-top: 6px;
+}
+.mouth .sound-tabs button,
+.sound-chart .sound-tabs button {
+  padding: 6px 10px;
+}
+.anatomy,
+.profile-drawing {
+  margin: auto;
+  width: min(100%, 56dvh);
+}
+.sound-chart {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  gap: 7px;
+}
+.sound-chart h3 {
+  line-height: 1.25;
+  font-size: 18px;
+}
+.sound-chart .sound-tabs,
+.sound-chart .accents {
+  margin: 0;
+}
+.sound-chart .accents button {
+  min-height: 31px;
+  padding: 4px;
+  font-size: 12px;
+}
+.sound-grid {
+  overflow-y: auto;
+  overscroll-behavior: auto;
+  scrollbar-width: none;
+  min-height: 0;
+  max-height: clamp(165px, calc(95dvh - 260px), 560px);
+  gap: 5px;
+  padding: 3px;
+  align-content: start;
+}
+.sound-grid::-webkit-scrollbar {
+  display: none;
+}
+.sound-grid button {
+  scroll-margin: 0;
+  min-height: clamp(39px, 5.8dvh, 56px);
+  font-size: 16px;
+  gap: 0;
+  border-radius: 10px;
+}
+.sound-grid small {
+  line-height: 1.15;
+}
+.sound-extra {
+  margin-top: 12px;
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+}
+.sound-extra p {
+  font-size: 13px;
+  margin: 6px 0;
+}
+.sound-words {
+  margin: 0;
+}
+.sound-video {
+  margin-top: 10px;
+  padding-top: 10px;
+}
+@media (max-width: 800px) and (orientation: portrait), (max-width: 610px) {
+  .pronunciation .inside {
+    display: flex;
+    flex-direction: column;
+  }
+  .pronunciation .journey {
+    order: 1;
+    margin: 8px 0 0;
+  }
+  .pronunciation .modalTitle {
+    padding: 5px 0;
+  }
+  .pronunciation .modalTitle h2 {
+    font-size: 18px;
+  }
+  .sound-lab {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: stretch;
+    max-height: clamp(425px, calc(95dvh - 110px), 840px);
+  }
+  .sound-title {
+    gap: 7px;
+    margin-bottom: 5px;
+  }
+  .sound-title strong {
+    font-size: 14px;
+  }
+  .sound-title > b {
+    min-height: 39px;
+    padding: 4px;
+    min-width: 42px;
+    font-size: 20px;
+  }
+  .mouth-mode button {
+    min-height: 29px;
+  }
+  .anatomy,
+  .profile-drawing {
+    width: min(100%, 39dvh);
+  }
+  .mouth .sound-tabs button {
+    font-size: 11px;
+    padding: 5px 10px;
+  }
+  .mouth.drawing {
+    padding: 3px;
+  }
+  .mouth .drawing-bar button {
+    min-height: 25px;
+  }
+  .sound-controls :is(.primary, .secondary) {
+    min-height: 34px;
+    font-size: 12px;
+    padding: 0 4px;
+  }
+  .sound-chart {
+    padding-top: 6px;
+    flex: 0 1 auto;
+    gap: 4px;
+  }
+  .sound-chart h3 {
+    position: absolute;
+    clip-path: inset(50%);
+    height: 1px;
+    width: 1px;
+    overflow: hidden;
+  }
+  .sound-chart .sound-tabs {
+    flex-wrap: nowrap;
+    gap: 4px;
+  }
+  .sound-chart .sound-tabs button {
+    font-size: clamp(10px, 2.85vw, 13px);
+    padding: 7px 0;
+    flex: 1;
+    white-space: nowrap;
+  }
+  .sound-chart .accents button {
+    font-size: 10px;
+  }
+  .sound-grid {
+    flex: 0 1 auto;
+    gap: 4px;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    max-height: none;
+  }
+  .sound-grid button {
+    min-height: 44px;
+    font-size: 15px;
+  }
+  .sound-grid small {
+    font-size: 10px;
+  }
+  .sound-extra {
+    margin: 6px 0 0;
+    padding: 6px 0 0;
+  }
+  .sound-words {
+    gap: 4px;
+    font-size: 11px;
+  }
+  .sound-words button {
+    padding: 3px 7px;
+    font-size: 13px;
+  }
+}
+@media (min-width: 611px) and (max-width: 800px) and (orientation: landscape) {
+  dialog.pronunciation {
+    width: 96vw;
+  }
+  .sound-lab {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 12px;
+  }
+  .sound-chart {
+    border: 0;
+    padding: 0;
+  }
+  .sound-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+  .sound-tabs button {
+    font-size: 11px;
+    padding: 5px;
+  }
+}
+@media (max-height: 650px) {
+  .pronunciation .inside {
+    display: flex;
+    flex-direction: column;
+  }
+  .pronunciation .journey {
+    order: 1;
+  }
+  .pronunciation .modalTitle {
+    padding: 3px 0;
+  }
+  .pronunciation .modalTitle h2 {
+    font-size: 16px;
+  }
+  .sound-title div > span,
+  .sound-chart .accents svg {
+    display: none;
+  }
+  .sound-title > b {
+    min-height: 32px;
+    font-size: 18px;
+  }
+  .sound-chart h3 {
+    font-size: 14px;
+  }
+  .anatomy,
+  .profile-drawing {
+    width: min(100%, 40dvh);
+  }
+  .sound-chart .sound-tabs button {
+    padding: 4px;
+    font-size: 11px;
+  }
+  .sound-grid button {
+    min-height: 39px;
+  }
+}
+@media (min-width: 801px) and (max-height: 650px) {
+  .anatomy,
+  .profile-drawing {
+    width: min(100%, 61dvh);
+  }
+}
+@media (max-height: 500px) and (min-width: 611px) {
+  .sound-chart h3 {
+    display: none;
+  }
+  .sound-grid {
+    max-height: calc(95dvh - 123px);
+  }
+  .mouth-mode button,
+  .mouth .drawing-bar button,
+  .sound-controls :is(.primary, .secondary) {
+    min-height: 25px;
+    font-size: 11px;
+  }
+  .sound-title {
+    margin: 0;
+  }
+  .sound-controls {
+    margin: 2px 0;
+  }
+  .mouth .sound-tabs button {
+    padding: 3px;
+    font-size: 10px;
+  }
+  .mouth-mode {
+    margin-bottom: 2px;
+  }
+  .anatomy,
+  .profile-drawing {
+    width: min(100%, 50dvh);
+  }
+}
+.listen-bar,
+.answer-option,
+.phrase form,
+.ink-row,
+.ink-area {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+}
+.listen-bar,
+.ink-row {
+  flex-wrap: wrap;
+}
+.listen-bar button,
+.ink-row button {
+  background: var(--tint);
+  color: var(--strong);
+  font-weight: 600;
+  padding: 6px 10px;
+  border-radius: 12px;
+  min-height: 36px;
+  font-size: 13px;
+  gap: 5px;
+}
+.listen-bar button:first-child,
+.ink-row button[aria-pressed="true"],
+.candidates button:first-child {
+  background: var(--strong);
+  color: white;
+}
+.phrase,
+.handwriting {
+  margin: 12px 0;
+  font-size: 13px;
+}
+.phrase input {
+  min-width: 0;
+}
+.answer-option .list {
+  min-width: 0;
+  margin: 5px 0;
+}
+.handwriting:has([aria-expanded="true"]) {
+  padding: 12px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+}
+.ink-area {
+  align-items: start;
+  justify-content: center;
+  margin: 10px 0;
+}
+.guide,
+.pad {
+  flex: 1;
+  min-width: 0;
+  max-width: 215px;
+  text-align: center;
+}
+.ink-area svg[viewBox="0 0 100 100"] {
+  width: 100%;
+  display: block;
+  aspect-ratio: 1;
+  outline: 1px solid var(--line);
+  border-radius: 14px;
+  background: white;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 3;
+  margin-bottom: 7px;
+  user-select: none;
+}
+.pad svg {
+  touch-action: none;
+  cursor: crosshair;
+}
+.ink-area .ink-row,
+.candidates {
+  justify-content: center;
+}
+.ink-row {
+  margin: 6px 0;
+}
+.ink-row button {
+  min-width: 32px;
+  padding: 5px 8px;
+}
+.ink-row strong {
+  flex: 1;
+  min-width: 0;
+}
+.ink-row button:disabled {
+  cursor: default;
+}
+.candidates button {
+  font-size: 21px;
+  min-width: 38px;
+}
+.trace {
+  stroke-dasharray: 1;
+  animation: trace-line 0.8s ease-out;
+}
+@keyframes trace-line {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .trace {
+    animation: none;
+  }
+}
+@media (max-width: 420px) {
+  .listen-bar {
+    gap: 4px;
+  }
+  .listen-bar button {
+    padding: 5px 6px;
+    font-size: 11px;
+    gap: 3px;
+  }
+  .ink-area .ink-row {
+    gap: 3px;
+  }
+  .ink-area button {
+    padding: 3px;
+    min-width: 26px;
+  }
+  .handwriting:has([aria-expanded="true"]) {
+    padding: 7px;
+  }
+  .ink-row {
+    gap: 4px;
+  }
+}
+
+.word-pair,
+.sound-words .word-pair {
+  display: inline-flex;
+  align-items: stretch;
+  gap: 0;
+  max-width: 100%;
+  margin: 0;
+}
+.word-pair button:first-child {
+  border-radius: 14px 0 0 14px;
+  padding-inline: 9px 6px;
+}
+.word-pair button.round {
+  border-radius: 0 14px 14px 0;
+  border-left: 1px solid var(--line);
+  width: 32px;
+  height: auto;
+  min-height: 33px;
+  padding: 0;
+}
+.word-pair button:hover {
+  background: var(--line);
+}
+@media (max-width: 390px) {
+  .sound-words > span:first-child {
+    display: none;
+  }
 }

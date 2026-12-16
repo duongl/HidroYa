@@ -485,6 +485,534 @@
       "spoken": "ん",
       "kind": "kana",
       "name": "0602a598940e1b73"
+    },
+    {
+      "text": "雨",
+      "spoken": "あめ",
+      "kind": "word",
+      "name": "eaeaa0e3b6759684"
+    },
+    {
+      "text": "朝",
+      "spoken": "あさ",
+      "kind": "word",
+      "name": "60bbde7847f970ec"
+    },
+    {
+      "text": "犬",
+      "spoken": "いぬ",
+      "kind": "word",
+      "name": "c6da2303c5aef831"
+    },
+    {
+      "text": "家",
+      "spoken": "いえ",
+      "kind": "word",
+      "name": "cecff78e995476cf"
+    },
+    {
+      "text": "海",
+      "spoken": "うみ",
+      "kind": "word",
+      "name": "bbffd4970943bfb7"
+    },
+    {
+      "text": "歌",
+      "spoken": "うた",
+      "kind": "word",
+      "name": "b34ff8f3b4e29168"
+    },
+    {
+      "text": "駅",
+      "spoken": "えき",
+      "kind": "word",
+      "name": "9d4c7c409fa7defc"
+    },
+    {
+      "text": "絵",
+      "spoken": "え",
+      "kind": "word",
+      "name": "4c9cefe8510a01a4"
+    },
+    {
+      "text": "お茶",
+      "spoken": "おちゃ",
+      "kind": "word",
+      "name": "f7a384da7d22978e"
+    },
+    {
+      "text": "音",
+      "spoken": "おと",
+      "kind": "word",
+      "name": "cc96b5809d239f06"
+    },
+    {
+      "text": "傘",
+      "spoken": "かさ",
+      "kind": "word",
+      "name": "07088117ceee90ca"
+    },
+    {
+      "text": "川",
+      "spoken": "かわ",
+      "kind": "word",
+      "name": "a30081fcb1635984"
+    },
+    {
+      "text": "木",
+      "spoken": "き",
+      "kind": "word",
+      "name": "3fd6c4966246da89"
+    },
+    {
+      "text": "切手",
+      "spoken": "きって",
+      "kind": "word",
+      "name": "942b9512de68eb16"
+    },
+    {
+      "text": "車",
+      "spoken": "くるま",
+      "kind": "word",
+      "name": "04439d641ea9e9ef"
+    },
+    {
+      "text": "雲",
+      "spoken": "くも",
+      "kind": "word",
+      "name": "3d92dd2765e0f08a"
+    },
+    {
+      "text": "毛",
+      "spoken": "け",
+      "kind": "word",
+      "name": "cb0fab956fc20f92"
+    },
+    {
+      "text": "消しゴム",
+      "spoken": "けしゴム",
+      "kind": "word",
+      "name": "3bd80bbee5ad0c4f"
+    },
+    {
+      "text": "子供",
+      "spoken": "こども",
+      "kind": "word",
+      "name": "ecef568d095a9d00"
+    },
+    {
+      "text": "声",
+      "spoken": "こえ",
+      "kind": "word",
+      "name": "6d9f23fdb8b6ccd9"
+    },
+    {
+      "text": "魚",
+      "spoken": "さかな",
+      "kind": "word",
+      "name": "9e50e613f0c7daf4"
+    },
+    {
+      "text": "白",
+      "spoken": "しろ",
+      "kind": "word",
+      "name": "cddf9e19ceed90f4"
+    },
+    {
+      "text": "塩",
+      "spoken": "しお",
+      "kind": "word",
+      "name": "37ee8ca59d0cde55"
+    },
+    {
+      "text": "寿司",
+      "spoken": "すし",
+      "kind": "word",
+      "name": "dad2caed9549038e"
+    },
+    {
+      "text": "砂",
+      "spoken": "すな",
+      "kind": "word",
+      "name": "660c16ab960b5fad"
+    },
+    {
+      "text": "世界",
+      "spoken": "せかい",
+      "kind": "word",
+      "name": "9459ac194494e631"
+    },
+    {
+      "text": "先生",
+      "spoken": "せんせい",
+      "kind": "word",
+      "name": "24b201fa914c7b39"
+    },
+    {
+      "text": "空",
+      "spoken": "そら",
+      "kind": "word",
+      "name": "4526ac1649f9cc71"
+    },
+    {
+      "text": "外",
+      "spoken": "そと",
+      "kind": "word",
+      "name": "589c3c0a66fb278e"
+    },
+    {
+      "text": "卵",
+      "spoken": "たまご",
+      "kind": "word",
+      "name": "0bbf675ec3bed40e"
+    },
+    {
+      "text": "竹",
+      "spoken": "たけ",
+      "kind": "word",
+      "name": "c61e7dfb348f60f2"
+    },
+    {
+      "text": "地図",
+      "spoken": "ちず",
+      "kind": "word",
+      "name": "7db61d2764b5bdbe"
+    },
+    {
+      "text": "父",
+      "spoken": "ちち",
+      "kind": "word",
+      "name": "9e264a835ba42bf3"
+    },
+    {
+      "text": "月",
+      "spoken": "つき",
+      "kind": "word",
+      "name": "7cc236c7a866b749"
+    },
+    {
+      "text": "机",
+      "spoken": "つくえ",
+      "kind": "word",
+      "name": "30792665f3f09671"
+    },
+    {
+      "text": "手",
+      "spoken": "て",
+      "kind": "word",
+      "name": "a80396b5801eb319"
+    },
+    {
+      "text": "手紙",
+      "spoken": "てがみ",
+      "kind": "word",
+      "name": "d15595c188fd645f"
+    },
+    {
+      "text": "鳥",
+      "spoken": "とり",
+      "kind": "word",
+      "name": "280731233072169f"
+    },
+    {
+      "text": "時計",
+      "spoken": "とけい",
+      "kind": "word",
+      "name": "ae617c122f2c49cf"
+    },
+    {
+      "text": "夏",
+      "spoken": "なつ",
+      "kind": "word",
+      "name": "fc14d206d12480dc"
+    },
+    {
+      "text": "名前",
+      "spoken": "なまえ",
+      "kind": "word",
+      "name": "9838923835773585"
+    },
+    {
+      "text": "肉",
+      "spoken": "にく",
+      "kind": "word",
+      "name": "97d1692c8311b6a3"
+    },
+    {
+      "text": "庭",
+      "spoken": "にわ",
+      "kind": "word",
+      "name": "4cfec70b5f5a7e58"
+    },
+    {
+      "text": "布",
+      "spoken": "ぬの",
+      "kind": "word",
+      "name": "f994532126a84660"
+    },
+    {
+      "text": "ぬいぐるみ",
+      "spoken": "ぬいぐるみ",
+      "kind": "word",
+      "name": "c15a4b766075885e"
+    },
+    {
+      "text": "猫",
+      "spoken": "ねこ",
+      "kind": "word",
+      "name": "abf83ee390c8b880"
+    },
+    {
+      "text": "寝る",
+      "spoken": "ねる",
+      "kind": "word",
+      "name": "32f037d8ddc570d8"
+    },
+    {
+      "text": "飲む",
+      "spoken": "のむ",
+      "kind": "word",
+      "name": "5a12383ff053ca85"
+    },
+    {
+      "text": "野原",
+      "spoken": "のはら",
+      "kind": "word",
+      "name": "4b74b147c7930164"
+    },
+    {
+      "text": "花",
+      "spoken": "はな",
+      "kind": "word",
+      "name": "8de8a0f60bee40b9"
+    },
+    {
+      "text": "春",
+      "spoken": "はる",
+      "kind": "word",
+      "name": "2b5b743f54b32d22"
+    },
+    {
+      "text": "火",
+      "spoken": "ひ",
+      "kind": "word",
+      "name": "c804bf896037e87f"
+    },
+    {
+      "text": "人",
+      "spoken": "ひと",
+      "kind": "word",
+      "name": "0c53ef835283e4ed"
+    },
+    {
+      "text": "冬",
+      "spoken": "ふゆ",
+      "kind": "word",
+      "name": "aca804d8a3c90c3b"
+    },
+    {
+      "text": "船",
+      "spoken": "ふね",
+      "kind": "word",
+      "name": "c1fe172bc25b874a"
+    },
+    {
+      "text": "部屋",
+      "spoken": "へや",
+      "kind": "word",
+      "name": "3e4fec752a01c92e"
+    },
+    {
+      "text": "蛇",
+      "spoken": "へび",
+      "kind": "word",
+      "name": "15dde5c0c5bc2edc"
+    },
+    {
+      "text": "星",
+      "spoken": "ほし",
+      "kind": "word",
+      "name": "3f2fc8f88fa2cce9"
+    },
+    {
+      "text": "窓",
+      "spoken": "まど",
+      "kind": "word",
+      "name": "83366d85973f61b8"
+    },
+    {
+      "text": "町",
+      "spoken": "まち",
+      "kind": "word",
+      "name": "ec3ffea55c0ea86d"
+    },
+    {
+      "text": "水",
+      "spoken": "みず",
+      "kind": "word",
+      "name": "6af76aacc870666c"
+    },
+    {
+      "text": "耳",
+      "spoken": "みみ",
+      "kind": "word",
+      "name": "2b2c81ec81d87bb2"
+    },
+    {
+      "text": "虫",
+      "spoken": "むし",
+      "kind": "word",
+      "name": "aba93f521624a778"
+    },
+    {
+      "text": "村",
+      "spoken": "むら",
+      "kind": "word",
+      "name": "dcf76689f2776f41"
+    },
+    {
+      "text": "目",
+      "spoken": "め",
+      "kind": "word",
+      "name": "10a5227a1d23c69d"
+    },
+    {
+      "text": "眼鏡",
+      "spoken": "めがね",
+      "kind": "word",
+      "name": "b0a7b6501a2da76a"
+    },
+    {
+      "text": "森",
+      "spoken": "もり",
+      "kind": "word",
+      "name": "27abdcf1ab9d31c1"
+    },
+    {
+      "text": "桃",
+      "spoken": "もも",
+      "kind": "word",
+      "name": "608f03ad28190f9c"
+    },
+    {
+      "text": "山",
+      "spoken": "やま",
+      "kind": "word",
+      "name": "5dc74763dd288373"
+    },
+    {
+      "text": "野菜",
+      "spoken": "やさい",
+      "kind": "word",
+      "name": "14e0458f3c05789d"
+    },
+    {
+      "text": "雪",
+      "spoken": "ゆき",
+      "kind": "word",
+      "name": "b585252a7dce982f"
+    },
+    {
+      "text": "夢",
+      "spoken": "ゆめ",
+      "kind": "word",
+      "name": "2c756029aabf8155"
+    },
+    {
+      "text": "夜",
+      "spoken": "よる",
+      "kind": "word",
+      "name": "a16a8891ad737255"
+    },
+    {
+      "text": "読む",
+      "spoken": "よむ",
+      "kind": "word",
+      "name": "66cf7a5b464cbfbd"
+    },
+    {
+      "text": "来年",
+      "spoken": "らいねん",
+      "kind": "word",
+      "name": "12518f311c249ed9"
+    },
+    {
+      "text": "来月",
+      "spoken": "らいげつ",
+      "kind": "word",
+      "name": "4581474d92286ce7"
+    },
+    {
+      "text": "りんご",
+      "spoken": "りんご",
+      "kind": "word",
+      "name": "6139cf12517582c7"
+    },
+    {
+      "text": "りす",
+      "spoken": "りす",
+      "kind": "word",
+      "name": "9f8a4d4903650090"
+    },
+    {
+      "text": "留守",
+      "spoken": "るす",
+      "kind": "word",
+      "name": "31ceb0f3d6a480e1"
+    },
+    {
+      "text": "留守番",
+      "spoken": "るすばん",
+      "kind": "word",
+      "name": "c1fee65c0d592684"
+    },
+    {
+      "text": "冷蔵庫",
+      "spoken": "れいぞうこ",
+      "kind": "word",
+      "name": "a3beea646cb5b465"
+    },
+    {
+      "text": "練習",
+      "spoken": "れんしゅう",
+      "kind": "word",
+      "name": "277c9e2af4e5a80a"
+    },
+    {
+      "text": "六",
+      "spoken": "ろく",
+      "kind": "word",
+      "name": "2a72f7f86b4f0491"
+    },
+    {
+      "text": "廊下",
+      "spoken": "ろうか",
+      "kind": "word",
+      "name": "d1a5fe68e9f66d94"
+    },
+    {
+      "text": "私",
+      "spoken": "わたし",
+      "kind": "word",
+      "name": "298bdc20e361b274"
+    },
+    {
+      "text": "分かる",
+      "spoken": "わかる",
+      "kind": "word",
+      "name": "ba952f8f94a0ded5"
+    },
+    {
+      "text": "本を読む",
+      "spoken": "ほんをよむ",
+      "kind": "word",
+      "name": "2ece126295e1c07f"
+    },
+    {
+      "text": "パン",
+      "spoken": "パン",
+      "kind": "word",
+      "name": "9120aeb5b13d89ac"
     }
   ],
   "zh": [
@@ -1111,6 +1639,366 @@
       "spoken": "好吗？",
       "kind": "alphabet",
       "name": "c5d4b327ce5c2e54"
+    },
+    {
+      "text": "八月",
+      "spoken": "八月",
+      "kind": "word",
+      "name": "e661512d9c101b23"
+    },
+    {
+      "text": "爬山",
+      "spoken": "爬山",
+      "kind": "word",
+      "name": "c1677320d5a8c78d"
+    },
+    {
+      "text": "妈妈",
+      "spoken": "妈妈",
+      "kind": "word",
+      "name": "93f25aaaa7841769"
+    },
+    {
+      "text": "飞机",
+      "spoken": "飞机",
+      "kind": "word",
+      "name": "cf62b019d3519231"
+    },
+    {
+      "text": "大学",
+      "spoken": "大学",
+      "kind": "word",
+      "name": "705f07c411e0c287"
+    },
+    {
+      "text": "他们",
+      "spoken": "他们",
+      "kind": "word",
+      "name": "0dda9f1b90c13294"
+    },
+    {
+      "text": "回来",
+      "spoken": "回来",
+      "kind": "word",
+      "name": "871d1fa053397412"
+    },
+    {
+      "text": "歌手",
+      "spoken": "歌手",
+      "kind": "word",
+      "name": "91519608c4963da6"
+    },
+    {
+      "text": "入口",
+      "spoken": "入口",
+      "kind": "word",
+      "name": "025e78c0acbac88c"
+    },
+    {
+      "text": "好人",
+      "spoken": "好人",
+      "kind": "word",
+      "name": "69bf01315e0c4e24"
+    },
+    {
+      "text": "鸡蛋",
+      "spoken": "鸡蛋",
+      "kind": "word",
+      "name": "f3736215db9715a3"
+    },
+    {
+      "text": "七月",
+      "spoken": "七月",
+      "kind": "word",
+      "name": "fc4f960b6b01b041"
+    },
+    {
+      "text": "西瓜",
+      "spoken": "西瓜",
+      "kind": "word",
+      "name": "339dad443877ae5f"
+    },
+    {
+      "text": "中文",
+      "spoken": "中文",
+      "kind": "word",
+      "name": "23bbe4d6bce841e5"
+    },
+    {
+      "text": "汽车",
+      "spoken": "汽车",
+      "kind": "word",
+      "name": "7a2a91a1c1d3b81d"
+    },
+    {
+      "text": "书店",
+      "spoken": "书店",
+      "kind": "word",
+      "name": "8bd2b76b328e7ee8"
+    },
+    {
+      "text": "生日",
+      "spoken": "生日",
+      "kind": "word",
+      "name": "063016aa55c23f73"
+    },
+    {
+      "text": "早上",
+      "spoken": "早上",
+      "kind": "word",
+      "name": "0af34002f80750d9"
+    },
+    {
+      "text": "菜单",
+      "spoken": "菜单",
+      "kind": "word",
+      "name": "167d8c1fac437c1e"
+    },
+    {
+      "text": "三月",
+      "spoken": "三月",
+      "kind": "word",
+      "name": "a3703b89edf92325"
+    },
+    {
+      "text": "一月",
+      "spoken": "一月",
+      "kind": "word",
+      "name": "1080005ded150f98"
+    },
+    {
+      "text": "五月",
+      "spoken": "五月",
+      "kind": "word",
+      "name": "74921af390c8a9f5"
+    },
+    {
+      "text": "波浪",
+      "spoken": "波浪",
+      "kind": "word",
+      "name": "101518a68fef4271"
+    },
+    {
+      "text": "米饭",
+      "spoken": "米饭",
+      "kind": "word",
+      "name": "b8aecb0c2cde127b"
+    },
+    {
+      "text": "金鱼",
+      "spoken": "金鱼",
+      "kind": "word",
+      "name": "fdc05117987ee5c5"
+    },
+    {
+      "text": "爱好",
+      "spoken": "爱好",
+      "kind": "word",
+      "name": "a42b719daee274ad"
+    },
+    {
+      "text": "杯子",
+      "spoken": "杯子",
+      "kind": "word",
+      "name": "523af5426e2f8f9c"
+    },
+    {
+      "text": "安全",
+      "spoken": "安全",
+      "kind": "word",
+      "name": "e757e6eaddf1fdcd"
+    },
+    {
+      "text": "开门",
+      "spoken": "开门",
+      "kind": "word",
+      "name": "54ce38fee750d87d"
+    },
+    {
+      "text": "帮忙",
+      "spoken": "帮忙",
+      "kind": "word",
+      "name": "002ddfb5f12f7cb8"
+    },
+    {
+      "text": "风景",
+      "spoken": "风景",
+      "kind": "word",
+      "name": "9046c4781e746688"
+    },
+    {
+      "text": "东方",
+      "spoken": "东方",
+      "kind": "word",
+      "name": "a6fefeac9fe701fe"
+    },
+    {
+      "text": "二月",
+      "spoken": "二月",
+      "kind": "word",
+      "name": "078d78dbe3e78565"
+    },
+    {
+      "text": "家人",
+      "spoken": "家人",
+      "kind": "word",
+      "name": "ba8f2c1f166a8676"
+    },
+    {
+      "text": "写字",
+      "spoken": "写字",
+      "kind": "word",
+      "name": "16667209bfd20bdc"
+    },
+    {
+      "text": "小心",
+      "spoken": "小心",
+      "kind": "word",
+      "name": "ba553ed7fe6e4072"
+    },
+    {
+      "text": "六月",
+      "spoken": "六月",
+      "kind": "word",
+      "name": "8909d7cae2274a45"
+    },
+    {
+      "text": "天气",
+      "spoken": "天气",
+      "kind": "word",
+      "name": "49c1b6a3ca1c0b98"
+    },
+    {
+      "text": "开心",
+      "spoken": "开心",
+      "kind": "word",
+      "name": "495730cd36f1cfd4"
+    },
+    {
+      "text": "香蕉",
+      "spoken": "香蕉",
+      "kind": "word",
+      "name": "b653e1b9d0981b6f"
+    },
+    {
+      "text": "星星",
+      "spoken": "星星",
+      "kind": "word",
+      "name": "02a7ed46682f9249"
+    },
+    {
+      "text": "熊猫",
+      "spoken": "熊猫",
+      "kind": "word",
+      "name": "fe7e761ec1511ddc"
+    },
+    {
+      "text": "花园",
+      "spoken": "花园",
+      "kind": "word",
+      "name": "e4ed69ab2b52f1f9"
+    },
+    {
+      "text": "水果",
+      "spoken": "水果",
+      "kind": "word",
+      "name": "d27d381a5cddf298"
+    },
+    {
+      "text": "喝水",
+      "spoken": "喝水",
+      "kind": "word",
+      "name": "d2a7065481fbf8b4"
+    },
+    {
+      "text": "坐船",
+      "spoken": "坐船",
+      "kind": "word",
+      "name": "b6796c3765d821a5"
+    },
+    {
+      "text": "春天",
+      "spoken": "春天",
+      "kind": "word",
+      "name": "11b0c81f2b105f8a"
+    },
+    {
+      "text": "阳光",
+      "spoken": "阳光",
+      "kind": "word",
+      "name": "a3db51713e3fd428"
+    },
+    {
+      "text": "老翁",
+      "spoken": "老翁",
+      "kind": "word",
+      "name": "3fe67139db6aa475"
+    },
+    {
+      "text": "月亮",
+      "spoken": "月亮",
+      "kind": "word",
+      "name": "c1afc88a9a746bad"
+    },
+    {
+      "text": "元旦",
+      "spoken": "元旦",
+      "kind": "word",
+      "name": "a38643e8b667ff07"
+    },
+    {
+      "text": "白云",
+      "spoken": "白云",
+      "kind": "word",
+      "name": "e82232b7414547ce"
+    },
+    {
+      "text": "也",
+      "spoken": "也",
+      "kind": "word",
+      "name": "5c6fdc16833b97da"
+    },
+    {
+      "text": "汉字",
+      "spoken": "汉字",
+      "kind": "word",
+      "name": "0b3a68425b6fccd1"
+    },
+    {
+      "text": "但是",
+      "spoken": "但是",
+      "kind": "word",
+      "name": "9ae5e772f18fb798"
+    },
+    {
+      "text": "芝麻",
+      "spoken": "芝麻",
+      "kind": "word",
+      "name": "20973489a8a6b9cd"
+    },
+    {
+      "text": "骑马",
+      "spoken": "骑马",
+      "kind": "word",
+      "name": "2dfa4ade5eb5a6d2"
+    },
+    {
+      "text": "骂人",
+      "spoken": "骂人",
+      "kind": "word",
+      "name": "1ef5b5ce2f4a67ad"
+    },
+    {
+      "text": "好吗",
+      "spoken": "好吗",
+      "kind": "word",
+      "name": "08393b4ba6798c4e"
+    },
+    {
+      "text": "吗",
+      "spoken": "吗",
+      "kind": "word",
+      "name": "e86c7c1e6dfee0d2"
     }
   ],
   "en": [
@@ -1563,6 +2451,306 @@
       "spoken": "Z, zoo.",
       "kind": "alphabet",
       "name": "391b1600e9bf7203"
+    },
+    {
+      "text": "apple",
+      "spoken": "apple",
+      "kind": "word",
+      "name": "0b483e39cdb5c63d"
+    },
+    {
+      "text": "ant",
+      "spoken": "ant",
+      "kind": "word",
+      "name": "579cc7d5c5b727c4"
+    },
+    {
+      "text": "ball",
+      "spoken": "ball",
+      "kind": "word",
+      "name": "c3b67eed2aeba8b6"
+    },
+    {
+      "text": "car",
+      "spoken": "car",
+      "kind": "word",
+      "name": "a10a72d06b36ff63"
+    },
+    {
+      "text": "dog",
+      "spoken": "dog",
+      "kind": "word",
+      "name": "12ef62b1b045cf25"
+    },
+    {
+      "text": "door",
+      "spoken": "door",
+      "kind": "word",
+      "name": "f9e664771488dcce"
+    },
+    {
+      "text": "egg",
+      "spoken": "egg",
+      "kind": "word",
+      "name": "68b6bbda47425b20"
+    },
+    {
+      "text": "end",
+      "spoken": "end",
+      "kind": "word",
+      "name": "becef4c6533c43bc"
+    },
+    {
+      "text": "fish",
+      "spoken": "fish",
+      "kind": "word",
+      "name": "7273627d8a9dd69a"
+    },
+    {
+      "text": "fan",
+      "spoken": "fan",
+      "kind": "word",
+      "name": "93978c1ef04d30a2"
+    },
+    {
+      "text": "go",
+      "spoken": "go",
+      "kind": "word",
+      "name": "45a0cf42d576e0f1"
+    },
+    {
+      "text": "game",
+      "spoken": "game",
+      "kind": "word",
+      "name": "379a0786f103de0b"
+    },
+    {
+      "text": "hat",
+      "spoken": "hat",
+      "kind": "word",
+      "name": "ddd5243ef84debbb"
+    },
+    {
+      "text": "hand",
+      "spoken": "hand",
+      "kind": "word",
+      "name": "8c25c08e37600a4c"
+    },
+    {
+      "text": "ink",
+      "spoken": "ink",
+      "kind": "word",
+      "name": "38453ca34182fe2c"
+    },
+    {
+      "text": "in",
+      "spoken": "in",
+      "kind": "word",
+      "name": "8c06333da275fe00"
+    },
+    {
+      "text": "jam",
+      "spoken": "jam",
+      "kind": "word",
+      "name": "4d1594a61c066ae1"
+    },
+    {
+      "text": "juice",
+      "spoken": "juice",
+      "kind": "word",
+      "name": "ec4a379fefd163e5"
+    },
+    {
+      "text": "kite",
+      "spoken": "kite",
+      "kind": "word",
+      "name": "19e68ec96e19dcb8"
+    },
+    {
+      "text": "key",
+      "spoken": "key",
+      "kind": "word",
+      "name": "64ad73da8cc98a2f"
+    },
+    {
+      "text": "lamp",
+      "spoken": "lamp",
+      "kind": "word",
+      "name": "9df7f6a3856091e2"
+    },
+    {
+      "text": "leaf",
+      "spoken": "leaf",
+      "kind": "word",
+      "name": "b860586f67e5a1c9"
+    },
+    {
+      "text": "moon",
+      "spoken": "moon",
+      "kind": "word",
+      "name": "b5fbdc326a68ff87"
+    },
+    {
+      "text": "milk",
+      "spoken": "milk",
+      "kind": "word",
+      "name": "aaafdb98d6b7d244"
+    },
+    {
+      "text": "nose",
+      "spoken": "nose",
+      "kind": "word",
+      "name": "dafdb95a30334fbd"
+    },
+    {
+      "text": "night",
+      "spoken": "night",
+      "kind": "word",
+      "name": "8c8c5e1a4e8978d2"
+    },
+    {
+      "text": "orange",
+      "spoken": "orange",
+      "kind": "word",
+      "name": "1a05affa5371b81d"
+    },
+    {
+      "text": "ox",
+      "spoken": "ox",
+      "kind": "word",
+      "name": "9c4ae3b8d6b55ce3"
+    },
+    {
+      "text": "pen",
+      "spoken": "pen",
+      "kind": "word",
+      "name": "a23eb35c7e9addcb"
+    },
+    {
+      "text": "park",
+      "spoken": "park",
+      "kind": "word",
+      "name": "ea1ccf7a4a258e31"
+    },
+    {
+      "text": "queen",
+      "spoken": "queen",
+      "kind": "word",
+      "name": "29f3e8cfba0316b2"
+    },
+    {
+      "text": "quick",
+      "spoken": "quick",
+      "kind": "word",
+      "name": "07d935247c8f9fe7"
+    },
+    {
+      "text": "red",
+      "spoken": "red",
+      "kind": "word",
+      "name": "871a023e6697bf60"
+    },
+    {
+      "text": "rain",
+      "spoken": "rain",
+      "kind": "word",
+      "name": "01e2cb234bf766e5"
+    },
+    {
+      "text": "sun",
+      "spoken": "sun",
+      "kind": "word",
+      "name": "4089542341f3404b"
+    },
+    {
+      "text": "sea",
+      "spoken": "sea",
+      "kind": "word",
+      "name": "e13f5f33d71254cc"
+    },
+    {
+      "text": "tea",
+      "spoken": "tea",
+      "kind": "word",
+      "name": "f0ba778058c5a8ce"
+    },
+    {
+      "text": "time",
+      "spoken": "time",
+      "kind": "word",
+      "name": "4c2d708ad688079d"
+    },
+    {
+      "text": "umbrella",
+      "spoken": "umbrella",
+      "kind": "word",
+      "name": "773a275d91cc4826"
+    },
+    {
+      "text": "up",
+      "spoken": "up",
+      "kind": "word",
+      "name": "45eda0b3f776a5fa"
+    },
+    {
+      "text": "van",
+      "spoken": "van",
+      "kind": "word",
+      "name": "290ed0200c9cd2b2"
+    },
+    {
+      "text": "voice",
+      "spoken": "voice",
+      "kind": "word",
+      "name": "3b83bd600582eace"
+    },
+    {
+      "text": "water",
+      "spoken": "water",
+      "kind": "word",
+      "name": "c03e5a1cb7ba75bd"
+    },
+    {
+      "text": "wind",
+      "spoken": "wind",
+      "kind": "word",
+      "name": "13cef6a83bfb833f"
+    },
+    {
+      "text": "box",
+      "spoken": "box",
+      "kind": "word",
+      "name": "16e0716fa344e1af"
+    },
+    {
+      "text": "fox",
+      "spoken": "fox",
+      "kind": "word",
+      "name": "162ffb954b80db1f"
+    },
+    {
+      "text": "yes",
+      "spoken": "yes",
+      "kind": "word",
+      "name": "13cc2002fac3645f"
+    },
+    {
+      "text": "yellow",
+      "spoken": "yellow",
+      "kind": "word",
+      "name": "bfb97b76aad6ab05"
+    },
+    {
+      "text": "zoo",
+      "spoken": "zoo",
+      "kind": "word",
+      "name": "a18ec187ec14a358"
+    },
+    {
+      "text": "zero",
+      "spoken": "zero",
+      "kind": "word",
+      "name": "8ed0c6c8d18bab55"
     }
   ],
   "vi-north": [
@@ -2069,6 +3257,528 @@
       "spoken": "Cây mạ.",
       "kind": "alphabet",
       "name": "ab4ff9d9e90faa22"
+    },
+    {
+      "text": "áo",
+      "spoken": "áo",
+      "kind": "word",
+      "name": "467c001445d8bcf6"
+    },
+    {
+      "text": "ao",
+      "spoken": "ao",
+      "kind": "word",
+      "name": "d514d3d5114bec4e"
+    },
+    {
+      "text": "ăn",
+      "spoken": "ăn",
+      "kind": "word",
+      "name": "077cfa5b7f4d3695"
+    },
+    {
+      "text": "khăn",
+      "spoken": "khăn",
+      "kind": "word",
+      "name": "6b95eaff6657f4f4"
+    },
+    {
+      "text": "ấm",
+      "spoken": "ấm",
+      "kind": "word",
+      "name": "57d884a3ee1c7328"
+    },
+    {
+      "text": "nấm",
+      "spoken": "nấm",
+      "kind": "word",
+      "name": "5013f03ef3d13afa"
+    },
+    {
+      "text": "bàn",
+      "spoken": "bàn",
+      "kind": "word",
+      "name": "a7907604d316b978"
+    },
+    {
+      "text": "cá",
+      "spoken": "cá",
+      "kind": "word",
+      "name": "db0913627e5f9336"
+    },
+    {
+      "text": "cơm",
+      "spoken": "cơm",
+      "kind": "word",
+      "name": "1de25219a80c0396"
+    },
+    {
+      "text": "dê",
+      "spoken": "dê",
+      "kind": "word",
+      "name": "037ee984d2608494"
+    },
+    {
+      "text": "dừa",
+      "spoken": "dừa",
+      "kind": "word",
+      "name": "203d5744c318a119"
+    },
+    {
+      "text": "đèn",
+      "spoken": "đèn",
+      "kind": "word",
+      "name": "728caf4274312625"
+    },
+    {
+      "text": "đá",
+      "spoken": "đá",
+      "kind": "word",
+      "name": "46510c59dd3d8895"
+    },
+    {
+      "text": "em",
+      "spoken": "em",
+      "kind": "word",
+      "name": "ab226234ec534ca5"
+    },
+    {
+      "text": "sen",
+      "spoken": "sen",
+      "kind": "word",
+      "name": "ad15880f54113966"
+    },
+    {
+      "text": "ếch",
+      "spoken": "ếch",
+      "kind": "word",
+      "name": "3e3bf80695703f1e"
+    },
+    {
+      "text": "lê",
+      "spoken": "lê",
+      "kind": "word",
+      "name": "fa0e8b691c39151b"
+    },
+    {
+      "text": "gà",
+      "spoken": "gà",
+      "kind": "word",
+      "name": "28d9b721a3bc4ad2"
+    },
+    {
+      "text": "gạo",
+      "spoken": "gạo",
+      "kind": "word",
+      "name": "90f0778aa3faf689"
+    },
+    {
+      "text": "hoa",
+      "spoken": "hoa",
+      "kind": "word",
+      "name": "89e8a630279ceb3c"
+    },
+    {
+      "text": "hồ",
+      "spoken": "hồ",
+      "kind": "word",
+      "name": "1199841c5d5b2bbc"
+    },
+    {
+      "text": "in",
+      "spoken": "in",
+      "kind": "word",
+      "name": "f08cff608f3c467f"
+    },
+    {
+      "text": "tin",
+      "spoken": "tin",
+      "kind": "word",
+      "name": "0a33b852211fd787"
+    },
+    {
+      "text": "kem",
+      "spoken": "kem",
+      "kind": "word",
+      "name": "e868179b1b333d52"
+    },
+    {
+      "text": "kẹo",
+      "spoken": "kẹo",
+      "kind": "word",
+      "name": "02423d1224d49b55"
+    },
+    {
+      "text": "lá",
+      "spoken": "lá",
+      "kind": "word",
+      "name": "a8f1ca397fa101e3"
+    },
+    {
+      "text": "lúa",
+      "spoken": "lúa",
+      "kind": "word",
+      "name": "e56e141f89735aac"
+    },
+    {
+      "text": "mây",
+      "spoken": "mây",
+      "kind": "word",
+      "name": "9f2f20a4837e140e"
+    },
+    {
+      "text": "mưa",
+      "spoken": "mưa",
+      "kind": "word",
+      "name": "a847fda42fdc36ff"
+    },
+    {
+      "text": "nón",
+      "spoken": "nón",
+      "kind": "word",
+      "name": "26b343d83f37f2e6"
+    },
+    {
+      "text": "núi",
+      "spoken": "núi",
+      "kind": "word",
+      "name": "f1e39aec39a42568"
+    },
+    {
+      "text": "ong",
+      "spoken": "ong",
+      "kind": "word",
+      "name": "e32a6063499106af"
+    },
+    {
+      "text": "bóng",
+      "spoken": "bóng",
+      "kind": "word",
+      "name": "82acf3a12a6abf0a"
+    },
+    {
+      "text": "ô tô",
+      "spoken": "ô tô",
+      "kind": "word",
+      "name": "632a93c02c2bf109"
+    },
+    {
+      "text": "cô",
+      "spoken": "cô",
+      "kind": "word",
+      "name": "c4c7026f44f5660b"
+    },
+    {
+      "text": "ớt",
+      "spoken": "ớt",
+      "kind": "word",
+      "name": "efcaf78dd1079aa9"
+    },
+    {
+      "text": "bơ",
+      "spoken": "bơ",
+      "kind": "word",
+      "name": "851087eff803e298"
+    },
+    {
+      "text": "pin",
+      "spoken": "pin",
+      "kind": "word",
+      "name": "98c1346414e36637"
+    },
+    {
+      "text": "pa nô",
+      "spoken": "pa nô",
+      "kind": "word",
+      "name": "090eb7170dabf2c4"
+    },
+    {
+      "text": "quả",
+      "spoken": "quả",
+      "kind": "word",
+      "name": "224789f3465be5e9"
+    },
+    {
+      "text": "quê",
+      "spoken": "quê",
+      "kind": "word",
+      "name": "eea85a474db70701"
+    },
+    {
+      "text": "rổ",
+      "spoken": "rổ",
+      "kind": "word",
+      "name": "906c6a9ce252661e"
+    },
+    {
+      "text": "rau",
+      "spoken": "rau",
+      "kind": "word",
+      "name": "59f4af4a1ea464a0"
+    },
+    {
+      "text": "sữa",
+      "spoken": "sữa",
+      "kind": "word",
+      "name": "2265b05e94ca012c"
+    },
+    {
+      "text": "sông",
+      "spoken": "sông",
+      "kind": "word",
+      "name": "dea708824c85e3d0"
+    },
+    {
+      "text": "tay",
+      "spoken": "tay",
+      "kind": "word",
+      "name": "f24919dbd2781683"
+    },
+    {
+      "text": "táo",
+      "spoken": "táo",
+      "kind": "word",
+      "name": "1abfae286c9a0683"
+    },
+    {
+      "text": "uống",
+      "spoken": "uống",
+      "kind": "word",
+      "name": "97c6386fa3d1534c"
+    },
+    {
+      "text": "thu",
+      "spoken": "thu",
+      "kind": "word",
+      "name": "d587102a2ac27311"
+    },
+    {
+      "text": "ướt",
+      "spoken": "ướt",
+      "kind": "word",
+      "name": "e93ed3b18558ce16"
+    },
+    {
+      "text": "thư",
+      "spoken": "thư",
+      "kind": "word",
+      "name": "5ce007e042593b80"
+    },
+    {
+      "text": "voi",
+      "spoken": "voi",
+      "kind": "word",
+      "name": "936a52b7ab610012"
+    },
+    {
+      "text": "vườn",
+      "spoken": "vườn",
+      "kind": "word",
+      "name": "46e232c74c0166b3"
+    },
+    {
+      "text": "xe",
+      "spoken": "xe",
+      "kind": "word",
+      "name": "d371b2ad80b11d12"
+    },
+    {
+      "text": "xôi",
+      "spoken": "xôi",
+      "kind": "word",
+      "name": "833c08412c0c83ba"
+    },
+    {
+      "text": "y tá",
+      "spoken": "y tá",
+      "kind": "word",
+      "name": "5cbce10dda13e2ae"
+    },
+    {
+      "text": "y tế",
+      "spoken": "y tế",
+      "kind": "word",
+      "name": "80e272031d969cc9"
+    },
+    {
+      "text": "chim",
+      "spoken": "chim",
+      "kind": "word",
+      "name": "2fca21f8dcd694b5"
+    },
+    {
+      "text": "chó",
+      "spoken": "chó",
+      "kind": "word",
+      "name": "ba2be5e6f7d0b617"
+    },
+    {
+      "text": "ghế",
+      "spoken": "ghế",
+      "kind": "word",
+      "name": "9c7eb29bf50190a2"
+    },
+    {
+      "text": "ghé",
+      "spoken": "ghé",
+      "kind": "word",
+      "name": "6d232e7f5c21bf2b"
+    },
+    {
+      "text": "gió",
+      "spoken": "gió",
+      "kind": "word",
+      "name": "370f057fce45c7b3"
+    },
+    {
+      "text": "giày",
+      "spoken": "giày",
+      "kind": "word",
+      "name": "e804d10f38f7e5fa"
+    },
+    {
+      "text": "khế",
+      "spoken": "khế",
+      "kind": "word",
+      "name": "15b41e403fccd224"
+    },
+    {
+      "text": "ngô",
+      "spoken": "ngô",
+      "kind": "word",
+      "name": "2a3f8bea69643ad5"
+    },
+    {
+      "text": "ngựa",
+      "spoken": "ngựa",
+      "kind": "word",
+      "name": "05fc02ffe4d58065"
+    },
+    {
+      "text": "nghỉ",
+      "spoken": "nghỉ",
+      "kind": "word",
+      "name": "69cf58c85acd08cd"
+    },
+    {
+      "text": "nghe",
+      "spoken": "nghe",
+      "kind": "word",
+      "name": "426adb22f148af74"
+    },
+    {
+      "text": "nhỏ",
+      "spoken": "nhỏ",
+      "kind": "word",
+      "name": "8d92a48c012fce56"
+    },
+    {
+      "text": "phố",
+      "spoken": "phố",
+      "kind": "word",
+      "name": "37e144bca24e6ebc"
+    },
+    {
+      "text": "phở",
+      "spoken": "phở",
+      "kind": "word",
+      "name": "8208b894e6d4b216"
+    },
+    {
+      "text": "thỏ",
+      "spoken": "thỏ",
+      "kind": "word",
+      "name": "90c546036f47476e"
+    },
+    {
+      "text": "thuyền",
+      "spoken": "thuyền",
+      "kind": "word",
+      "name": "0c2f1302e6b8af22"
+    },
+    {
+      "text": "tre",
+      "spoken": "tre",
+      "kind": "word",
+      "name": "d02f30372e668c1b"
+    },
+    {
+      "text": "trăng",
+      "spoken": "trăng",
+      "kind": "word",
+      "name": "6c072530c8358d70"
+    },
+    {
+      "text": "con ma",
+      "spoken": "con ma",
+      "kind": "word",
+      "name": "7862ed5b60b313b4"
+    },
+    {
+      "text": "hoa mai",
+      "spoken": "hoa mai",
+      "kind": "word",
+      "name": "777dfd1c02db8edd"
+    },
+    {
+      "text": "mặn mà",
+      "spoken": "mặn mà",
+      "kind": "word",
+      "name": "5087673a1e401a84"
+    },
+    {
+      "text": "bà",
+      "spoken": "bà",
+      "kind": "word",
+      "name": "0de53cf42522345a"
+    },
+    {
+      "text": "gò má",
+      "spoken": "gò má",
+      "kind": "word",
+      "name": "437f6714eb50c98f"
+    },
+    {
+      "text": "lá cây",
+      "spoken": "lá cây",
+      "kind": "word",
+      "name": "722cc6eb0d308617"
+    },
+    {
+      "text": "mồ mả",
+      "spoken": "mồ mả",
+      "kind": "word",
+      "name": "f81580f1e399a576"
+    },
+    {
+      "text": "cửa",
+      "spoken": "cửa",
+      "kind": "word",
+      "name": "0fa70c71b875a578"
+    },
+    {
+      "text": "mã số",
+      "spoken": "mã số",
+      "kind": "word",
+      "name": "8f432fc040e86fa1"
+    },
+    {
+      "text": "ngã tư",
+      "spoken": "ngã tư",
+      "kind": "word",
+      "name": "c88e195a97bd81db"
+    },
+    {
+      "text": "cây mạ",
+      "spoken": "cây mạ",
+      "kind": "word",
+      "name": "c904badb2db002a7"
+    },
+    {
+      "text": "mẹ",
+      "spoken": "mẹ",
+      "kind": "word",
+      "name": "6eca45b0a1439a06"
     }
   ],
   "vi-central": [
@@ -2575,6 +4285,528 @@
       "spoken": "Cây mạ.",
       "kind": "alphabet",
       "name": "36c81a1714f63879"
+    },
+    {
+      "text": "áo",
+      "spoken": "áo",
+      "kind": "word",
+      "name": "4ea47c1466bf299e"
+    },
+    {
+      "text": "ao",
+      "spoken": "ao",
+      "kind": "word",
+      "name": "c3dce4fa7780615e"
+    },
+    {
+      "text": "ăn",
+      "spoken": "ăn",
+      "kind": "word",
+      "name": "7e986a065bfa20ec"
+    },
+    {
+      "text": "khăn",
+      "spoken": "khăn",
+      "kind": "word",
+      "name": "321cfa378af48040"
+    },
+    {
+      "text": "ấm",
+      "spoken": "ấm",
+      "kind": "word",
+      "name": "5cbe9037760d9d47"
+    },
+    {
+      "text": "nấm",
+      "spoken": "nấm",
+      "kind": "word",
+      "name": "1abaf7bca7e8a80f"
+    },
+    {
+      "text": "bàn",
+      "spoken": "bàn",
+      "kind": "word",
+      "name": "3d17b3fe9b6a228d"
+    },
+    {
+      "text": "cá",
+      "spoken": "cá",
+      "kind": "word",
+      "name": "47eb1a23409d6f29"
+    },
+    {
+      "text": "cơm",
+      "spoken": "cơm",
+      "kind": "word",
+      "name": "4aaa2b851a7ad1f8"
+    },
+    {
+      "text": "dê",
+      "spoken": "dê",
+      "kind": "word",
+      "name": "afe091824140e241"
+    },
+    {
+      "text": "dừa",
+      "spoken": "dừa",
+      "kind": "word",
+      "name": "86258f7fc5418b8f"
+    },
+    {
+      "text": "đèn",
+      "spoken": "đèn",
+      "kind": "word",
+      "name": "d1d39dd69d95830b"
+    },
+    {
+      "text": "đá",
+      "spoken": "đá",
+      "kind": "word",
+      "name": "d8e5a6dc3ca4d754"
+    },
+    {
+      "text": "em",
+      "spoken": "em",
+      "kind": "word",
+      "name": "c349deee312a76dc"
+    },
+    {
+      "text": "sen",
+      "spoken": "sen",
+      "kind": "word",
+      "name": "316ec3ccd4e6037d"
+    },
+    {
+      "text": "ếch",
+      "spoken": "ếch",
+      "kind": "word",
+      "name": "3526da1e8b102a37"
+    },
+    {
+      "text": "lê",
+      "spoken": "lê",
+      "kind": "word",
+      "name": "0671b1fcebd9d3c7"
+    },
+    {
+      "text": "gà",
+      "spoken": "gà",
+      "kind": "word",
+      "name": "d108a9f66e61f62f"
+    },
+    {
+      "text": "gạo",
+      "spoken": "gạo",
+      "kind": "word",
+      "name": "9a4e7de245f402d6"
+    },
+    {
+      "text": "hoa",
+      "spoken": "hoa",
+      "kind": "word",
+      "name": "07c534b7f29fc0b2"
+    },
+    {
+      "text": "hồ",
+      "spoken": "hồ",
+      "kind": "word",
+      "name": "1567801cad686d8c"
+    },
+    {
+      "text": "in",
+      "spoken": "in",
+      "kind": "word",
+      "name": "cf6b88abe0def621"
+    },
+    {
+      "text": "tin",
+      "spoken": "tin",
+      "kind": "word",
+      "name": "0f312a8839ae7f28"
+    },
+    {
+      "text": "kem",
+      "spoken": "kem",
+      "kind": "word",
+      "name": "6f9c6ce32fa0cfd7"
+    },
+    {
+      "text": "kẹo",
+      "spoken": "kẹo",
+      "kind": "word",
+      "name": "1bd0eed7ccf7c092"
+    },
+    {
+      "text": "lá",
+      "spoken": "lá",
+      "kind": "word",
+      "name": "e9a9fc5195ae68a6"
+    },
+    {
+      "text": "lúa",
+      "spoken": "lúa",
+      "kind": "word",
+      "name": "df79f30e9d7967b1"
+    },
+    {
+      "text": "mây",
+      "spoken": "mây",
+      "kind": "word",
+      "name": "783cd424bdbabb93"
+    },
+    {
+      "text": "mưa",
+      "spoken": "mưa",
+      "kind": "word",
+      "name": "679472ae94a4c7ab"
+    },
+    {
+      "text": "nón",
+      "spoken": "nón",
+      "kind": "word",
+      "name": "e9bdfdc3041f39e1"
+    },
+    {
+      "text": "núi",
+      "spoken": "núi",
+      "kind": "word",
+      "name": "4b84194656023438"
+    },
+    {
+      "text": "ong",
+      "spoken": "ong",
+      "kind": "word",
+      "name": "7fe4eb268f78270a"
+    },
+    {
+      "text": "bóng",
+      "spoken": "bóng",
+      "kind": "word",
+      "name": "6e6e33b977cfaaa6"
+    },
+    {
+      "text": "ô tô",
+      "spoken": "ô tô",
+      "kind": "word",
+      "name": "0180e6f635cc37a2"
+    },
+    {
+      "text": "cô",
+      "spoken": "cô",
+      "kind": "word",
+      "name": "96a50139bdb4c13e"
+    },
+    {
+      "text": "ớt",
+      "spoken": "ớt",
+      "kind": "word",
+      "name": "0ec351bad4ac9737"
+    },
+    {
+      "text": "bơ",
+      "spoken": "bơ",
+      "kind": "word",
+      "name": "a93ffe511d11a03f"
+    },
+    {
+      "text": "pin",
+      "spoken": "pin",
+      "kind": "word",
+      "name": "f64dad1b4d563b7d"
+    },
+    {
+      "text": "pa nô",
+      "spoken": "pa nô",
+      "kind": "word",
+      "name": "c26283bca9c08825"
+    },
+    {
+      "text": "quả",
+      "spoken": "quả",
+      "kind": "word",
+      "name": "b5c3afce7de49492"
+    },
+    {
+      "text": "quê",
+      "spoken": "quê",
+      "kind": "word",
+      "name": "0481e1f44c063732"
+    },
+    {
+      "text": "rổ",
+      "spoken": "rổ",
+      "kind": "word",
+      "name": "d92d61eb4c195dba"
+    },
+    {
+      "text": "rau",
+      "spoken": "rau",
+      "kind": "word",
+      "name": "32ee5279ce53c4da"
+    },
+    {
+      "text": "sữa",
+      "spoken": "sữa",
+      "kind": "word",
+      "name": "bbdbf14b297bfd06"
+    },
+    {
+      "text": "sông",
+      "spoken": "sông",
+      "kind": "word",
+      "name": "0feda9f63034bd6f"
+    },
+    {
+      "text": "tay",
+      "spoken": "tay",
+      "kind": "word",
+      "name": "c6032a9b9cbe81f2"
+    },
+    {
+      "text": "táo",
+      "spoken": "táo",
+      "kind": "word",
+      "name": "4e50c75e6035f836"
+    },
+    {
+      "text": "uống",
+      "spoken": "uống",
+      "kind": "word",
+      "name": "4496121a5b172bc0"
+    },
+    {
+      "text": "thu",
+      "spoken": "thu",
+      "kind": "word",
+      "name": "45fa40292d047841"
+    },
+    {
+      "text": "ướt",
+      "spoken": "ướt",
+      "kind": "word",
+      "name": "c102ed180fd6ff81"
+    },
+    {
+      "text": "thư",
+      "spoken": "thư",
+      "kind": "word",
+      "name": "d574f8819dd66cb5"
+    },
+    {
+      "text": "voi",
+      "spoken": "voi",
+      "kind": "word",
+      "name": "1e24aa1cba4ca053"
+    },
+    {
+      "text": "vườn",
+      "spoken": "vườn",
+      "kind": "word",
+      "name": "41654ed32f80f9a6"
+    },
+    {
+      "text": "xe",
+      "spoken": "xe",
+      "kind": "word",
+      "name": "d7b2b590619d03a4"
+    },
+    {
+      "text": "xôi",
+      "spoken": "xôi",
+      "kind": "word",
+      "name": "21624df599a3bdf2"
+    },
+    {
+      "text": "y tá",
+      "spoken": "y tá",
+      "kind": "word",
+      "name": "36ea02d99a4d339e"
+    },
+    {
+      "text": "y tế",
+      "spoken": "y tế",
+      "kind": "word",
+      "name": "2cbcd43cbd2c5e44"
+    },
+    {
+      "text": "chim",
+      "spoken": "chim",
+      "kind": "word",
+      "name": "f78a3002504170e4"
+    },
+    {
+      "text": "chó",
+      "spoken": "chó",
+      "kind": "word",
+      "name": "48053c9e935732d1"
+    },
+    {
+      "text": "ghế",
+      "spoken": "ghế",
+      "kind": "word",
+      "name": "0e4d7c653f17a974"
+    },
+    {
+      "text": "ghé",
+      "spoken": "ghé",
+      "kind": "word",
+      "name": "d6bfb3c65c2e172a"
+    },
+    {
+      "text": "gió",
+      "spoken": "gió",
+      "kind": "word",
+      "name": "7c6c19b143eaffa9"
+    },
+    {
+      "text": "giày",
+      "spoken": "giày",
+      "kind": "word",
+      "name": "c283095920890339"
+    },
+    {
+      "text": "khế",
+      "spoken": "khế",
+      "kind": "word",
+      "name": "5be86664f6a515f3"
+    },
+    {
+      "text": "ngô",
+      "spoken": "ngô",
+      "kind": "word",
+      "name": "eeb7b97e538392e1"
+    },
+    {
+      "text": "ngựa",
+      "spoken": "ngựa",
+      "kind": "word",
+      "name": "d74e2bb7f53cb81e"
+    },
+    {
+      "text": "nghỉ",
+      "spoken": "nghỉ",
+      "kind": "word",
+      "name": "0ee5da8f61378d61"
+    },
+    {
+      "text": "nghe",
+      "spoken": "nghe",
+      "kind": "word",
+      "name": "370c13c11efef19a"
+    },
+    {
+      "text": "nhỏ",
+      "spoken": "nhỏ",
+      "kind": "word",
+      "name": "55e87fcc21201c7e"
+    },
+    {
+      "text": "phố",
+      "spoken": "phố",
+      "kind": "word",
+      "name": "4374c125c2da026c"
+    },
+    {
+      "text": "phở",
+      "spoken": "phở",
+      "kind": "word",
+      "name": "f5f40a6ad624c054"
+    },
+    {
+      "text": "thỏ",
+      "spoken": "thỏ",
+      "kind": "word",
+      "name": "e2882978ec6275aa"
+    },
+    {
+      "text": "thuyền",
+      "spoken": "thuyền",
+      "kind": "word",
+      "name": "908d2d580eed1d61"
+    },
+    {
+      "text": "tre",
+      "spoken": "tre",
+      "kind": "word",
+      "name": "09a0200825a91d34"
+    },
+    {
+      "text": "trăng",
+      "spoken": "trăng",
+      "kind": "word",
+      "name": "4713429cbb4feb05"
+    },
+    {
+      "text": "con ma",
+      "spoken": "con ma",
+      "kind": "word",
+      "name": "eebc590b86ba31a9"
+    },
+    {
+      "text": "hoa mai",
+      "spoken": "hoa mai",
+      "kind": "word",
+      "name": "1cd91ad5a310f180"
+    },
+    {
+      "text": "mặn mà",
+      "spoken": "mặn mà",
+      "kind": "word",
+      "name": "6b0510bd717639bb"
+    },
+    {
+      "text": "bà",
+      "spoken": "bà",
+      "kind": "word",
+      "name": "a3a7cc56a8fd27ce"
+    },
+    {
+      "text": "gò má",
+      "spoken": "gò má",
+      "kind": "word",
+      "name": "d902fd2da15ce118"
+    },
+    {
+      "text": "lá cây",
+      "spoken": "lá cây",
+      "kind": "word",
+      "name": "5bdde3ab773201ab"
+    },
+    {
+      "text": "mồ mả",
+      "spoken": "mồ mả",
+      "kind": "word",
+      "name": "09c2d044c6cce382"
+    },
+    {
+      "text": "cửa",
+      "spoken": "cửa",
+      "kind": "word",
+      "name": "22590e0304cbe594"
+    },
+    {
+      "text": "mã số",
+      "spoken": "mã số",
+      "kind": "word",
+      "name": "0cd7b5c4af61013d"
+    },
+    {
+      "text": "ngã tư",
+      "spoken": "ngã tư",
+      "kind": "word",
+      "name": "e19d2a392d8c15cd"
+    },
+    {
+      "text": "cây mạ",
+      "spoken": "cây mạ",
+      "kind": "word",
+      "name": "5a71427f2913316d"
+    },
+    {
+      "text": "mẹ",
+      "spoken": "mẹ",
+      "kind": "word",
+      "name": "75f36279fac95d58"
     }
   ],
   "vi-south": [
@@ -3081,6 +5313,528 @@
       "spoken": "Cây mạ.",
       "kind": "alphabet",
       "name": "c1be2e1a48d1faad"
+    },
+    {
+      "text": "áo",
+      "spoken": "áo",
+      "kind": "word",
+      "name": "5e4f77c671297e23"
+    },
+    {
+      "text": "ao",
+      "spoken": "ao",
+      "kind": "word",
+      "name": "aef260c22a2b8546"
+    },
+    {
+      "text": "ăn",
+      "spoken": "ăn",
+      "kind": "word",
+      "name": "044a370a34f8a791"
+    },
+    {
+      "text": "khăn",
+      "spoken": "khăn",
+      "kind": "word",
+      "name": "ec1957454247193e"
+    },
+    {
+      "text": "ấm",
+      "spoken": "ấm",
+      "kind": "word",
+      "name": "e1dcac146b61be68"
+    },
+    {
+      "text": "nấm",
+      "spoken": "nấm",
+      "kind": "word",
+      "name": "1c2fa54862f36d5b"
+    },
+    {
+      "text": "bàn",
+      "spoken": "bàn",
+      "kind": "word",
+      "name": "07b729ca1b2a2444"
+    },
+    {
+      "text": "cá",
+      "spoken": "cá",
+      "kind": "word",
+      "name": "8199832a32663df0"
+    },
+    {
+      "text": "cơm",
+      "spoken": "cơm",
+      "kind": "word",
+      "name": "44616708a997f6e9"
+    },
+    {
+      "text": "dê",
+      "spoken": "dê",
+      "kind": "word",
+      "name": "495b28eef9766f4f"
+    },
+    {
+      "text": "dừa",
+      "spoken": "dừa",
+      "kind": "word",
+      "name": "3b5ace33dbcbe2f7"
+    },
+    {
+      "text": "đèn",
+      "spoken": "đèn",
+      "kind": "word",
+      "name": "3e3c68e92f8667d1"
+    },
+    {
+      "text": "đá",
+      "spoken": "đá",
+      "kind": "word",
+      "name": "d5aae9417d5fa363"
+    },
+    {
+      "text": "em",
+      "spoken": "em",
+      "kind": "word",
+      "name": "11a1b2133bde0105"
+    },
+    {
+      "text": "sen",
+      "spoken": "sen",
+      "kind": "word",
+      "name": "ed078834b4b5fef9"
+    },
+    {
+      "text": "ếch",
+      "spoken": "ếch",
+      "kind": "word",
+      "name": "6df7f7391ac05f08"
+    },
+    {
+      "text": "lê",
+      "spoken": "lê",
+      "kind": "word",
+      "name": "3f8aa6a2039af76c"
+    },
+    {
+      "text": "gà",
+      "spoken": "gà",
+      "kind": "word",
+      "name": "48abe4a5a65c36d3"
+    },
+    {
+      "text": "gạo",
+      "spoken": "gạo",
+      "kind": "word",
+      "name": "2823e75f8038c176"
+    },
+    {
+      "text": "hoa",
+      "spoken": "hoa",
+      "kind": "word",
+      "name": "255a0489841d9ec0"
+    },
+    {
+      "text": "hồ",
+      "spoken": "hồ",
+      "kind": "word",
+      "name": "78e93f31c46fb175"
+    },
+    {
+      "text": "in",
+      "spoken": "in",
+      "kind": "word",
+      "name": "944716b44138714b"
+    },
+    {
+      "text": "tin",
+      "spoken": "tin",
+      "kind": "word",
+      "name": "c1001930ee3c7308"
+    },
+    {
+      "text": "kem",
+      "spoken": "kem",
+      "kind": "word",
+      "name": "0c76c0f286e7714d"
+    },
+    {
+      "text": "kẹo",
+      "spoken": "kẹo",
+      "kind": "word",
+      "name": "f59787febec0c21d"
+    },
+    {
+      "text": "lá",
+      "spoken": "lá",
+      "kind": "word",
+      "name": "b3c84cde0c9af3c6"
+    },
+    {
+      "text": "lúa",
+      "spoken": "lúa",
+      "kind": "word",
+      "name": "866c7283075ab1a7"
+    },
+    {
+      "text": "mây",
+      "spoken": "mây",
+      "kind": "word",
+      "name": "bed8c70515f3e7c3"
+    },
+    {
+      "text": "mưa",
+      "spoken": "mưa",
+      "kind": "word",
+      "name": "8a67c293bf6ce00d"
+    },
+    {
+      "text": "nón",
+      "spoken": "nón",
+      "kind": "word",
+      "name": "b2b4831581c4ee97"
+    },
+    {
+      "text": "núi",
+      "spoken": "núi",
+      "kind": "word",
+      "name": "0effe7d4a8bb269d"
+    },
+    {
+      "text": "ong",
+      "spoken": "ong",
+      "kind": "word",
+      "name": "80269146b1af818e"
+    },
+    {
+      "text": "bóng",
+      "spoken": "bóng",
+      "kind": "word",
+      "name": "551c5f8a9e70ad06"
+    },
+    {
+      "text": "ô tô",
+      "spoken": "ô tô",
+      "kind": "word",
+      "name": "904e301b82c741bd"
+    },
+    {
+      "text": "cô",
+      "spoken": "cô",
+      "kind": "word",
+      "name": "483956a7b1fa25ae"
+    },
+    {
+      "text": "ớt",
+      "spoken": "ớt",
+      "kind": "word",
+      "name": "31a61d73fb027ffc"
+    },
+    {
+      "text": "bơ",
+      "spoken": "bơ",
+      "kind": "word",
+      "name": "c3e22c72716b1a54"
+    },
+    {
+      "text": "pin",
+      "spoken": "pin",
+      "kind": "word",
+      "name": "ed79ff68a5e2a9d4"
+    },
+    {
+      "text": "pa nô",
+      "spoken": "pa nô",
+      "kind": "word",
+      "name": "2e328f9bc18c38c1"
+    },
+    {
+      "text": "quả",
+      "spoken": "quả",
+      "kind": "word",
+      "name": "d84ec9212615eb30"
+    },
+    {
+      "text": "quê",
+      "spoken": "quê",
+      "kind": "word",
+      "name": "917ab557cbf1a59f"
+    },
+    {
+      "text": "rổ",
+      "spoken": "rổ",
+      "kind": "word",
+      "name": "96c2fb6808596c8f"
+    },
+    {
+      "text": "rau",
+      "spoken": "rau",
+      "kind": "word",
+      "name": "4a6399940ab25ff9"
+    },
+    {
+      "text": "sữa",
+      "spoken": "sữa",
+      "kind": "word",
+      "name": "15299f93755c4fef"
+    },
+    {
+      "text": "sông",
+      "spoken": "sông",
+      "kind": "word",
+      "name": "79ab849094aab11c"
+    },
+    {
+      "text": "tay",
+      "spoken": "tay",
+      "kind": "word",
+      "name": "4eecbb0adf7f9d85"
+    },
+    {
+      "text": "táo",
+      "spoken": "táo",
+      "kind": "word",
+      "name": "f5502a61bb747c60"
+    },
+    {
+      "text": "uống",
+      "spoken": "uống",
+      "kind": "word",
+      "name": "52a2035ebe8ca309"
+    },
+    {
+      "text": "thu",
+      "spoken": "thu",
+      "kind": "word",
+      "name": "496dfb9fc6ad2628"
+    },
+    {
+      "text": "ướt",
+      "spoken": "ướt",
+      "kind": "word",
+      "name": "134e5071a821e71d"
+    },
+    {
+      "text": "thư",
+      "spoken": "thư",
+      "kind": "word",
+      "name": "2627dcf63d3ab533"
+    },
+    {
+      "text": "voi",
+      "spoken": "voi",
+      "kind": "word",
+      "name": "9d700c83741c848f"
+    },
+    {
+      "text": "vườn",
+      "spoken": "vườn",
+      "kind": "word",
+      "name": "6f920bbac0efd521"
+    },
+    {
+      "text": "xe",
+      "spoken": "xe",
+      "kind": "word",
+      "name": "dcede6db6ee88651"
+    },
+    {
+      "text": "xôi",
+      "spoken": "xôi",
+      "kind": "word",
+      "name": "346c87e7113f5f9f"
+    },
+    {
+      "text": "y tá",
+      "spoken": "y tá",
+      "kind": "word",
+      "name": "1f4a02b762f97807"
+    },
+    {
+      "text": "y tế",
+      "spoken": "y tế",
+      "kind": "word",
+      "name": "3332f737255d5dc6"
+    },
+    {
+      "text": "chim",
+      "spoken": "chim",
+      "kind": "word",
+      "name": "1007ea1b09230f97"
+    },
+    {
+      "text": "chó",
+      "spoken": "chó",
+      "kind": "word",
+      "name": "991a616c8a92de99"
+    },
+    {
+      "text": "ghế",
+      "spoken": "ghế",
+      "kind": "word",
+      "name": "dbc98c7c70673012"
+    },
+    {
+      "text": "ghé",
+      "spoken": "ghé",
+      "kind": "word",
+      "name": "577594b1c31738f8"
+    },
+    {
+      "text": "gió",
+      "spoken": "gió",
+      "kind": "word",
+      "name": "b0f828f432210de1"
+    },
+    {
+      "text": "giày",
+      "spoken": "giày",
+      "kind": "word",
+      "name": "be4f3c77b9777321"
+    },
+    {
+      "text": "khế",
+      "spoken": "khế",
+      "kind": "word",
+      "name": "d5b53bbb2dfdd90d"
+    },
+    {
+      "text": "ngô",
+      "spoken": "ngô",
+      "kind": "word",
+      "name": "6aec709f6760cec3"
+    },
+    {
+      "text": "ngựa",
+      "spoken": "ngựa",
+      "kind": "word",
+      "name": "fc996023720448b9"
+    },
+    {
+      "text": "nghỉ",
+      "spoken": "nghỉ",
+      "kind": "word",
+      "name": "e72494663132194a"
+    },
+    {
+      "text": "nghe",
+      "spoken": "nghe",
+      "kind": "word",
+      "name": "1343f04eba9b3759"
+    },
+    {
+      "text": "nhỏ",
+      "spoken": "nhỏ",
+      "kind": "word",
+      "name": "982e5c1f23c82bba"
+    },
+    {
+      "text": "phố",
+      "spoken": "phố",
+      "kind": "word",
+      "name": "5d623a9c9e4ac19a"
+    },
+    {
+      "text": "phở",
+      "spoken": "phở",
+      "kind": "word",
+      "name": "b35330f35efdeb82"
+    },
+    {
+      "text": "thỏ",
+      "spoken": "thỏ",
+      "kind": "word",
+      "name": "f1bdaccc8c72f501"
+    },
+    {
+      "text": "thuyền",
+      "spoken": "thuyền",
+      "kind": "word",
+      "name": "dc50ccf142a7147b"
+    },
+    {
+      "text": "tre",
+      "spoken": "tre",
+      "kind": "word",
+      "name": "a512b6d975ee07b4"
+    },
+    {
+      "text": "trăng",
+      "spoken": "trăng",
+      "kind": "word",
+      "name": "7e015811caa7537c"
+    },
+    {
+      "text": "con ma",
+      "spoken": "con ma",
+      "kind": "word",
+      "name": "9735b4f050e23445"
+    },
+    {
+      "text": "hoa mai",
+      "spoken": "hoa mai",
+      "kind": "word",
+      "name": "1196a676eea5b779"
+    },
+    {
+      "text": "mặn mà",
+      "spoken": "mặn mà",
+      "kind": "word",
+      "name": "1e9981406d839ab2"
+    },
+    {
+      "text": "bà",
+      "spoken": "bà",
+      "kind": "word",
+      "name": "0f9959d4193f2ac4"
+    },
+    {
+      "text": "gò má",
+      "spoken": "gò má",
+      "kind": "word",
+      "name": "0bbd435a73b95180"
+    },
+    {
+      "text": "lá cây",
+      "spoken": "lá cây",
+      "kind": "word",
+      "name": "36ec9754a5fedc47"
+    },
+    {
+      "text": "mồ mả",
+      "spoken": "mồ mả",
+      "kind": "word",
+      "name": "56e228084e26870d"
+    },
+    {
+      "text": "cửa",
+      "spoken": "cửa",
+      "kind": "word",
+      "name": "4ba75be088673ca1"
+    },
+    {
+      "text": "mã số",
+      "spoken": "mã số",
+      "kind": "word",
+      "name": "e331ad5d94f66d1f"
+    },
+    {
+      "text": "ngã tư",
+      "spoken": "ngã tư",
+      "kind": "word",
+      "name": "5b5eaafb033c617d"
+    },
+    {
+      "text": "cây mạ",
+      "spoken": "cây mạ",
+      "kind": "word",
+      "name": "8dbc23059de80ea4"
+    },
+    {
+      "text": "mẹ",
+      "spoken": "mẹ",
+      "kind": "word",
+      "name": "29bfd5c766f9a0c7"
     }
   ]
 }

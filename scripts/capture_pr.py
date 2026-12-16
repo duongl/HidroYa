@@ -1,5 +1,6 @@
 """Chụp trang thật bằng Chrome trong phiên khách riêng. Chạy từ thư mục dự án."""
 import argparse
+import json
 import math
 import re
 from pathlib import Path
@@ -78,8 +79,9 @@ def album(browser, base, code):
     size(p, 513, 912)
     add("02-story", "Trang chủ trên điện thoại")
     add("03-dien-thoai", "Toàn trang trên điện thoại", True)
-    p.get_by_role("button", name="Menu", exact=True).click()
-    add("04-menu", "Menu điện thoại")
+    p.locator(".cards").evaluate("e=>e.scrollIntoView({block:'center',behavior:'instant'})")
+    assert p.locator("nav").is_visible()
+    add("04-menu", "Thanh điều hướng dưới cùng")
     p.context.close()
 
     p = start(browser, base, code)
@@ -164,7 +166,7 @@ def album(browser, base, code):
     el(".features .link").click()
     modal("18-so-tay", "Sổ tay đã lưu từ")
     close()
-    el(".features input").fill(words[0]["word"])
+    el(".features input").fill("ni3hao3" if code == "zh" else words[0]["word"])
     el(".instant-word").first.wait_for()
     el(".features").evaluate("e=>e.scrollIntoView({behavior:'instant',block:'center'})")
     add("18-tra-nhanh", "Tra từ ngay khi gõ")
@@ -192,7 +194,31 @@ def album(browser, base, code):
             p.wait_for_timeout(300)
             modal(prefix + "-phat-lai", "Nghe lại bản ghi thử")
         if skill == 3:
-            el(".exercise summary").click()
+            el(".handwriting button").first.click()
+            if code in ["ja", "zh"]:
+                btn("Thứ tự nét").click()
+                el(".guide").wait_for()
+                btn("Nét sau").click()
+                data = json.loads(Path("public/strokes/"+code+".json").read_text(encoding="utf-8"))
+                lines = data["letters"][words[0]["word"][0]]
+            elif code == "en":
+                lines = [[[24,12],[24,79]],[[24,43],[39,33],[56,33],[71,45],[71,64],[58,78],[41,78],[24,69]]]
+            else:
+                lines = [[[18,24],[78,78]],[[78,24],[18,78]]]
+            pad = el(".pad svg").first
+            pad.scroll_into_view_if_needed()
+            p.wait_for_timeout(300)
+            box = pad.bounding_box()
+            for line in lines:
+                for j,(x,y) in enumerate(line):
+                    p.mouse.move(box["x"]+x*box["width"]/100,box["y"]+y*box["height"]/100)
+                    if not j:
+                        p.mouse.down()
+                p.mouse.up()
+            assert el(".candidates button").first.inner_text()==words[0]["word"][0]
+            modal(prefix+"-viet-tay", "Viết tay và gợi ý chữ" if code not in ["ja","zh"] else "Viết tay và xem thứ tự nét")
+            btn("Viết tay").click()
+            el(".exercise form > details summary").click()
             modal(prefix + "-goi-y", "Mở gợi ý khi viết")
         for j, word in enumerate(words[:3]):
             if skill in [0, 2]:
@@ -202,10 +228,10 @@ def album(browser, base, code):
                 btn("Đã tự luyện câu này").click()
             else:
                 if j == 0:
-                    el(".exercise input").fill(word["word"][:-1])
+                    p.get_by_label("Đáp án",exact=True).fill(word["word"][:-1])
                     btn("Kiểm tra").click()
                     modal(prefix + "-thu-lai", "Phản hồi khi nhập sai")
-                el(".exercise input").fill(word["word"])
+                p.get_by_label("Đáp án",exact=True).fill(word["word"])
                 btn("Kiểm tra").click()
             el(".exercise .note").wait_for()
             if j == 2:
@@ -251,10 +277,10 @@ def album(browser, base, code):
     el(".sound-controls button").last.click()
     p.wait_for_timeout(550)
     size(p, 450, 875)
-    el(".sound-detail").evaluate("e=>e.scrollIntoView({behavior:'instant',block:'start'})")
+    el("dialog").evaluate("e=>e.scrollTop=0")
     add("36-nghe-cham", "Phím chuyển âm và nghe chậm trên điện thoại")
     size(p, 1100, 1040)
-    el(".sound-words button").last.click()
+    el(".sound-words button[aria-haspopup]").last.click()
     el("dialog:not(.pronunciation) .detail").first.wait_for()
     add("37-tra-tu-theo-am", "Tra từ trực tiếp từ bảng âm")
     close()

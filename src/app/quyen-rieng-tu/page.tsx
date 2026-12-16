@@ -32,6 +32,13 @@ export default function Privacy() {
           trường thông tin cá nhân và ảnh đại diện đều có thể bỏ trống. Hồ sơ
           được mã hóa trước khi lưu. Bản ghi luyện nói chỉ phát trên thiết bị.
         </p>
+        <h2>Viết tay và nghe cụm từ</h2>
+        <p>
+          Nét viết được so khớp trong trình duyệt và không gửi lên máy chủ. Khi
+          bạn yêu cầu đọc văn bản ngoài kho âm thanh, trình duyệt có thể dùng
+          dịch vụ giọng nói trực tuyến của thiết bị. Tránh nhập nội dung riêng
+          tư.
+        </p>
         <h2>Nơi xử lý dữ liệu</h2>
         <p>
           Google xác thực tài khoản, Vercel vận hành website và Supabase lưu dữ

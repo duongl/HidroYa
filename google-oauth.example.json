@@ -1,0 +1,10 @@
+{
+  "web": {
+    "client_id": "",
+    "client_secret": "",
+    "redirect_uris": [
+      "http://localhost:3000/api/auth/google/callback",
+      "https://hidroya.vercel.app/api/auth/google/callback"
+    ]
+  }
+}

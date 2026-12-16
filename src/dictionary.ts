@@ -17,9 +17,23 @@ function loose(s: string) {
     .normalize("NFC");
 }
 
-export function searchEntries(entries: Entry[], term: string) {
+function pinyin(value: string) {
+  const normalized = fold(value).replace(/u:|v/g, "ü").normalize("NFD");
+  const tones = Array.from(normalized, (c) => {
+    const mark = "\u0304\u0301\u030c\u0300".indexOf(c);
+    return mark >= 0 ? String(mark + 1) : /[1-4]/.test(c) ? c : "";
+  }).join("");
+  return { letters: loose(normalized).replace(/[\s'’0-5-]/g, ""), tones };
+}
+
+export function searchEntries(
+  entries: Entry[],
+  term: string,
+  language?: string,
+) {
   const key = fold(term),
-    query = loose(key);
+    query = loose(key),
+    py = language === "zh" ? pinyin(key) : null;
   if (!query) return [];
   return entries
     .map((entry) => {
@@ -31,18 +45,24 @@ export function searchEntries(entries: Entry[], term: string) {
         ...("example" in entry ? [entry.example] : []),
       ];
       const strings = fields.map(loose);
+      const reading = py?.letters ? pinyin(readingOf(entry)) : null;
+      const exact = reading && reading.letters === py?.letters;
       const score =
         word === key
           ? 0
-          : word.startsWith(key)
-            ? 1
-            : strings.includes(query)
-              ? 2
-              : strings.some((x) => x.startsWith(query))
-                ? 3
-                : strings.some((x) => x.includes(query))
-                  ? 4
-                  : 5;
+          : exact && py?.tones === reading.tones
+            ? 0.5
+            : word.startsWith(key)
+              ? 1
+              : exact || strings.includes(query)
+                ? 2
+                : (reading && py && reading.letters.startsWith(py.letters)) ||
+                    strings.some((x) => x.startsWith(query))
+                  ? 3
+                  : (reading && py && reading.letters.includes(py.letters)) ||
+                      strings.some((x) => x.includes(query))
+                    ? 4
+                    : 5;
       return { entry, score };
     })
     .filter((x) => x.score < 5)

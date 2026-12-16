@@ -16,9 +16,9 @@ Chọn ảnh để xem kích thước gốc. Các thao tác ghi âm dùng tín h
 
 [![Toàn trang trên điện thoại](03-dien-thoai.jpg)](03-dien-thoai.jpg)
 
-### Menu điện thoại
+### Thanh điều hướng dưới cùng
 
-[![Menu điện thoại](04-menu.jpg)](04-menu.jpg)
+[![Thanh điều hướng dưới cùng](04-menu.jpg)](04-menu.jpg)
 
 ### Trang chủ máy tính
 
@@ -131,6 +131,10 @@ Chọn ảnh để xem kích thước gốc. Các thao tác ghi âm dùng tín h
 ### Luyện viết
 
 [![Luyện viết](23-viet.jpg)](23-viet.jpg)
+
+### Viết tay và gợi ý chữ
+
+[![Viết tay và gợi ý chữ](23-viet-viet-tay.jpg)](23-viet-viet-tay.jpg)
 
 ### Mở gợi ý khi viết
 

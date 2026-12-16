@@ -3,6 +3,7 @@ import { ids, voices, chat, hira } from "../src/voices.ts";
 import { createHash } from "node:crypto";
 import { writeFileSync } from "node:fs";
 import {alphabets} from '../src/phonetics.ts'
+import {soundGlossary} from '../src/sound-words.ts'
 const script = {},
   manifest = {};
 for (const id of ids) {
@@ -36,6 +37,8 @@ for (const id of ids) {
     "word",
   );
   for(const group of alphabets[lang]??[])for(const item of group.items)add(item.audio,item.audio,"alphabet")
+  for(const entry of soundGlossary(lang))
+    add(entry.word,lang==="ja"?entry.reading:entry.word,"word");
 }
 writeFileSync("voice/script.json", JSON.stringify(script, null, 2) + "\n");
 writeFileSync("src/audio.json", JSON.stringify(manifest, null, 2) + "\n");

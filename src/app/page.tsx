@@ -24,7 +24,8 @@ import {
   LibraryBig,
   Lightbulb,
   Map,
-  Menu,
+  House,
+  Info,
   Mic,
   Pause,
   Play,
@@ -197,7 +198,7 @@ export default function Home() {
   const entries: Entry[] = [...all, ...glossaries[code]];
   const saved = entries.filter((w) => bookmarks.includes(code + w.word));
   const quickMatches = quick.trim()
-    ? searchEntries(entries, quick).slice(0, 4)
+    ? searchEntries(entries, quick, code).slice(0, 4)
     : [];
   useEffect(() => {
     const storageKey = key + "lastWord";
@@ -406,7 +407,7 @@ export default function Home() {
       );
     } else save("bookmarks", b);
   }
-  function speak(w: Word) {
+  function speak(w: Entry) {
     return (
       <button
         className="round accent"
@@ -437,6 +438,7 @@ export default function Home() {
         <section className="detail" key={w.word}>
           <div className="row">
             <h3 lang={code}>{w.word}</h3>
+            {speak(w)}
             <span className="grow" />
             {mark(w)}
           </div>
@@ -492,7 +494,9 @@ export default function Home() {
           placeholder={
             code === "ja"
               ? "Nhập từ, kanji, romaji hoặc nghĩa tiếng Việt…"
-              : "Nhập từ, phiên âm hoặc nghĩa tiếng Việt…"
+              : code === "zh"
+                ? "Chữ Hán, Pinyin (ni3hao3), nghĩa…"
+                : "Nhập từ, phiên âm hoặc nghĩa tiếng Việt…"
           }
           value={fromSound ? lookup : inModal ? query : quick}
           onKeyDown={(e) => {
@@ -517,7 +521,7 @@ export default function Home() {
   }
   function dictionaryContent() {
     const term = (lookup ?? query).trim();
-    const matches = term ? searchEntries(entries, term) : all;
+    const matches = term ? searchEntries(entries, term, code) : all;
     return (
       <>
         {searchBox(true)}
@@ -582,24 +586,30 @@ export default function Home() {
             <img src="/icon.svg" alt="" />
             Hidro<span>Ya</span>
           </a>
-          <nav className={menu === "nav" ? "expanded" : ""}>
+          <nav aria-label="Điều hướng chính">
             <a href="#" className="active" onClick={() => open(null)}>
+              <House size={20} aria-hidden />
               Trang chủ
             </a>
-            {nav.map((p) => (
-              <button
-                key={p}
-                onClick={() => (p === "Từ điển" ? dictionary() : open(p))}
-              >
-                {p}
-              </button>
-            ))}
-            <button
-              className="onlySmall"
-              onClick={() => open("Thông tin cá nhân")}
-            >
-              Thông tin cá nhân
-            </button>
+            {nav.map((p, i) => {
+              const Icon = [Info, GraduationCap, LibraryBig, BookOpen][i];
+              return (
+                <button
+                  key={p}
+                  aria-label={p}
+                  onClick={() => (p === "Từ điển" ? dictionary() : open(p))}
+                >
+                  <Icon size={20} aria-hidden />
+                  {p === "Tài liệu ôn thi" ? (
+                    <span>
+                      Tài liệu<span className="nav-long"> ôn thi</span>
+                    </span>
+                  ) : (
+                    p
+                  )}
+                </button>
+              );
+            })}
           </nav>
           <div className="right">
             <div className="chooser">
@@ -638,13 +648,6 @@ export default function Home() {
                 <UserRound size={18} />
               )}
               <span>{account?.user ? "Cá nhân" : "Đăng nhập"}</span>
-            </button>
-            <button
-              className="onlySmall"
-              aria-label="Menu"
-              onClick={() => setMenu(menu === "nav" ? "" : "nav")}
-            >
-              {menu === "nav" ? <X /> : <Menu />}
             </button>
           </div>
         </div>
@@ -796,7 +799,7 @@ export default function Home() {
                         </span>
                         <span>{item.meaning}</span>
                       </button>
-                      {"sound" in item && speak(item)}
+                      {speak(item)}
                       {mark(item)}
                     </div>
                   ))}
@@ -816,13 +819,12 @@ export default function Home() {
                 <div className="quick">
                   Gợi ý{" "}
                   {unit.map((w) => (
-                    <button
-                      key={w.word}
-                      onClick={() => dictionary(w.word)}
-                      lang={code}
-                    >
-                      {w.word}
-                    </button>
+                    <span className="word-pair" key={w.word}>
+                      <button onClick={() => dictionary(w.word)} lang={code}>
+                        {w.word}
+                      </button>
+                      {speak(w)}
+                    </span>
                   ))}
                 </div>
               )}
@@ -941,13 +943,7 @@ export default function Home() {
             </>
           )}
           {code === "vi" &&
-            [
-              "Bài tập",
-              "Từ vựng",
-              "Từ điển",
-              "Luyện phát âm",
-              "Sổ tay",
-            ].includes(panel) &&
+            ["Bài tập", "Từ vựng", "Từ điển", "Sổ tay"].includes(panel) &&
             accents}
           {(panel === "Thông tin cá nhân" || panel === "Đăng nhập") && (
             <>
@@ -1118,6 +1114,7 @@ export default function Home() {
           )}
           {panel === "Luyện phát âm" && (
             <Pronounce
+              accents={code === "vi" ? accents : null}
               code={code}
               onLookup={(word) => {
                 stopVoice();

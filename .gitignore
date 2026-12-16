@@ -10,3 +10,5 @@ tmp/
 next-env.d.ts
 *.bundle
 __pycache__/
+client_secret*.json
+google-oauth.json

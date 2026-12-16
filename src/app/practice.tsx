@@ -3,7 +3,61 @@ import { ArrowRight, CheckCircle, Mic, Square, Volume2 } from "lucide-react";
 import { languages, type Lang, type Word } from "@/data";
 type Course = (typeof languages)[Lang];
 
+import { WritingPad } from "./writing-pad";
 import { listen, stopVoice } from "./player";
+function ListenBar({ word, locale }: { word: Word; locale: string }) {
+  const [text, setText] = useState("");
+  return (
+    <>
+      <div className="listen-bar">
+        {[
+          [word.word, "Nghe từ"],
+          [word.example, "Nghe câu"],
+        ].map(([value, label]) => (
+          <button
+            type="button"
+            key={label}
+            onClick={() => listen(value, locale)}
+          >
+            <Volume2 size={16} />
+            {label}
+          </button>
+        ))}
+        <button type="button" onClick={() => listen(word.word, locale, 0.55)}>
+          Nghe chậm
+        </button>
+      </div>
+      <details className="phrase">
+        <summary>Nghe cụm từ khác</summary>
+        <form
+          onSubmit={(e) => {
+            e.preventDefault();
+            listen(text, locale);
+          }}
+        >
+          <input
+            aria-label="Cụm từ cần nghe"
+            placeholder="Nhập hoặc dán cụm từ…"
+            maxLength={240}
+            value={text}
+            onChange={(e) => setText(e.target.value)}
+          />
+          <button
+            disabled={!text.trim()}
+            className="round accent"
+            aria-label="Đọc cụm từ"
+          >
+            <Volume2 size={18} />
+          </button>
+        </form>
+        <small>
+          Văn bản ngoài bài dùng giọng của thiết bị. Tránh nhập thông tin riêng
+          tư.
+        </small>
+      </details>
+    </>
+  );
+}
 function Recorder() {
   const recorder = useRef<MediaRecorder | null>(null),
     [recording, setRecording] = useState(false),
@@ -137,38 +191,16 @@ export function Practice({
             "Nghe và chọn từ bạn vừa nghe.",
             "Nghe mẫu, đọc lại cả câu rồi so sánh.",
             "Chọn nghĩa của từ được in đậm trong câu.",
-            "Gõ từ tương ứng với nghĩa bên dưới.",
+            "Gõ hoặc viết tay từ tương ứng với nghĩa bên dưới.",
           ][skill]
         }
       </p>
-      {skill === 0 && (
-        <div className="row">
-          <button
-            className="primary"
-            onClick={() => listen(w.word, lang.voice)}
-          >
-            <Volume2 /> Nghe từ
-          </button>
-          <button
-            className="link"
-            onClick={() => listen(w.word, lang.voice, 0.55)}
-          >
-            Nghe chậm
-          </button>
-        </div>
-      )}
+      <ListenBar key={pos} word={w} locale={lang.voice} />
       {skill === 1 && (
         <>
           <h3>{w.example}</h3>
           <p>{w.translation}</p>
           <div className="row">
-            <button
-              className="link"
-              onClick={() => listen(w.example, lang.voice)}
-            >
-              <Volume2 size={18} />
-              Nghe mẫu
-            </button>
             <button className="link" onClick={pronounce}>
               Khẩu hình
             </button>
@@ -196,14 +228,20 @@ export function Practice({
       {(skill === 0 || skill === 2) && !correct && (
         <div className="answers">
           {order[pos].map((i, j) => (
-            <button
-              key={i}
-              className="list"
-              onClick={() => check(unit[i].word)}
-            >
-              <b>{"ABC"[j]}</b>
-              {skill === 0 ? unit[i].word : unit[i].meaning}
-            </button>
+            <div className="answer-option" key={i}>
+              <button className="list" onClick={() => check(unit[i].word)}>
+                <b>{"ABC"[j]}</b>
+                {skill === 0 ? unit[i].word : unit[i].meaning}
+              </button>
+              <button
+                type="button"
+                className="round accent"
+                aria-label={"Nghe phương án " + "ABC"[j]}
+                onClick={() => listen(unit[i].word, lang.voice)}
+              >
+                <Volume2 size={17} />
+              </button>
+            </div>
           ))}
         </div>
       )}
@@ -223,6 +261,16 @@ export function Practice({
             value={answer}
             onChange={(e) => setAnswer(e.target.value)}
           />
+          <WritingPad
+            key={pos}
+            locale={lang.voice}
+            target={w.word}
+            answer={answer}
+            update={(value) => {
+              setAnswer(value);
+              setFeedback("");
+            }}
+          />
           <details>
             <summary>Gợi ý</summary>
             {w.sound} · {w.word[0]}…
@@ -239,6 +287,13 @@ export function Practice({
               <b>
                 {w.word} · {w.sound}
               </b>
+              <button
+                className="round"
+                aria-label="Nghe lại đáp án"
+                onClick={() => listen(w.word, lang.voice)}
+              >
+                <Volume2 size={16} />
+              </button>
               <p>{w.meaning}</p>
               {w.hint}
             </div>

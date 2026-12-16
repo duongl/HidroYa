@@ -1,0 +1,14 @@
+HidroYa · Mẫu luyện viết tay
+
+Tiếng Nhật · KanjiVG © 2009–2026 Ulrich Apel
+https://kanjivg.tagaini.net/
+Ngày 17/12/2026, HidroYa trích các đường SVG, lấy mẫu theo độ dài và thu về lưới 100 × 100.
+Dữ liệu ja.json được phân phối theo CC BY-SA 3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Tiếng Trung · Hanzi Writer Data 2.0.1, từ Make Me A Hanzi
+https://github.com/chanind/hanzi-writer-data
+https://github.com/skishore/makemeahanzi
+Copyright (C) 1999 Arphic Technology Co., Ltd.
+Ngày 17/12/2026, HidroYa trích đường tâm từng nét, đảo chiều trục dọc, thu về lưới 100 × 100 và làm tròn.
+Dữ liệu zh.json được phân phối theo Arphic Public License. Bạn có thể phân phối lại theo điều kiện trong /strokes/ARPHICPL.txt. Dữ liệu không kèm bảo hành.
