@@ -36,6 +36,7 @@ import {
 } from "lucide-react";
 import {
   codes,
+  japaneseBook,
   languages,
   lexicon,
   skills,
@@ -48,12 +49,13 @@ import { Pronounce } from "./pronounce";
 import { findSoundWord } from "@/sound-words";
 
 import { listen, stopVoice, preview, applyCatalog, setRegion } from "./player";
-import { voices, ids, type Speaker } from "@/voices";
+import { chat, voices, ids, type Speaker } from "@/voices";
 
 type Panel =
   | "Giọng đọc"
   | "Giới thiệu"
   | "Ôn luyện"
+  | "Tiếng Nhật học đường"
   | "Tài liệu ôn thi"
   | "Từ điển"
   | "Thông tin cá nhân"
@@ -64,7 +66,7 @@ type Panel =
   | "Từ vựng"
   | "Đăng nhập";
 const nav: Panel[] = ["Giới thiệu", "Ôn luyện", "Tài liệu ôn thi", "Từ điển"];
-import { Dialogue } from "./japanese";
+import { SchoolReview } from "./japanese";
 import { FallingLeaves, Journey } from "./seasons";
 function Flag({ code }: { code: Lang }) {
   return (
@@ -177,6 +179,9 @@ export default function Home() {
   const showJourney = panel === "Lộ trình học" || panel === "Luyện phát âm";
   const [voice, setVoice] = useState<Speaker>("vi-north");
   const [catalog, setCatalog] = useState<Partial<Record<Lang, Word[]>>>({});
+  const [supplement, setSupplement] = useState(() =>
+    chat.map(([line, translation]) => ({ line, translation })),
+  );
   const [syncMessage, setSyncMessage] = useState("");
   const pending = useRef(Promise.resolve());
   const header = useRef<HTMLElement>(null);
@@ -214,6 +219,8 @@ export default function Home() {
         )
           return;
         applyCatalog(data.audio);
+        if (data.supplement?.length === chat.length)
+          setSupplement(data.supplement);
         setCatalog(data.catalog);
       })
       .catch(() => {});
@@ -483,6 +490,22 @@ export default function Home() {
       </>
     );
   }
+  const extra = code === "ja" && (
+    <section className="supplement">
+      <h3>Bổ sung</h3>
+      <button className="list" onClick={() => open("Tiếng Nhật học đường")}>
+        <BookOpenText aria-hidden />
+        <span>
+          Tiếng Nhật học đường
+          <small>
+            <span lang="ja">{japaneseBook.title}</span> · Luyện nghe{" "}
+            {supplement.length} câu
+          </small>
+        </span>
+        <ChevronRight aria-hidden />
+      </button>
+    </section>
+  );
   const options = skills.map((s, i) => (
     <button key={i} className="list" onClick={() => practice(i)}>
       <img src={"/" + i + ".webp"} width="46" alt="" />
@@ -772,6 +795,7 @@ export default function Home() {
               <ChevronRight />
             </button>
           </div>
+          {extra}
         </div>
       </main>
       <footer>
@@ -845,6 +869,9 @@ export default function Home() {
           {(panel === "Thông tin cá nhân" || panel === "Đăng nhập") && (
             <Profile account={account} error={error} update={setAccount} />
           )}
+          {panel === "Tiếng Nhật học đường" && code === "ja" && (
+            <SchoolReview lines={supplement} />
+          )}
           {panel === "Giới thiệu" && (
             <>
               <p>
@@ -860,17 +887,14 @@ export default function Home() {
               </p>
               {code === "ja" && (
                 <p>
-                  Bài tiếng Nhật tham khảo cấu trúc{" "}
-                  <a
+                  Trong mục Bổ sung, chọn{" "}
+                  <button
                     className="link"
-                    href="https://www.books.com.tw/products/0010870267"
-                    target="_blank"
-                    rel="noreferrer"
+                    onClick={() => open("Tiếng Nhật học đường")}
                   >
-                    日本語大好き 1 — 愛學日本語
-                  </a>
-                  . Ví dụ do HidroYa biên soạn độc lập. Thứ tự bài chưa được đối
-                  chiếu với mục lục sách.
+                    Tiếng Nhật học đường
+                  </button>{" "}
+                  để luyện hội thoại. Kết quả bài này được tính riêng với JLPT.
                 </p>
               )}
               {code === "vi" && (
@@ -913,6 +937,7 @@ export default function Home() {
                   <ChevronRight />
                 </button>
               ))}
+              {extra}
             </>
           )}
           {(panel === "Ôn luyện" || panel === "Tài liệu ôn thi") && (
@@ -974,6 +999,7 @@ export default function Home() {
               >
                 Đổi cấp độ <ArrowRight size={17} />
               </button>
+              {panel === "Ôn luyện" && extra}
             </>
           )}
           {panel === "Luyện phát âm" && (
@@ -1000,7 +1026,6 @@ export default function Home() {
           )}
           {panel === "Từ vựng" && (
             <>
-              {code === "ja" && level === 0 && <Dialogue />}
               {[current, ...unit.filter((w) => w !== current)].map(detail)}
               <button className="primary" onClick={() => practice(0)}>
                 Luyện nghe <Headphones size={18} />

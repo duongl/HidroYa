@@ -24,7 +24,7 @@ create table if not exists hidroya.materials (
   id text primary key, language text not null references hidroya.languages(code), title text not null, kind text not null, url text not null
 );
 create table if not exists hidroya.dialogues (
-  id text primary key, course_id text not null references hidroya.courses(id), position integer not null, line text not null, translation text not null
+  id text primary key, course_id text references hidroya.courses(id), material_id text references hidroya.materials(id), position integer not null, line text not null, translation text not null, constraint dialogues_one_source check ((course_id is null) <> (material_id is null))
 );
 create table if not exists hidroya.kana (
   symbol text primary key, parallel_form text not null, position integer not null
@@ -44,6 +44,16 @@ create table if not exists hidroya.progress (
 create table if not exists hidroya.preferences (
   owner_hash text primary key references hidroya.profiles(owner_hash) on delete cascade, vi_voice text not null references hidroya.voices(id) check(vi_voice in ('vi-north','vi-central','vi-south')), updated_at timestamptz not null default current_timestamp
 );
+-- Mỗi câu thuộc một cấp độ hoặc một tài liệu riêng. Giữ nguyên các câu đã có.
+alter table hidroya.dialogues add column if not exists material_id text references hidroya.materials(id);
+alter table hidroya.dialogues alter column course_id drop not null;
+do $migration$
+begin
+  if not exists (select 1 from pg_constraint where conrelid = 'hidroya.dialogues'::regclass and conname = 'dialogues_one_source') then
+    alter table hidroya.dialogues add constraint dialogues_one_source check ((course_id is null) <> (material_id is null));
+  end if;
+end;
+$migration$;
 insert into hidroya.languages (code,title,native_name,locale,exam,sound,tip) values
 ('ja','Tiếng Nhật','日本語','ja-JP','JLPT','あ','Mở miệng tự nhiên, hạ lưỡi, giữ âm a ngắn và đều. Tập từng nhịp a – ka – sa.'),
 ('zh','Tiếng Trung','中文','zh-CN','HSK','ā','Hạ hàm, giữ đầu lưỡi gần răng dưới. Kéo âm a cao và ngang, sau đó thử với mā.'),
@@ -493,14 +503,14 @@ insert into hidroya.materials (id,language,title,kind,url) values
 ('vi-dictionary','vi','Wiktionary','dictionary','https://vi.wiktionary.org/wiki/'),
 ('en-toeic','en','Đề mẫu TOEIC','exam','https://www.ets.org/toeic/test-takers/prepare.html'),
 ('zh-advanced','zh','HSK 7–9','exam','https://admin.chinesetest.cn/userfiles/file/HSK/level7-9/HSK7-9.pdf'),
-('ja-textbook','ja','日本語大好き 1','book','https://www.books.com.tw/products/0010870267')
+('ja-textbook','ja','日本語大好き 1 · 愛學日本語','supplement','https://www.jlbooks.com.tw/book/book_more.asp?Booksid=1367')
 on conflict (id) do update set language=excluded.language, title=excluded.title, kind=excluded.kind, url=excluded.url;
-insert into hidroya.dialogues (id,course_id,position,line,translation) values
-('ja-0-0','ja-0',0,'こんにちは。学生ですか。','Chào bạn. Bạn là sinh viên à?'),
-('ja-0-1','ja-0',1,'はい、そうです。','Vâng, đúng rồi.'),
-('ja-0-2','ja-0',2,'それは何の本ですか。','Đó là sách gì vậy?'),
-('ja-0-3','ja-0',3,'日本語の本です。','Là sách tiếng Nhật.')
-on conflict (id) do update set course_id=excluded.course_id, position=excluded.position, line=excluded.line, translation=excluded.translation;
+insert into hidroya.dialogues (id,course_id,material_id,position,line,translation) values
+('ja-0-0',null,'ja-textbook',0,'こんにちは。学生ですか。','Chào bạn. Bạn là sinh viên à?'),
+('ja-0-1',null,'ja-textbook',1,'はい、そうです。','Vâng, đúng rồi.'),
+('ja-0-2',null,'ja-textbook',2,'それは何の本ですか。','Đó là sách gì vậy?'),
+('ja-0-3',null,'ja-textbook',3,'日本語の本です。','Là sách tiếng Nhật.')
+on conflict (id) do update set course_id=excluded.course_id, material_id=excluded.material_id, position=excluded.position, line=excluded.line, translation=excluded.translation;
 insert into hidroya.kana (symbol,parallel_form,position) values
 ('あ','ア',0),
 ('い','イ',1),

@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import {DatabaseSync} from 'node:sqlite'
 import {codes,lexicon,skills,languages} from '../src/data.ts'
-import {ids,voices} from '../src/voices.ts'
+import {chat,ids,voices} from '../src/voices.ts'
 import {readFileSync,existsSync} from 'node:fs'
 const db=new DatabaseSync("database/catalog.sqlite",{readOnly:true})
 const paths=JSON.parse(readFileSync('src/audio.json','utf8'))
@@ -13,6 +13,15 @@ const n=codes.reduce((a,c)=>a+lexicon(c).length,0)
 assert.equal(size('vocabulary'),n)
 assert.equal(size('exercises'),skills.length*n)
 assert.equal(size('voices'),ids.length)
+const expected = chat.map(([line,translation])=>({line,translation}))
+const review = db.prepare(`select d.line, d.translation from dialogues d
+ join materials m on m.id=d.material_id
+ where m.id='ja-textbook' and m.language='ja' and m.kind='supplement'
+ and d.course_id is null order by d.position`).all()
+assert.deepEqual(review.map(row=>({...row})),expected)
+assert.equal(db.prepare("select count(*) n from courses where language='ja'").get().n,5)
+assert.equal(new Set(expected.map(row=>row.translation)).size,expected.length)
+for(const {line} of expected)assert(paths.ja[line],line)
 for(const table of ['bookmarks','progress','preferences','profiles'])assert.equal(size(table),0)
 for(const voice of ids){
  const lang=voice.slice(0,2)
@@ -30,7 +39,8 @@ db.close()
 console.log(files.size,'audio files;',n,'entries')
 if(process.argv[2]){
  const base=process.argv[2]
- const {source,catalog,audio}=await (await fetch(base+'/api/catalog')).json()
+ const {source,catalog,audio,supplement}=await (await fetch(base+'/api/catalog')).json()
+ assert.deepEqual(supplement,expected)
  console.log(source,audio.length)
  for (const c of codes)assert.equal(catalog[c].length,lexicon(c).length)
  assert.equal((await fetch(base+'/api/study')).status,401)

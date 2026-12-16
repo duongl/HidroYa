@@ -7,10 +7,10 @@
 Dùng Node.js 24 và npm. Tại thư mục dự án, chạy `npm ci`, sau đó `npm run dev` và mở [localhost](http://localhost:3000). Khi phụ thuộc đã được cài, có thể bỏ qua bước đầu. Chạy `npm run build` rồi `npm start` để xem bản production.
 
 - Trong 26 nhóm học, mỗi nhóm có 3 mục từ, ví dụ, lời giải thích và bài tập 4 kỹ năng. Các nhóm IELTS, TOEIC là hướng luyện thi riêng. HSK 7–9 dùng chung một nhóm. Cấp độ do HidroYa gợi ý, chưa kiểm định từng từ theo danh mục thi.
-- Đổi ngôn ngữ bằng bộ chọn trên đầu trang. Chọn **Luyện phát âm** ngay trên trang chủ hoặc qua **Ôn luyện** để mở bảng âm, khẩu hình 3D hoặc 2D và video. Mục Từ vựng và mẫu câu ở N5 có đoạn hội thoại.
+- Đổi ngôn ngữ bằng bộ chọn trên đầu trang. Chọn **Luyện phát âm** ngay trên trang chủ hoặc qua **Ôn luyện** để mở bảng âm, khẩu hình 3D hoặc 2D và video.
 - Khi chưa đăng nhập, tiến độ, sổ tay và giọng đọc được lưu trên trình duyệt. Sau đăng nhập các mục này dùng dữ liệu tài khoản riêng trên Supabase. Bản ghi của học viên chỉ phát trên thiết bị. Mic cần localhost hoặc HTTPS. Chọn nút loa cạnh Luyện tập kỹ năng để nghe thử OmniVoice.
 - Từ điển hiển thị dữ liệu bài học và liên kết tra thêm trên [Jisho](https://jisho.org/), [MDBG](https://www.mdbg.net/chinese/dictionary), [Cambridge](https://dictionary.cambridge.org/dictionary/english-vietnamese/) và [Wiktionary](https://vi.wiktionary.org/). Video, đề mẫu và từ điển ngoài cần mạng.
-- Bài tiếng Nhật tham khảo cấu trúc [日本語大好き 1 — 愛學日本語](https://www.books.com.tw/products/0010870267). Hiện mới có ảnh bìa và mô tả công khai. Các câu do HidroYa biên soạn. Khi có mục lục, đối chiếu lại trình tự và tên bài.
+- Ở tiếng Nhật, vào **Bổ sung → Tiếng Nhật học đường** từ trang chủ, Ôn luyện hoặc Lộ trình học. Bài “Gặp bạn ở trường” có bốn câu nghe, phần chọn nghĩa và hội thoại song ngữ. Điểm chỉ tính trong lượt ôn, độc lập với JLPT N5–N1. HidroYa tự soạn bài để học kèm [日本語大好き 1 · 愛學日本語](https://www.jlbooks.com.tw/book/book_more.asp?Booksid=1367), chưa đối chiếu nội dung từng trang sách.
 - Nguồn luyện thi gồm [JLPT](https://samplequestions.jlpt.jp/e/index.cgi), [HSK](https://www.chinesetest.cn/), [IELTS](https://ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test), [TOEIC](https://www.ets.org/toeic/test-takers/prepare.html) và [đề mẫu tiếng Việt](https://vietnamesestudies.tdtu.edu.vn/danh-gia-nang-luc-tieng-viet/de-thi-mau).
 
 ## Hiệu ứng theo ngôn ngữ
@@ -41,6 +41,8 @@ Hai chế độ minh họa âm đang học, không đồng bộ từng âm tiế
 [Hướng dẫn dựng giọng](voice/README.md) mô tả các bước huấn luyện, điều chỉnh độ dài, cân âm lượng và kiểm tra. Dùng Node 24. Khi thay đổi danh sách bài, chạy `node voice/manifest.mjs`, tạo âm thanh còn thiếu, nghe duyệt bản đã cân âm theo hướng dẫn rồi chạy `node database/build.mjs`. Cập nhật cấu trúc trong trình tạo trước khi tạo lại `database/schema.sql`. Tệp này chứa cả các bảng lẫn dữ liệu học, dùng được cho dự án mới và dự án có bảng profiles ban đầu.
 
 API `/api/catalog` dùng PostgreSQL khi có DATABASE_URL và SQLite chỉ đọc khi chưa cấu hình. Nếu mất kết nối, giao diện có dữ liệu bài đóng gói dự phòng. Không lưu tài khoản trong SQLite. `/api/study` yêu cầu phiên đăng nhập và lưu tiến độ từng kỹ năng, số lần hoàn thành, từ đã lưu và lựa chọn giọng Việt. Không có dữ liệu mẫu của người dùng.
+
+Khi cập nhật bản cũ, chạy toàn bộ [database/schema.sql](database/schema.sql) trước khi triển khai mã mới. Bốn dòng hội thoại giữ nguyên khóa, chuyển từ `course_id = 'ja-0'` sang `material_id = 'ja-textbook'`. Mỗi dòng chỉ thuộc một cấp độ hoặc một tài liệu. API trả riêng các câu này trong `supplement`.
 
 ## Kết nối riêng cho HidroYa
 

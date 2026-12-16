@@ -74,6 +74,13 @@ export const languages = {
 export type Lang = keyof typeof languages;
 export const codes = Object.keys(languages) as Lang[];
 export const skills = ["Nghe", "Nói", "Đọc", "Viết"];
+export const japaneseBook = {
+  id: "ja-textbook",
+  language: "ja",
+  title: "日本語大好き 1 · 愛學日本語",
+  kind: "supplement",
+  url: "https://www.jlbooks.com.tw/book/book_more.asp?Booksid=1367",
+};
 // Mỗi dòng gồm từ, phiên âm, nghĩa, ví dụ, bản dịch và gợi ý.
 const raw = {
   ja: `桜|さくら · sakura|Hoa anh đào|桜が咲きました。|Hoa anh đào đã nở.|Nhớ ba nhịp sa • ku • ra. Bộ 木 bên trái gợi hình cây.

@@ -2,7 +2,7 @@
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { mkdirSync } from "node:fs";
 import { DatabaseSync } from "node:sqlite";
-import { codes, languages, lexicon, skills } from "../src/data.ts";
+import { codes, japaneseBook, languages, lexicon, skills } from "../src/data.ts";
 import { chat, voices, ids, hira } from "../src/voices.ts";
 const audio = JSON.parse(readFileSync("src/audio.json", "utf8"));
 const tables = {
@@ -18,7 +18,7 @@ const tables = {
   materials:
     "id text primary key, language text not null references languages(code), title text not null, kind text not null, url text not null",
   dialogues:
-    "id text primary key, course_id text not null references courses(id), position integer not null, line text not null, translation text not null",
+    "id text primary key, course_id text references courses(id), material_id text references materials(id), position integer not null, line text not null, translation text not null, constraint dialogues_one_source check ((course_id is null) <> (material_id is null))",
   kana: "symbol text primary key, parallel_form text not null, position integer not null",
   voices:
     "id text primary key, language text not null references languages(code), title text not null, engine text not null, sample_text text not null, revision integer not null",
@@ -92,18 +92,14 @@ rows.materials.push(
     kind: "exam",
     url: "https://admin.chinesetest.cn/userfiles/file/HSK/level7-9/HSK7-9.pdf",
   },
-  {
-    id: "ja-textbook",
-    language: "ja",
-    title: "日本語大好き 1",
-    kind: "book",
-    url: "https://www.books.com.tw/products/0010870267",
-  },
+  japaneseBook,
 );
 chat.forEach(([line, translation], position) =>
   rows.dialogues.push({
+    // Giữ khóa cũ khi chuyển các câu từ N5 sang tài liệu bổ sung.
     id: "ja-0-" + position,
-    course_id: "ja-0",
+    course_id: null,
+    material_id: japaneseBook.id,
     position,
     line,
     translation,
@@ -131,6 +127,7 @@ for (const id of ids) {
 }
 const nameList = ["profiles", ...Object.keys(tables)];
 function quote(x) {
+  if (x === null) return "null";
   return typeof x === "number"
     ? String(x)
     : "'" + x.replaceAll("'", "''") + "'";
@@ -170,6 +167,19 @@ function schema(pg) {
         "\n);",
     );
   }
+  if (pg)
+    lines.push(
+      `-- Mỗi câu thuộc một cấp độ hoặc một tài liệu riêng. Giữ nguyên các câu đã có.
+alter table hidroya.dialogues add column if not exists material_id text references hidroya.materials(id);
+alter table hidroya.dialogues alter column course_id drop not null;
+do $migration$
+begin
+  if not exists (select 1 from pg_constraint where conrelid = 'hidroya.dialogues'::regclass and conname = 'dialogues_one_source') then
+    alter table hidroya.dialogues add constraint dialogues_one_source check ((course_id is null) <> (material_id is null));
+  end if;
+end;
+$migration$;`,
+    );
   for (const [table, data] of Object.entries(rows)) {
     if (!data.length) continue;
     const cols = Object.keys(data[0]),

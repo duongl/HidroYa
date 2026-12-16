@@ -1255,11 +1255,70 @@ audio {
     transition: none !important;
   }
 }
+.supplement {
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+.supplement h3 {
+  font-size: 17px;
+}
+.supplement .list {
+  background: white;
+  padding: 16px;
+  margin: 10px 0 0;
+}
+.supplement .list:hover,
+.school-options button:enabled:hover {
+  background: var(--tint);
+}
+.supplement .list > svg:first-child {
+  color: var(--strong);
+  background: var(--tint);
+  padding: 9px;
+  width: 42px;
+  height: 42px;
+  border-radius: 13px;
+}
+.supplement small {
+  display: block;
+  line-height: 1.55;
+  color: #63637a;
+}
+.school-review h3 {
+  margin-top: 12px;
+  font-size: 19px;
+}
+.school-review > .row,
+.school-review .note {
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+.school-options button {
+  margin: 4px 0;
+  font-size: 14px;
+}
+.school-options button:disabled {
+  cursor: default;
+  opacity: 1;
+}
+.school-options [data-result="right"] {
+  background: #ecfaf4;
+  border-color: #67b39c;
+  color: #12634e;
+}
+.school-options [data-result="wrong"] {
+  background: #fff0f1;
+  border-color: #f6a0aa;
+  color: #a3203b;
+}
 .dialogue {
   padding: 14px;
   border-radius: 16px;
   background: var(--tint);
-  margin: 0 0 16px;
+  margin: 16px 0;
 }
 .dialogue summary {
   font-weight: 700;
