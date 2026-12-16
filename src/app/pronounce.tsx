@@ -1,6 +1,16 @@
-import { useEffect, useRef, useState } from "react";
-import { Box, PenLine, Play, RotateCcw, Volume2 } from "lucide-react";
+import { useEffect, useEffectEvent, useRef, useState } from "react";
+import {
+  BookOpen,
+  Box,
+  ChevronLeft,
+  ChevronRight,
+  PenLine,
+  Play,
+  RotateCcw,
+  Volume2,
+} from "lucide-react";
 import { languages, type Lang } from "@/data";
+import { soundWords } from "@/sound-words";
 import { alphabets, type Group, type Sound } from "@/phonetics";
 import { hira } from "@/voices";
 import { animateSound, guidance, type Playback } from "./articulation";
@@ -200,7 +210,13 @@ function Mouth({
   );
 }
 
-export function Pronounce({ code }: { code: Lang }) {
+export function Pronounce({
+  code,
+  onLookup,
+}: {
+  code: Lang;
+  onLookup: (word: string) => void;
+}) {
   const lang = languages[code];
   const groups = code === "ja" ? kana : alphabets[code];
   const [tab, setTab] = useState(0),
@@ -208,6 +224,7 @@ export function Pronounce({ code }: { code: Lang }) {
   const [video, setVideo] = useState(false);
   const [playback, setPlayback] = useState<Playback | null>(null);
   const detail = useRef<HTMLDivElement>(null);
+  const grid = useRef<HTMLDivElement>(null);
   const group = groups[tab],
     sound = group.items[index];
   const letters = tab === 0 && (code === "vi" || code === "en");
@@ -221,16 +238,77 @@ export function Pronounce({ code }: { code: Lang }) {
     if (matchMedia("(max-width: 800px)").matches)
       detail.current?.scrollIntoView({ block: "start" });
   }
+  function move(direction: number, vertical = false) {
+    const table = grid.current;
+    if (!table) return;
+    const { items } = group;
+    let next = index;
+    if (vertical) {
+      // Đếm cả các ô trống của bảng kana khi xác định cột trên màn hình.
+      const columns =
+        getComputedStyle(table).gridTemplateColumns.split(" ").length;
+      const rows = Math.ceil(items.length / columns);
+      if (rows === 1) return;
+      const row = (Math.floor(index / columns) + direction + rows) % rows;
+      const start = row * columns,
+        target = start + (index % columns);
+      for (let i = start; i < Math.min(start + columns, items.length); i++) {
+        if (
+          !items[i].gap &&
+          (next === index || Math.abs(i - target) < Math.abs(next - target))
+        )
+          next = i;
+      }
+    } else {
+      do {
+        next = (next + direction + items.length) % items.length;
+      } while (items[next].gap);
+    }
+    if (next === index) return;
+    select(next);
+    const active = table.children[next] as HTMLButtonElement;
+    if (table.contains(document.activeElement))
+      active.focus({ preventScroll: true });
+    if (matchMedia("(min-width: 801px)").matches)
+      active.scrollIntoView({ block: "nearest" });
+  }
+  const onArrow = useEffectEvent((e: KeyboardEvent) => {
+    if (
+      e.defaultPrevented ||
+      e.isComposing ||
+      e.altKey ||
+      e.metaKey ||
+      e.ctrlKey ||
+      e.shiftKey ||
+      (e.target instanceof HTMLElement &&
+        (e.target.isContentEditable ||
+          e.target.closest("input,textarea,select")))
+    )
+      return;
+    if (!["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"].includes(e.key))
+      return;
+    e.preventDefault();
+    move(
+      e.key === "ArrowLeft" || e.key === "ArrowUp" ? -1 : 1,
+      e.key === "ArrowUp" || e.key === "ArrowDown",
+    );
+  });
+  useEffect(() => {
+    const dialog = detail.current?.closest("dialog");
+    if (!dialog) return;
+    dialog.addEventListener("keydown", onArrow);
+    return () => dialog.removeEventListener("keydown", onArrow);
+  }, []);
   return (
     <>
       <div className="sound-lab">
         <div className="sound-detail" ref={detail}>
-          <div className="sound-title" aria-live="polite">
+          <div className="sound-title">
             <b lang={code}>
               {sound.label}
               {letters && sound.label.toLowerCase()}
             </b>
-            <div>
+            <div aria-live="polite" aria-atomic="true">
               {letters ? (
                 <>
                   <strong>Tên chữ {sound.name}</strong>
@@ -251,6 +329,43 @@ export function Pronounce({ code }: { code: Lang }) {
                 </>
               )}
             </div>
+            <div className="sound-nav">
+              <button
+                className="round"
+                aria-label="Âm trước"
+                aria-keyshortcuts="ArrowLeft"
+                title="Âm trước (←)"
+                onClick={() => move(-1)}
+              >
+                <ChevronLeft size={20} />
+              </button>
+              <button
+                className="round"
+                aria-label="Âm tiếp theo"
+                aria-keyshortcuts="ArrowRight"
+                title="Âm tiếp theo (→)"
+                onClick={() => move(1)}
+              >
+                <ChevronRight size={20} />
+              </button>
+            </div>
+          </div>
+          <div className="sound-words">
+            <span>
+              <BookOpen size={16} />
+              Tra từ
+            </span>
+            {soundWords(code, sound.example).map(({ word, reading }, slot) => (
+              <button
+                key={slot}
+                onClick={() => onLookup(word)}
+                aria-haspopup="dialog"
+                title={"Tra từ " + word}
+              >
+                <b lang={code}>{word}</b>
+                {reading && reading !== word && <span>{reading}</span>}
+              </button>
+            ))}
           </div>
           <Mouth sound={sound} playback={playback} />
           <div className="sound-controls">
@@ -294,7 +409,10 @@ export function Pronounce({ code }: { code: Lang }) {
             </div>
           )}
           <p>{group.description}</p>
-          <div className={"sound-grid " + (code === "ja" ? "five" : "")}>
+          <div
+            ref={grid}
+            className={"sound-grid " + (code === "ja" ? "five" : "")}
+          >
             {group.items.map((item, i) =>
               item.gap ? (
                 <span key={i} />

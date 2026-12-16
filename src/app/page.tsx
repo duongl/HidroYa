@@ -1,5 +1,12 @@
 "use client";
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import {
+  useEffect,
+  useId,
+  useLayoutEffect,
+  useRef,
+  useState,
+  type ReactNode,
+} from "react";
 import {
   ArrowRight,
   BookOpen,
@@ -38,6 +45,7 @@ import {
 import { Profile, type Account } from "./profile";
 import { Practice } from "./practice";
 import { Pronounce } from "./pronounce";
+import { findSoundWord } from "@/sound-words";
 
 import { listen, stopVoice, preview, applyCatalog, setRegion } from "./player";
 import { voices, ids, type Speaker } from "@/voices";
@@ -77,13 +85,15 @@ function Modal({
   children: ReactNode;
 }) {
   const ref = useRef<HTMLDialogElement>(null);
-  useEffect(() => {
+  const titleId = useId();
+  useLayoutEffect(() => {
     const el = ref.current!;
+    const overflow = document.body.style.overflow;
     el.showModal();
     document.body.style.overflow = "hidden";
     return () => {
       el.close();
-      document.body.style.overflow = "";
+      document.body.style.overflow = overflow;
       stopVoice();
     };
   }, []);
@@ -91,7 +101,7 @@ function Modal({
     <dialog
       className={title === "Luyện phát âm" ? "pronunciation" : undefined}
       ref={ref}
-      aria-labelledby="mtitle"
+      aria-labelledby={titleId}
       onCancel={close}
       onClick={(e) => {
         if (e.target === ref.current) close();
@@ -99,7 +109,7 @@ function Modal({
     >
       <div className="inside">
         <div className="modalTitle">
-          <h2 id="mtitle">{title}</h2>
+          <h2 id={titleId}>{title}</h2>
           {motionControl}
           <button className="round" aria-label="Đóng" onClick={close}>
             <X />
@@ -140,6 +150,7 @@ export default function Home() {
     [panel, setPanel] = useState<Panel | null>(null);
   const [menu, setMenu] = useState(""),
     [query, setQuery] = useState(""),
+    [lookup, setLookup] = useState<string | null>(null),
     [word, setWord] = useState(0),
     [skill, setSkill] = useState(0);
   const [progress, setProgress] = useState<string[]>([]),
@@ -299,6 +310,7 @@ export default function Home() {
     </div>
   );
   function open(p: Panel | null) {
+    setLookup(null);
     setMenu("");
     setPanel(p);
     stopVoice();
@@ -388,6 +400,7 @@ export default function Home() {
     );
   }
   function searchBox(inModal = false) {
+    const fromSound = inModal && lookup !== null;
     return (
       <form
         className="search"
@@ -405,8 +418,16 @@ export default function Home() {
               ? "Nhập từ, kanji, romaji hoặc nghĩa tiếng Việt…"
               : "Nhập từ, phiên âm hoặc nghĩa tiếng Việt…"
           }
-          value={query}
-          onChange={(e) => setQuery(e.target.value)}
+          value={fromSound ? lookup : query}
+          onKeyDown={(e) => {
+            if (fromSound && e.key === "Escape" && !e.nativeEvent.isComposing) {
+              e.preventDefault();
+              setLookup(null);
+            }
+          }}
+          onChange={(e) =>
+            fromSound ? setLookup(e.target.value) : setQuery(e.target.value)
+          }
         />
         <button aria-label="Tìm kiếm" type="submit">
           {inModal ? <Search size={20} /> : <ArrowRight size={21} />}
@@ -414,11 +435,54 @@ export default function Home() {
       </form>
     );
   }
-  const matches = all.filter((w) =>
-    [w.word, w.sound, w.meaning, w.example].some((x) =>
-      normalize(x).includes(normalize(query)),
-    ),
-  );
+  function dictionaryContent() {
+    const term = (lookup ?? query).trim(),
+      search = normalize(term);
+    const exact = all.find(
+      (w) => w.word.toLowerCase() === term.normalize().toLowerCase(),
+    );
+    const gloss = !exact && term ? findSoundWord(code, term) : undefined;
+    const matches = all.filter(
+      (w) =>
+        w !== exact &&
+        [w.word, w.sound, w.meaning, w.example].some((x) =>
+          normalize(x).includes(search),
+        ),
+    );
+    return (
+      <>
+        {searchBox(true)}
+        <a
+          className="link spaced"
+          href={lang.url + encodeURIComponent(term || current.word)}
+          target="_blank"
+          rel="noreferrer"
+        >
+          Tra “{term || current.word}” trên {lang.dict}
+          <ExternalLink size={16} />
+        </a>
+        {exact && detail(exact)}
+        {gloss && (
+          <section className="detail">
+            <h3 lang={code}>{gloss.word}</h3>
+            <p>
+              {gloss.reading &&
+                gloss.reading !== gloss.word &&
+                gloss.reading + " · "}
+              <b>{gloss.meaning}</b>
+            </p>
+          </section>
+        )}
+        {!exact && !gloss && !matches.length && (
+          <p>
+            Chưa có từ này trong bài học. Hãy tra thêm trên {lang.dict} qua liên
+            kết phía trên.
+          </p>
+        )}
+        {matches.map(detail)}
+      </>
+    );
+  }
   const options = skills.map((s, i) => (
     <button key={i} className="list" onClick={() => practice(i)}>
       <img src={"/" + i + ".webp"} width="46" alt="" />
@@ -912,7 +976,15 @@ export default function Home() {
               </button>
             </>
           )}
-          {panel === "Luyện phát âm" && <Pronounce code={code} />}
+          {panel === "Luyện phát âm" && (
+            <Pronounce
+              code={code}
+              onLookup={(word) => {
+                stopVoice();
+                setLookup(word);
+              }}
+            />
+          )}
           {panel === "Bài tập" && (
             <Practice
               key={skill}
@@ -949,29 +1021,16 @@ export default function Home() {
               </button>
             </>
           )}
-          {panel === "Từ điển" && (
-            <>
-              {searchBox(true)}
-              <a
-                className="link spaced"
-                href={
-                  lang.url + encodeURIComponent(query.trim() || current.word)
-                }
-                target="_blank"
-                rel="noreferrer"
-              >
-                Tra “{query.trim() || current.word}” trên {lang.dict}
-                <ExternalLink size={16} />
-              </a>
-              {!matches.length && (
-                <p>
-                  Chưa có từ này trong bài học. Hãy tra thêm trên {lang.dict}{" "}
-                  qua liên kết phía trên.
-                </p>
-              )}
-              {matches.map(detail)}
-            </>
-          )}
+          {panel === "Từ điển" && dictionaryContent()}
+        </Modal>
+      )}
+      {panel === "Luyện phát âm" && lookup !== null && (
+        <Modal title="Từ điển" close={() => setLookup(null)}>
+          <button className="link lookup-back" onClick={() => setLookup(null)}>
+            <ChevronLeft size={17} />
+            Quay lại luyện phát âm
+          </button>
+          {dictionaryContent()}
         </Modal>
       )}
     </div>

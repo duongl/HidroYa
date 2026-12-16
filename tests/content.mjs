@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
 import { codes, languages, lexicon, skills } from "../src/data.ts";
 import { alphabets } from "../src/phonetics.ts";
+import { soundWords, findSoundWord } from "../src/sound-words.ts";
 import { poses, guidance, articulation } from "../src/app/articulation.ts";
 import { hira, ids } from "../src/voices.ts";
 import audio from "../src/audio.json" with { type: "json" };
@@ -18,6 +19,31 @@ assert.deepEqual(
   [23, 39, 5],
 );
 assert.equal(alphabets.zh[1].items.filter((s) => s.label === "-i").length, 2);
+function checkSuggestions(code, example) {
+  const entries = soundWords(code, example);
+  assert.equal(
+    new Set(entries.map((e) => e.word)).size,
+    2,
+    code + " " + example,
+  );
+  for (const entry of entries) {
+    assert(entry.word.trim() && entry.meaning.trim());
+    if (code !== "vi") assert(entry.reading.trim());
+    assert.deepEqual(findSoundWord(code, entry.word), entry);
+  }
+}
+for (const [code, groups] of Object.entries(alphabets)) {
+  for (const group of groups)
+    for (const item of group.items) checkSuggestions(code, item.example);
+}
+for (const c of hira.replaceAll(" ", "")) {
+  checkSuggestions("ja", c);
+  checkSuggestions("ja", String.fromCharCode(c.charCodeAt(0) + 96));
+}
+assert.equal(findSoundWord("zh", "爬山").meaning, "Leo núi");
+assert.equal(findSoundWord("zh", "帮忙").meaning, "Giúp đỡ");
+assert.equal(findSoundWord("vi", "BA").word, "ba");
+assert.equal(findSoundWord("vi", "bà").word, "bà");
 for (const name of ["nasal", "n", "ng", "nh"]) {
   assert.equal(articulation(name, null).nasal, 1);
   assert.equal(articulation(name, 1.6).closure, 0);

@@ -21,6 +21,9 @@ Dùng nút **Tạm dừng hiệu ứng** ở góc ảnh trang chủ hoặc cạn
 
 ## Luyện phát âm
 
+- Dùng phím **← / →** hoặc hai nút cạnh tên âm để nghe âm trước hoặc sau trong cùng nhóm. Phím **↑ / ↓** chuyển hàng theo bảng đang hiển thị. Khi đến cuối bảng, bạn có thể đi vòng về đầu. Các ô trống được bỏ qua.
+- Chọn một trong hai gợi ý ở dòng **Tra từ** để xem nghĩa tiếng Việt và tra thêm ở từ điển liên kết. Nhấn **Esc** hoặc **Quay lại luyện phát âm** để tiếp tục từ âm vừa chọn.
+
 Chạm vào một ô để nghe và xem cách đặt môi, hàm, lưỡi. Dùng **Nghe chậm** để lặp lại. Có thể đổi cách xem ngay khi đang nghe mà vẫn giữ âm đã chọn. Trình duyệt ghi nhớ lựa chọn cho lần học sau.
 
 - **Mô hình 3D** có hai góc nhìn. Chọn **Cắt nghiêng** để quan sát lưỡi so với răng và vòm miệng, hoặc **Chính diện** để xem độ mở và độ tròn của môi.
@@ -40,6 +43,19 @@ Hai chế độ minh họa âm đang học, không đồng bộ từng âm tiế
 API `/api/catalog` dùng PostgreSQL khi có DATABASE_URL và SQLite chỉ đọc khi chưa cấu hình. Nếu mất kết nối, giao diện có dữ liệu bài đóng gói dự phòng. Không lưu tài khoản trong SQLite. `/api/study` yêu cầu phiên đăng nhập và lưu tiến độ từng kỹ năng, số lần hoàn thành, từ đã lưu và lựa chọn giọng Việt. Không có dữ liệu mẫu của người dùng.
 
 ## Kết nối riêng cho HidroYa
+
+Để kiểm tra dự án đã cài đặt, mở **Database → Schema Visualizer** trong Supabase rồi đổi **schema public** thành **hidroya**. Ứng dụng dùng 14 bảng trong schema riêng này. Schema `public` có thể trống. SQL Editor mở với trang soạn thảo trống cũng không cho biết dữ liệu đã được tạo hay chưa.
+
+Có thể chạy truy vấn chỉ đọc sau trong SQL Editor để xem các bảng.
+
+```sql
+select tablename, rowsecurity
+from pg_tables
+where schemaname = 'hidroya'
+order by tablename;
+```
+
+### Thiết lập dự án mới
 
 1. Tạo tổ chức và dự án HidroYa ở [Supabase](https://supabase.com/dashboard/organizations). Trong SQL Editor của **dự án mới**, sao chép toàn bộ [database/schema.sql](database/schema.sql) và chạy. Đây là tệp cập nhật tích lũy. Mỗi thay đổi cơ sở dữ liệu phải được thêm vào chính tệp này và chạy lại được trên dữ liệu cũ.
 2. Sao chép `.env.example` thành `.env.local`. Điền `DATABASE_URL` bằng chuỗi PostgreSQL của pooler trong mục Connect. Dùng tài khoản chủ bảng trên server. Mã kết nối xác minh chứng thư TLS. Nếu cần, thêm CA PEM của dự án vào `DATABASE_CA` với các dấu xuống dòng dạng `\n`.

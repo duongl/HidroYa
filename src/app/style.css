@@ -1433,6 +1433,53 @@ dialog.pronunciation {
 .sound-title div b {
   color: var(--strong);
 }
+.sound-nav,
+.sound-words,
+.sound-words > span {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.sound-nav {
+  margin-left: auto;
+}
+.sound-nav button,
+.sound-words button {
+  color: var(--strong);
+  border: 1px solid var(--line);
+  background: var(--bg);
+}
+.sound-nav button:hover,
+.sound-words button:hover {
+  background: var(--tint);
+  border-color: var(--strong);
+}
+.sound-words {
+  margin: -3px 0 14px;
+  color: #63637a;
+  font-size: 13px;
+  font-weight: 600;
+  flex-wrap: wrap;
+}
+.sound-words > span {
+  margin-right: 4px;
+}
+.sound-words button {
+  min-height: 36px;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 15px;
+  gap: 6px;
+  max-width: 100%;
+}
+.sound-words button span {
+  color: #63637a;
+  font-size: 12px;
+  font-weight: 500;
+}
+.lookup-back {
+  margin-bottom: 16px;
+}
 .mouth {
   background: linear-gradient(155deg, #fffafa, #fcece8);
   border-radius: 18px;
@@ -1521,6 +1568,7 @@ dialog.pronunciation {
   grid-template-columns: repeat(5, 1fr);
 }
 .sound-grid button {
+  scroll-margin-top: 80px;
   flex-direction: column;
   border-radius: 12px;
   background: var(--bg);
@@ -1575,6 +1623,29 @@ dialog.pronunciation {
   }
 }
 @media (max-width: 430px) {
+  .sound-title {
+    gap: 8px;
+  }
+  .sound-title strong {
+    font-size: 15px;
+  }
+  .sound-title div > span {
+    font-size: 12px;
+  }
+  .sound-title > b {
+    padding: 6px;
+    font-size: 21px;
+    min-width: 48px;
+  }
+  .sound-nav {
+    gap: 4px;
+  }
+  .sound-words button {
+    flex-direction: column;
+    gap: 0;
+    padding: 4px 8px;
+    font-size: 14px;
+  }
   .sound-tabs {
     gap: 4px;
   }
