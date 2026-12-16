@@ -2,8 +2,15 @@
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { mkdirSync } from "node:fs";
 import { DatabaseSync } from "node:sqlite";
-import { codes, japaneseBook, languages, lexicon, skills } from "../src/data.ts";
+import {
+  codes,
+  japaneseBook,
+  languages,
+  lexicon,
+  skills,
+} from "../src/data.ts";
 import { chat, voices, ids, hira } from "../src/voices.ts";
+import { soundGlossary } from "../src/sound-words.ts";
 const audio = JSON.parse(readFileSync("src/audio.json", "utf8"));
 const tables = {
   languages:
@@ -26,6 +33,10 @@ const tables = {
     "voice_id text not null references voices(id), phrase text not null, path text not null, primary key(voice_id,phrase)",
   bookmarks:
     "owner_hash text not null references profiles(owner_hash) on delete cascade, entry_id text not null references vocabulary(id), created_at timestamptz not null default current_timestamp, primary key(owner_hash,entry_id)",
+  glossary:
+    "id text primary key, language text not null references languages(code), word text not null, reading text not null, meaning text not null, unique(language,word)",
+  saved_glossary:
+    "owner_hash text not null references profiles(owner_hash) on delete cascade, entry_id text not null references glossary(id), created_at timestamptz not null default current_timestamp, primary key(owner_hash,entry_id)",
   progress:
     "owner_hash text not null references profiles(owner_hash) on delete cascade, course_id text not null references courses(id), skill_id integer not null references skills(id), completions integer not null default 1 check(completions>0), completed_at timestamptz not null default current_timestamp, primary key(owner_hash,course_id,skill_id)",
   preferences:
@@ -35,6 +46,9 @@ const rows = Object.fromEntries(Object.keys(tables).map((k) => [k, []]));
 skills.forEach((s, id) => rows.skills.push({ id, title: s }));
 for (const code of codes) {
   const l = languages[code];
+  for (const entry of soundGlossary(code))
+    if (!lexicon(code).some((w) => w.word === entry.word))
+      rows.glossary.push({ id: code + entry.word, language: code, ...entry });
   rows.languages.push({
     code,
     title: "Tiếng " + l.name,
@@ -201,6 +215,13 @@ $migration$;`,
           .slice(keys.length)
           .map((k) => k + "=excluded." + k)
           .join(", ") +
+        (pg
+          ? "\nwhere " +
+            cols
+              .slice(keys.length)
+              .map((k) => table + "." + k + " is distinct from excluded." + k)
+              .join(" or ")
+          : "") +
         ";",
     );
   }
@@ -228,7 +249,7 @@ for (const [t, d] of Object.entries(rows)) {
   if (count !== d.length) throw Error(t);
   console.log(t, count);
 }
-mkdirSync("tmp",{recursive:true});
+mkdirSync("tmp", { recursive: true });
 db.exec("vacuum into 'tmp/catalog-" + process.pid + ".sqlite'");
 writeFileSync(
   "database/catalog.sqlite",

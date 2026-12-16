@@ -208,6 +208,12 @@ const ja = pairs(`
 `);
 
 const words = { ja, zh, en, vi };
+export function soundGlossary(code: Lang) {
+  const byWord = new Map<string, Gloss>();
+  for (const entries of words[code].values())
+    for (const entry of entries) byWord.set(entry.word, entry);
+  return Array.from(byWord.values());
+}
 export function soundWords(code: Lang, example: string) {
   const key =
     code === "ja" && /^[ァ-ヶ]$/.test(example)

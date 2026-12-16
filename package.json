@@ -23,6 +23,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "check": "tsc --noEmit"
+    "check": "tsc --noEmit",
+    "db:build": "node database/build.mjs",
+    "db:check": "node --env-file=.env.vercel.local database/sync.mjs",
+    "db:sync": "node --env-file=.env.vercel.local database/sync.mjs --apply"
   }
 }

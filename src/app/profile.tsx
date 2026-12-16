@@ -50,21 +50,28 @@ export function Profile({
     return (
       <>
         <p>
-          Đăng nhập Google để lưu và chỉnh sửa thông tin cá nhân trên HidroYa.
+          Đăng nhập bằng Google để đồng bộ sổ tay, tiến độ học và giọng đọc trên
+          các thiết bị.
         </p>
         {error && <p>{error}</p>}
         {account.configured ? (
-          <a className="primary" href="/api/auth/google">
+          <a className="primary google-login" href="/api/auth/google">
             <LogIn size={17} />
             Tiếp tục với Google
           </a>
         ) : (
           <div className="note">
             <ShieldCheck />
-            Đăng nhập đang chờ kết nối Google và Supabase. Bạn vẫn có thể học và
-            lưu từ trên trình duyệt này.
+            Đăng nhập Google chưa khả dụng. Bạn vẫn có thể học và lưu từ trên
+            trình duyệt này.
           </div>
         )}
+        <small>
+          HidroYa dùng mã tài khoản và tên từ Google để tạo hồ sơ.{" "}
+          <a href="/quyen-rieng-tu" className="link">
+            Quyền riêng tư
+          </a>
+        </small>
       </>
     );
   const user = account.user;

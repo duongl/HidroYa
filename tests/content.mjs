@@ -2,6 +2,8 @@ import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
 import { codes, languages, lexicon, skills } from "../src/data.ts";
 import { alphabets } from "../src/phonetics.ts";
+import { nextWord, searchEntries } from "../src/dictionary.ts";
+import { soundGlossary } from "../src/sound-words.ts";
 import { soundWords, findSoundWord } from "../src/sound-words.ts";
 import { poses, guidance, articulation } from "../src/app/articulation.ts";
 import { hira, ids } from "../src/voices.ts";
@@ -80,6 +82,19 @@ for (const id of ids) {
   }
 }
 assert.equal(codes.length, 4);
+for (const [code, term, word] of [
+  ["ja", "sakura", "桜"],
+  ["zh", "pashan", "爬山"],
+  ["vi", "bà", "bà"],
+  ["en", "BALL", "ball"],
+]) {
+  const entries = [...lexicon(code), ...soundGlossary(code)];
+  assert.equal(searchEntries(entries, term)[0].word, word);
+}
+for (const i of [0, 1, 2]) {
+  const j = nextWord(3, i);
+  assert(j >= 0 && j < 3 && j !== i);
+}
 assert.equal(skills.length, 4);
 for (const code of codes) {
   const course = languages[code],

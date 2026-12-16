@@ -9,7 +9,9 @@ Dùng Node.js 24 và npm. Tại thư mục dự án, chạy `npm ci`, sau đó `
 - Trong 26 nhóm học, mỗi nhóm có 3 mục từ, ví dụ, lời giải thích và bài tập 4 kỹ năng. Các nhóm IELTS, TOEIC là hướng luyện thi riêng. HSK 7–9 dùng chung một nhóm. Cấp độ do HidroYa gợi ý, chưa kiểm định từng từ theo danh mục thi.
 - Đổi ngôn ngữ bằng bộ chọn trên đầu trang. Chọn **Luyện phát âm** ngay trên trang chủ hoặc qua **Ôn luyện** để mở bảng âm, khẩu hình 3D hoặc 2D và video.
 - Khi chưa đăng nhập, tiến độ, sổ tay và giọng đọc được lưu trên trình duyệt. Sau đăng nhập các mục này dùng dữ liệu tài khoản riêng trên Supabase. Bản ghi của học viên chỉ phát trên thiết bị. Mic cần localhost hoặc HTTPS. Chọn nút loa cạnh Luyện tập kỹ năng để nghe thử OmniVoice.
-- Từ điển hiển thị dữ liệu bài học và liên kết tra thêm trên [Jisho](https://jisho.org/), [MDBG](https://www.mdbg.net/chinese/dictionary), [Cambridge](https://dictionary.cambridge.org/dictionary/english-vietnamese/) và [Wiktionary](https://vi.wiktionary.org/). Video, đề mẫu và từ điển ngoài cần mạng.
+- **Tra từ nhanh** hiện tối đa bốn kết quả khi gõ từ, cách đọc hoặc nghĩa. Bấm biểu tượng dấu trang để lưu ngay hoặc chọn một dòng để xem chi tiết. Ngoài 78 từ trong bài, có 346 mục bổ sung từ bảng âm. Có thể tra thêm trên [Jisho](https://jisho.org/), [MDBG](https://www.mdbg.net/chinese/dictionary), [Cambridge](https://dictionary.cambridge.org/dictionary/english-vietnamese/) và [Wiktionary](https://vi.wiktionary.org/).
+- **Từ vựng hôm nay** chọn ngẫu nhiên khi tải trang hoặc đổi cấp độ, tránh lặp lựa chọn ngẫu nhiên trước đó trong cùng nhóm. Chọn **Nghe thử giọng** để nghe mẫu hoặc đổi vùng tiếng Việt.
+- Sau khi đăng nhập Google, mở **Cá nhân → Đã lưu** rồi chọn ngôn ngữ. Dùng nút **Nhập từ đã lưu trên máy** để chuyển sổ tay khách vào tài khoản đang mở. Các từ lưu khi đã đăng nhập tự đồng bộ với Supabase. Xem [quyền riêng tư](https://hidroya.vercel.app/quyen-rieng-tu).
 - Ở tiếng Nhật, vào **Bổ sung → Tiếng Nhật học đường** từ trang chủ, Ôn luyện hoặc Lộ trình học. Bài “Gặp bạn ở trường” có bốn câu nghe, phần chọn nghĩa và hội thoại song ngữ. Điểm chỉ tính trong lượt ôn, độc lập với JLPT N5–N1. HidroYa tự soạn bài để học kèm [日本語大好き 1 · 愛學日本語](https://www.jlbooks.com.tw/book/book_more.asp?Booksid=1367), chưa đối chiếu nội dung từng trang sách.
 - Nguồn luyện thi gồm [JLPT](https://samplequestions.jlpt.jp/e/index.cgi), [HSK](https://www.chinesetest.cn/), [IELTS](https://ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test), [TOEIC](https://www.ets.org/toeic/test-takers/prepare.html) và [đề mẫu tiếng Việt](https://vietnamesestudies.tdtu.edu.vn/danh-gia-nang-luc-tieng-viet/de-thi-mau).
 
@@ -46,7 +48,7 @@ Khi cập nhật bản cũ, chạy toàn bộ [database/schema.sql](database/sch
 
 ## Kết nối riêng cho HidroYa
 
-Để kiểm tra dự án đã cài đặt, mở **Database → Schema Visualizer** trong Supabase rồi đổi **schema public** thành **hidroya**. Ứng dụng dùng 14 bảng trong schema riêng này. Schema `public` có thể trống. SQL Editor mở với trang soạn thảo trống cũng không cho biết dữ liệu đã được tạo hay chưa.
+Để kiểm tra dự án đã cài đặt, mở **Database → Schema Visualizer** trong Supabase rồi đổi **schema public** thành **hidroya**. Ứng dụng dùng 16 bảng trong schema riêng này. Schema `public` có thể trống. SQL Editor mở với trang soạn thảo trống cũng không cho biết dữ liệu đã được tạo hay chưa.
 
 Có thể chạy truy vấn chỉ đọc sau trong SQL Editor để xem các bảng.
 
@@ -73,11 +75,19 @@ HidroYa dùng Google OAuth trực tiếp, PKCE, xác minh ID token và cookie Ht
 
 ## Phát hành
 
-Dùng GitHub Desktop để thêm kho cục bộ, sau đó Publish repository vào tài khoản duongl. Nên để kho riêng tư. Tại [Vercel](https://vercel.com/duongls-projects), nhập kho HidroYa, chọn Next.js, thư mục gốc và nhánh main. Có thể triển khai bản học thử trước, sau đó thêm các biến môi trường production, kiểm tra lại địa chỉ callback Google và triển khai lại. Dùng dự án và khóa riêng cho môi trường thử.
+Áp dụng cho **mọi lần cập nhật**, kể cả ảnh và tài liệu. Codex thực hiện tuần tự trong phiên làm việc, tự commit và push sau khi kiểm tra thành công.
+
+1. Chạy `npm run db:build` để tạo lại [SQL tích lũy](database/schema.sql) và SQLite. Chỉnh cấu trúc và dữ liệu nguồn trong [trình tạo](database/build.mjs). Nếu tệp tạo ra giống bản cũ, giữ nguyên nội dung. Không chèn mốc thời gian để tạo khác biệt.
+2. Kiểm tra thay đổi SQL, chạy `npm run db:check` rồi các kiểm tra bên dưới. Lệnh kiểm tra chạy SQL hai lần trong một giao dịch và hoàn tác. Bản SQL phải tương thích với website đang chạy, giữ nguyên hồ sơ, sổ tay, tiến độ và giọng đọc.
+3. Chạy `npm run db:sync` để đồng bộ lên Supabase HidroYa trước khi phát hành mã phụ thuộc vào bảng mới. Cả hai lệnh chỉ dùng cấu hình máy chủ trong `.env.vercel.local` của HidroYa, kiểm tra dự án đích, RLS và lần chạy thứ hai. Dừng khi có lỗi. Không dùng cấu hình của BenLuc Review.
+4. Kiểm tra bốn chủ đề và màn hình máy tính, máy tính bảng, điện thoại. Cập nhật ảnh liên quan trong `assets/pr`. Soát `git status`, chỉ thêm các tệp thuộc thay đổi, chạy `git diff --cached --check`, tự commit rồi `git push origin main` trên nhánh phát hành. Giữ [kho GitHub](https://github.com/duongl/HidroYa) ở chế độ riêng tư. Tuyệt đối không commit tệp môi trường, JSON OAuth, bản sao lưu hay thông tin người học.
+5. [Vercel](https://vercel.com/duongls-projects/hidroya/deployments) tự triển khai nhánh main. Chờ bản tương ứng sẵn sàng, kiểm tra lại [trang công khai](https://hidroya.vercel.app), đăng nhập, API và âm thanh trên tên miền thật. Xác nhận `/api/catalog` trả về nguồn `postgres`.
 
 ## Kiểm tra
 
 ```powershell
+npm run db:build
+npm run db:check
 npm run check
 node tests/content.mjs
 node tests/profile.mjs
@@ -85,4 +95,4 @@ node tests/catalog.mjs
 npm run build
 ```
 
-Khi máy chủ đang chạy, dùng `node tests/http.mjs http://localhost:3000`. Kiểm thử hồ sơ sử dụng bộ nhớ giả lập, không gọi Google hoặc truy vấn tài khoản Supabase thật.
+Khi máy chủ đang chạy, dùng `node tests/http.mjs http://localhost:3000` và `node tests/catalog.mjs http://localhost:3000`. Thay địa chỉ bằng `https://hidroya.vercel.app` để kiểm tra bản phát hành. Kiểm thử hồ sơ sử dụng bộ nhớ giả lập, không gọi Google hoặc truy vấn tài khoản Supabase thật.

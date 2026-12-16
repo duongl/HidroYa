@@ -2,6 +2,7 @@ import assert from 'node:assert/strict'
 import {DatabaseSync} from 'node:sqlite'
 import {codes,lexicon,skills,languages} from '../src/data.ts'
 import {chat,ids,voices} from '../src/voices.ts'
+import {soundGlossary} from '../src/sound-words.ts'
 import {readFileSync,existsSync} from 'node:fs'
 const db=new DatabaseSync("database/catalog.sqlite",{readOnly:true})
 const paths=JSON.parse(readFileSync('src/audio.json','utf8'))
@@ -22,7 +23,9 @@ assert.deepEqual(review.map(row=>({...row})),expected)
 assert.equal(db.prepare("select count(*) n from courses where language='ja'").get().n,5)
 assert.equal(new Set(expected.map(row=>row.translation)).size,expected.length)
 for(const {line} of expected)assert(paths.ja[line],line)
-for(const table of ['bookmarks','progress','preferences','profiles'])assert.equal(size(table),0)
+for(const table of ['bookmarks','saved_glossary','progress','preferences','profiles'])assert.equal(size(table),0)
+const extra = codes.flatMap(c=>soundGlossary(c).filter(g=>!lexicon(c).some(w=>w.word===g.word)).map(g=>c+g.word))
+assert.deepEqual(db.prepare("select id from glossary").all().map(row=>row.id).sort(),extra.sort())
 for(const voice of ids){
  const lang=voice.slice(0,2)
  const texts=[voices[voice].demo,languages[lang].sound,...lexicon(lang).flatMap(w=>[w.word,w.example])]

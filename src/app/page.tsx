@@ -46,7 +46,8 @@ import {
 import { Profile, type Account } from "./profile";
 import { Practice } from "./practice";
 import { Pronounce } from "./pronounce";
-import { findSoundWord } from "@/sound-words";
+import { soundGlossary } from "@/sound-words";
+import { nextWord, readingOf, searchEntries, type Entry } from "@/dictionary";
 
 import { listen, stopVoice, preview, applyCatalog, setRegion } from "./player";
 import { chat, voices, ids, type Speaker } from "@/voices";
@@ -122,14 +123,12 @@ function Modal({
     </dialog>
   );
 }
-function normalize(s: string) {
-  return s
-    .toLocaleLowerCase("vi")
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .replaceAll("đ", "d")
-    .trim();
-}
+const glossaries = Object.fromEntries(
+  codes.map((c) => {
+    const primary = new Set(lexicon(c).map((w) => w.word));
+    return [c, soundGlossary(c).filter((w) => !primary.has(w.word))];
+  }),
+) as Record<Lang, ReturnType<typeof soundGlossary>>;
 const read = (key: string) => {
   try {
     return JSON.parse(localStorage.getItem("hy." + key) || "null");
@@ -152,6 +151,7 @@ export default function Home() {
     [panel, setPanel] = useState<Panel | null>(null);
   const [menu, setMenu] = useState(""),
     [query, setQuery] = useState(""),
+    [quick, setQuick] = useState(""),
     [lookup, setLookup] = useState<string | null>(null),
     [word, setWord] = useState(0),
     [skill, setSkill] = useState(0);
@@ -183,6 +183,8 @@ export default function Home() {
     chat.map(([line, translation]) => ({ line, translation })),
   );
   const [syncMessage, setSyncMessage] = useState("");
+  const [guestWords, setGuestWords] = useState<string[]>([]);
+  const [saving, setSaving] = useState(false);
   const pending = useRef(Promise.resolve());
   const header = useRef<HTMLElement>(null);
   const lang = languages[code],
@@ -192,6 +194,21 @@ export default function Home() {
     label = [lang.exam, lang.levels[level]].filter(Boolean).join(" ");
   const key = code + "-" + level + "-",
     done = skills.filter((_, i) => progress.includes(key + i)).length;
+  const entries: Entry[] = [...all, ...glossaries[code]];
+  const saved = entries.filter((w) => bookmarks.includes(code + w.word));
+  const quickMatches = quick.trim()
+    ? searchEntries(entries, quick).slice(0, 4)
+    : [];
+  useEffect(() => {
+    const storageKey = key + "lastWord";
+    const prev = read(storageKey);
+    const selected = nextWord(
+      unit.length,
+      Number.isInteger(prev) ? prev : null,
+    );
+    save(storageKey, selected);
+    setWord(selected);
+  }, [key, unit.length]);
   useEffect(() => {
     const stored = read("language");
     if (codes.includes(stored)) {
@@ -250,6 +267,14 @@ export default function Home() {
           const remote = await res.json();
           if (signal.aborted) return;
           setBookmarks(remote.bookmarks);
+          const local = read("bookmarks");
+          if (Array.isArray(local))
+            setGuestWords(
+              local.filter(
+                (id) =>
+                  typeof id === "string" && !remote.bookmarks.includes(id),
+              ),
+            );
           setProgress(remote.progress);
           useVoice(remote.voice || "vi-north");
         } catch {
@@ -275,7 +300,11 @@ export default function Home() {
       document.removeEventListener("keydown", esc);
     };
   }, []);
-  function sync(change: Record<string, unknown>) {
+  function sync(
+    change: Record<string, unknown>,
+    onSuccess?: () => void,
+    onFailure?: () => void,
+  ) {
     pending.current = pending.current
       .then(async () => {
         const res = await fetch("/api/study", {
@@ -284,12 +313,15 @@ export default function Home() {
           body: JSON.stringify(change),
         });
         if (!res.ok) throw Error();
+        setSyncMessage("");
+        onSuccess?.();
       })
-      .catch(() =>
+      .catch(() => {
+        onFailure?.();
         setSyncMessage(
-          "Thay đổi vừa rồi chưa được lưu trên tài khoản. Hãy tải lại và thử lại.",
-        ),
-      );
+          "Chưa lưu được trên tài khoản. Hãy kiểm tra kết nối và thử lại.",
+        );
+      });
   }
   const speaker = code === "vi" ? voice : code;
   function chooseRegion(id: Speaker) {
@@ -328,15 +360,14 @@ export default function Home() {
   }
   function changeLevel(i: number) {
     setLevel(i);
-    setWord(0);
     save(code + ".level", i);
   }
   function choose(c: Lang) {
     setCode(c);
     setLevel(savedLevel(c));
     setMenu("");
-    setWord(0);
     setQuery("");
+    setQuick("");
     save("language", c);
     stopVoice();
   }
@@ -344,14 +375,36 @@ export default function Home() {
     setQuery(t);
     open("Từ điển");
   }
-  function toggle(w: Word) {
+  function importWords() {
+    setSaving(true);
+    sync(
+      { kind: "import", entries: guestWords },
+      () => {
+        setBookmarks((old) => Array.from(new Set([...old, ...guestWords])));
+        setGuestWords([]);
+        save("bookmarks", []);
+        setSaving(false);
+      },
+      () => setSaving(false),
+    );
+  }
+  function toggle(w: Entry) {
     const id = code + w.word;
     const b = bookmarks.includes(id)
       ? bookmarks.filter((x) => x !== id)
       : [...bookmarks, id];
     setBookmarks(b);
-    if (account?.user) sync({ kind: "bookmark", id, active: b.includes(id) });
-    else save("bookmarks", b);
+    if (account?.user) {
+      setSaving(true);
+      sync(
+        { kind: "bookmark", id, active: b.includes(id) },
+        () => setSaving(false),
+        () => {
+          setBookmarks(bookmarks);
+          setSaving(false);
+        },
+      );
+    } else save("bookmarks", b);
   }
   function speak(w: Word) {
     return (
@@ -364,11 +417,13 @@ export default function Home() {
       </button>
     );
   }
-  function mark(w: Word) {
+  function mark(w: Entry) {
     let active = bookmarks.includes(code + w.word);
     return (
       <button
         aria-label={active ? "Bỏ lưu từ" : "Lưu từ"}
+        aria-pressed={active}
+        disabled={saving || !account}
         className="round"
         onClick={() => toggle(w)}
       >
@@ -376,7 +431,21 @@ export default function Home() {
       </button>
     );
   }
-  function detail(w: Word) {
+  function detail(w: Entry) {
+    if (!("sound" in w))
+      return (
+        <section className="detail" key={w.word}>
+          <div className="row">
+            <h3 lang={code}>{w.word}</h3>
+            <span className="grow" />
+            {mark(w)}
+          </div>
+          <p>
+            {w.reading && w.reading !== w.word && w.reading + " · "}
+            <b>{w.meaning}</b>
+          </p>
+        </section>
+      );
     return (
       <section className="detail" key={w.word}>
         <div className="row">
@@ -413,7 +482,7 @@ export default function Home() {
         className="search"
         onSubmit={(e) => {
           e.preventDefault();
-          if (!inModal) dictionary(query);
+          if (!inModal) dictionary(quick);
         }}
       >
         <Search size={20} />
@@ -425,7 +494,7 @@ export default function Home() {
               ? "Nhập từ, kanji, romaji hoặc nghĩa tiếng Việt…"
               : "Nhập từ, phiên âm hoặc nghĩa tiếng Việt…"
           }
-          value={fromSound ? lookup : query}
+          value={fromSound ? lookup : inModal ? query : quick}
           onKeyDown={(e) => {
             if (fromSound && e.key === "Escape" && !e.nativeEvent.isComposing) {
               e.preventDefault();
@@ -433,7 +502,11 @@ export default function Home() {
             }
           }}
           onChange={(e) =>
-            fromSound ? setLookup(e.target.value) : setQuery(e.target.value)
+            fromSound
+              ? setLookup(e.target.value)
+              : inModal
+                ? setQuery(e.target.value)
+                : setQuick(e.target.value)
           }
         />
         <button aria-label="Tìm kiếm" type="submit">
@@ -443,19 +516,8 @@ export default function Home() {
     );
   }
   function dictionaryContent() {
-    const term = (lookup ?? query).trim(),
-      search = normalize(term);
-    const exact = all.find(
-      (w) => w.word.toLowerCase() === term.normalize().toLowerCase(),
-    );
-    const gloss = !exact && term ? findSoundWord(code, term) : undefined;
-    const matches = all.filter(
-      (w) =>
-        w !== exact &&
-        [w.word, w.sound, w.meaning, w.example].some((x) =>
-          normalize(x).includes(search),
-        ),
-    );
+    const term = (lookup ?? query).trim();
+    const matches = term ? searchEntries(entries, term) : all;
     return (
       <>
         {searchBox(true)}
@@ -468,19 +530,7 @@ export default function Home() {
           Tra “{term || current.word}” trên {lang.dict}
           <ExternalLink size={16} />
         </a>
-        {exact && detail(exact)}
-        {gloss && (
-          <section className="detail">
-            <h3 lang={code}>{gloss.word}</h3>
-            <p>
-              {gloss.reading &&
-                gloss.reading !== gloss.word &&
-                gloss.reading + " · "}
-              <b>{gloss.meaning}</b>
-            </p>
-          </section>
-        )}
-        {!exact && !gloss && !matches.length && (
+        {!matches.length && (
           <p>
             Chưa có từ này trong bài học. Hãy tra thêm trên {lang.dict} qua liên
             kết phía trên.
@@ -672,10 +722,10 @@ export default function Home() {
               <button
                 className="voicePicker"
                 onClick={() => open("Giọng đọc")}
-                aria-label="Chọn và nghe thử giọng OmniVoice"
+                aria-label="Nghe thử giọng"
               >
                 <Volume2 size={16} />
-                {code === "vi" ? voices[voice].title : "OmniVoice"}
+                Nghe thử giọng
                 <ChevronDown size={14} />
               </button>
             </div>
@@ -732,18 +782,50 @@ export default function Home() {
                 </button>
               </div>
               {searchBox()}
-              <div className="quick">
-                Gợi ý{" "}
-                {unit.map((w) => (
-                  <button
-                    key={w.word}
-                    onClick={() => dictionary(w.word)}
-                    lang={code}
-                  >
-                    {w.word}
-                  </button>
-                ))}
-              </div>
+              {quick.trim() ? (
+                <div className="instant" aria-live="polite">
+                  {quickMatches.map((item) => (
+                    <div className="row" key={item.word}>
+                      <button
+                        className="instant-word"
+                        onClick={() => dictionary(item.word)}
+                      >
+                        <span>
+                          <b lang={code}>{item.word}</b>{" "}
+                          {readingOf(item) !== item.word && readingOf(item)}
+                        </span>
+                        <span>{item.meaning}</span>
+                      </button>
+                      {"sound" in item && speak(item)}
+                      {mark(item)}
+                    </div>
+                  ))}
+                  {!quickMatches.length && (
+                    <a
+                      className="link"
+                      target="_blank"
+                      rel="noreferrer"
+                      href={lang.url + encodeURIComponent(quick.trim())}
+                    >
+                      Chưa có trong kho. Tra trên {lang.dict}{" "}
+                      <ExternalLink size={15} />
+                    </a>
+                  )}
+                </div>
+              ) : (
+                <div className="quick">
+                  Gợi ý{" "}
+                  {unit.map((w) => (
+                    <button
+                      key={w.word}
+                      onClick={() => dictionary(w.word)}
+                      lang={code}
+                    >
+                      {w.word}
+                    </button>
+                  ))}
+                </div>
+              )}
             </section>
             <section className="box vocab">
               <div className="row">
@@ -801,6 +883,7 @@ export default function Home() {
       <footer>
         <div className="wrap row">
           <span>© 2026 HidroYa</span>
+          <a href="/quyen-rieng-tu">Quyền riêng tư</a>
           <span className="grow" />
           <button onClick={() => open("Giới thiệu")}>Giới thiệu</button>
           <button onClick={() => open("Thông tin cá nhân")}>
@@ -825,7 +908,7 @@ export default function Home() {
               <div className="voiceSample">
                 <Headphones size={27} />
                 <div>
-                  <b>OmniVoice · Tiếng {lang.name}</b>
+                  <b>Nghe thử giọng · Tiếng {lang.name}</b>
                   <small>{voices[speaker].title}</small>
                 </div>
               </div>
@@ -867,7 +950,38 @@ export default function Home() {
             ].includes(panel) &&
             accents}
           {(panel === "Thông tin cá nhân" || panel === "Đăng nhập") && (
-            <Profile account={account} error={error} update={setAccount} />
+            <>
+              {account?.user && (
+                <section className="saved-account">
+                  <h3>Đã lưu · {bookmarks.length} từ</h3>
+                  <div className="quick">
+                    {codes.map((c) => (
+                      <button
+                        key={c}
+                        onClick={() => {
+                          choose(c);
+                          open("Sổ tay");
+                        }}
+                      >
+                        Tiếng {languages[c].name} ·{" "}
+                        {bookmarks.filter((id) => id.startsWith(c)).length}
+                      </button>
+                    ))}
+                  </div>
+                  {guestWords.length > 0 && (
+                    <button
+                      className="secondary"
+                      disabled={saving}
+                      onClick={importWords}
+                    >
+                      Nhập {guestWords.length} từ đã lưu trên máy
+                    </button>
+                  )}
+                  {syncMessage && <p role="alert">{syncMessage}</p>}
+                </section>
+              )}
+              <Profile account={account} error={error} update={setAccount} />
+            </>
           )}
           {panel === "Tiếng Nhật học đường" && code === "ja" && (
             <SchoolReview lines={supplement} />
@@ -1034,8 +1148,12 @@ export default function Home() {
           )}
           {panel === "Sổ tay" && (
             <>
-              {all.filter((w) => bookmarks.includes(code + w.word)).map(detail)}
-              {!all.some((w) => bookmarks.includes(code + w.word)) && (
+              <p>
+                Tiếng {lang.name} · {saved.length} từ{" "}
+                {account?.user ? "trong tài khoản" : "trên máy này"}
+              </p>
+              {saved.map(detail)}
+              {!saved.length && (
                 <p>
                   Chưa lưu từ tiếng {lang.name} nào. Bấm biểu tượng dấu trang
                   bên cạnh từ để lưu vào sổ tay.
