@@ -1,3 +1,101 @@
+# HidroYa — English
+
+**HidroYa** is a free language-learning web app for practicing listening, speaking, reading, and writing in Japanese, Chinese, English, and Vietnamese. It is built for Vietnamese learners, with explanations in Vietnamese and a friendly, game-like learning path.
+
+Live site: [hidroya.vercel.app](https://hidroya.vercel.app)
+
+## Highlights
+
+- Four languages and four skills, organized by level: Japanese (JLPT N5-N1), Chinese (HSK 1-6), English (CEFR A1-C2), and Vietnamese (CEFR A1-C2).
+- Lessons combine vocabulary, grammar, pronunciation, listening, speaking, reading, and writing practice.
+- Flashcards with spaced repetition, a personal notebook, dictionary lookup, and review sessions help learners remember what they study.
+- Progress, streaks, and achievements keep practice motivating, while guest mode lets learners start immediately without an account.
+- Signing in with Google syncs the learner profile, progress, and notebook across devices.
+- Four themes, a responsive layout for desktop, tablet, and phone, and installable PWA support for quick access.
+
+## Languages and levels
+
+- **Japanese (JLPT N5-N1):** vocabulary, kanji, grammar, and example sentences, with readings and Vietnamese meanings.
+- **Chinese (HSK 1-6):** 5,390 words with hanzi, pinyin, meanings, and examples.
+- **English (CEFR A1-C2):** 6,001 words with IPA pronunciation, meanings, and examples.
+- **Vietnamese (CEFR A1-C2):** vocabulary, tones, pronunciation, grammar, and everyday communication.
+
+## Four skills
+
+- **Listening:** hear words, sentences, and dialogues, then answer questions or type what you hear.
+- **Speaking:** practice pronunciation and speaking with audio support and speech recognition where available.
+- **Reading:** read passages at your level, look up new words, and answer comprehension questions.
+- **Writing:** build sentences, type answers, and practice writing characters and words accurately.
+
+## How to learn
+
+- Choose a language and level, then follow the lessons in order or jump to a topic you need.
+- Review due flashcards regularly so vocabulary moves into long-term memory.
+- Look up unfamiliar words while reading or listening, and save them to your notebook for later review.
+- Use the four-skill exercises in every lesson, and check your progress and streak to stay consistent.
+
+## For schools and classes
+
+HidroYa also supports classroom use, helping teachers and students practice together with class-based learning and progress tracking.
+
+## Getting started
+
+Open [hidroya.vercel.app](https://hidroya.vercel.app), continue as a guest or sign in with Google, choose a language and level, and start your first lesson. You can also install HidroYa as a PWA from your browser for quick access on your phone or computer.
+
+## Technology
+
+- Next.js, React, and TypeScript for the web app.
+- Supabase PostgreSQL for synced data, with SQLite used in the database build and checks.
+- Direct Google OAuth with PKCE, ID token verification, and a 7-day HttpOnly session cookie.
+- Vercel for deployment, plus PWA support so the app can be installed on a device.
+
+## Project structure
+
+- `src/` contains the application code, and `public/` contains public web assets.
+- `database/` contains the database schema, including the cumulative `database/schema.sql`.
+- `scripts/` contains database build, check, and sync scripts, while `tests/` contains the automated checks.
+- `assets/` contains project images and `voice/` contains voice-related files.
+
+## Run locally
+
+- Install dependencies with `npm install`.
+- Copy `.env.example` to `.env.local` and fill in the required values (see the database and account setup below).
+- Start the development server with `npm run dev`, then open `http://localhost:3000`.
+- Build for production with `npm run build`.
+
+## Database and account setup
+
+1. Create the HidroYa organization and project on [Supabase](https://supabase.com/dashboard/organizations), then run the cumulative `database/schema.sql` in the SQL Editor.
+2. Copy `.env.example` to `.env.local` and set `DATABASE_URL` to the PostgreSQL pooler connection string from Supabase.
+3. Generate two independent values for `SESSION_SECRET` and `PROFILE_KEY` by running the command below twice and saving each result: `node -e "console.log(require('node:crypto').randomBytes(32).toString('hex'))"`
+4. In [Google Cloud](https://console.cloud.google.com/auth/clients), create an OAuth client of type Web application and configure the authorized redirect URIs for local development and production.
+5. Restart the app, sign in, save a test profile with dummy data, reload the page, and sign out to verify the account flow.
+
+## Release
+ This process applies to every update, including images and documentation.
+
+1. Run `npm run db:build` to regenerate the cumulative [SQL](database/schema.sql) and the SQLite database.
+   2. Review the SQL changes, run `npm run db:check`, and then run the checks below.
+   3. Run `npm run db:sync` to sync to Supabase before releasing code that depends on new tables.
+   4. Check all four themes on desktop, tablet, and phone, and update the related images in `assets/pr/`.
+ 5. [Vercel](https://vercel.com/duongls-projects/hidroya/deployments) automatically deploys the `main` branch; wait for the deployment to finish and verify the live site.
+
+## Checks
+
+- `npm run db:check`
+- `node tests/content.mjs`
+- `node tests/school.mjs`
+- `node tests/catalog.mjs`
+- `npm run build`
+
+## License and credits
+
+HidroYa is released under the license in the [LICENSE](LICENSE) file. The Montserrat font is used under the SIL Open Font License.
+
+---
+
+*The original Vietnamese version follows below.*
+
 # HidroYa
 
 Ứng dụng Next.js và TypeScript cho người học tiếng Nhật, Trung, Anh và Việt. Học thử không cần tài khoản. Giao diện dùng Montserrat từ BenLuc Review và font hệ thống cho chữ Nhật, Trung. Tệp giấy phép ở [public/Montserrat-OFL.txt](public/Montserrat-OFL.txt).
@@ -177,4 +275,5 @@ node tests/school.mjs
 npm run build
 ```
 
-Khi máy chủ đang chạy, chạy thêm `node tests/school.mjs http://localhost:3000`, `node tests/learning.mjs http://localhost:3000`, dùng `node tests/http.mjs http://localhost:3000` và `node tests/catalog.mjs http://localhost:3000`. Thay địa chỉ bằng `https://hidroya.vercel.app` để kiểm tra bản phát hành. Kiểm thử hồ sơ sử dụng bộ nhớ giả lập, không gọi Google hoặc truy vấn tài khoản Supabase thật.
+Khi máy chủ đang chạy, chạy thêm `node tests/school.mjs http://localhost:3000`, `node tests/learning.mjs http://localhost:3000`, dùng `node tests/catalog.mjs http://localhost:3000` và `node tests/catalog.mjs http://localhost:3000`. Thay địa chỉ bằng `https://hidroya.vercel.app` để kiểm tra bản phát hành. Kiểm thử hồ sơ sử dụng bộ nhớ giả lập, không gọi Google hoặc truy vấn tài khoản Supabase thật.
+
