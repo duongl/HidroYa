@@ -59,7 +59,7 @@ export async function GET(req: NextRequest) {
       },
       true,
     );
-    session = await issue(owner);
+    session = await issue(owner, payload.picture);
   } catch {
     session = "";
   }

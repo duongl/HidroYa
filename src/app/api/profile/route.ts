@@ -14,6 +14,7 @@ export async function GET(req: NextRequest) {
     return json({
       configured,
       admin: actor?.admin,
+      googleAvatar: actor?.googleAvatar,
       user: actor ? await get(actor.id) : undefined,
     });
   } catch {
@@ -54,6 +55,7 @@ export async function PUT(req: NextRequest) {
       return json({}, 400);
     user[k] = v.trim();
   }
+  user.hideGoogleAvatar = body.hideGoogleAvatar === true;
   const { birthday, avatar, citizen, phone } = user;
   if (
     (citizen && !/^\d{12}$/.test(citizen)) ||

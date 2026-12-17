@@ -16,7 +16,6 @@ import {
   ChevronDown,
   ChevronLeft,
   ChevronRight,
-  CircleUserRound,
   ExternalLink,
   GraduationCap,
   Headphones,
@@ -46,7 +45,7 @@ import {
 } from "@/data";
 import { useDictionary, type Extended } from "./search";
 import type { Draft } from "@/study";
-import { Profile, type Account } from "./profile";
+import { MemberButton, Profile, type Account } from "./profile";
 import { Review, type ReviewWord } from "./review";
 import { Practice } from "./practice";
 import { Pronounce } from "./pronounce";
@@ -766,20 +765,21 @@ export default function Home() {
                 </div>
               )}
             </div>
-            <button
-              className="primary login"
-              aria-label="Thông tin cá nhân"
-              onClick={() =>
-                open(account?.user ? "Thông tin cá nhân" : "Đăng nhập")
-              }
-            >
-              {account?.user ? (
-                <CircleUserRound size={19} />
-              ) : (
+            {account?.user ? (
+              <MemberButton
+                account={account}
+                open={() => open("Thông tin cá nhân")}
+              />
+            ) : (
+              <button
+                className="primary login"
+                aria-label="Đăng nhập"
+                onClick={() => open("Đăng nhập")}
+              >
                 <UserRound size={18} />
-              )}
-              <span>{account?.user ? "Cá nhân" : "Đăng nhập"}</span>
-            </button>
+                <span>Đăng nhập</span>
+              </button>
+            )}
           </div>
         </div>
       </header>

@@ -18,14 +18,27 @@ Pool.prototype.query = async function (query, args) {
   return { rows: [{ encrypted_profile: blob }] };
 };
 try {
-  const { configured, put, get, issue, identify, ownerId } = await import(
-    "../src/server.ts"
-  );
+  const { configured, put, get, issue, identify, ownerId, access } =
+    await import("../src/server.ts");
   assert(configured);
   const id = ownerId("test-1"),
     token = await issue(id);
   assert.equal(await identify(token), id);
   assert.equal(await identify(token + "bad"), undefined);
+  const picture = "https://lh3.googleusercontent.com/a/example";
+  assert.equal((await access(token)).googleAvatar, undefined);
+  assert.equal((await access(await issue(id, picture))).googleAvatar, picture);
+  for (const invalid of [
+    "http://lh3.googleusercontent.com/a",
+    picture.replace(".com/", ".com.example/"),
+    "data:image/png;base64,AA==",
+    null,
+  ]) {
+    assert.equal(
+      (await access(await issue(id, invalid))).googleAvatar,
+      undefined,
+    );
+  }
   const profile = {
     name: "Example",
     avatar: "",

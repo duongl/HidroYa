@@ -10,7 +10,7 @@ import {
   CheckCircle2,
   PlayCircle,
 } from "lucide-react";
-import { Profile, type Account } from "../profile";
+import { Avatar, Profile, type Account } from "../profile";
 import { codes, languages, type Lang } from "@/data";
 import { lessonLabel, type Study } from "@/study";
 export default function Personal() {
@@ -126,11 +126,7 @@ export default function Personal() {
               />
               <div className="bio-body">
                 <div className="portrait">
-                  {user.avatar ? (
-                    <img src={user.avatar} alt="Ảnh đại diện" />
-                  ) : (
-                    (user.name || "H").trim()[0]
-                  )}
+                  <Avatar account={account} />
                 </div>
                 <div>
                   <small>Góc học tập của bạn</small>

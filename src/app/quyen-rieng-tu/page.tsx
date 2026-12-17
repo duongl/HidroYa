@@ -22,8 +22,10 @@ export default function Privacy() {
         <p>
           HidroYa yêu cầu quyền xác nhận danh tính và xem hồ sơ cơ bản. Ứng dụng
           dùng mã tài khoản Google để tạo mã chủ sở hữu bằng hàm băm và dùng tên
-          hiển thị để khởi tạo hồ sơ. HidroYa không yêu cầu quyền đọc Gmail,
-          Drive hay danh bạ. Cookie phiên đăng nhập có thời hạn tối đa bảy ngày.
+          hiển thị để khởi tạo hồ sơ. Khi bạn chưa đặt ảnh riêng, HidroYa có thể
+          hiển thị ảnh Google từ phiên đăng nhập. Bạn có thể gỡ ảnh trong phần
+          Chỉnh sửa. HidroYa không yêu cầu quyền đọc Gmail, Drive hay danh bạ.
+          Cookie phiên đăng nhập có thời hạn tối đa bảy ngày.
         </p>
         <h2>Sổ tay và hồ sơ</h2>
         <p>

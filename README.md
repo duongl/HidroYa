@@ -4,7 +4,7 @@
 
 ## Khám phá HidroYa
 
-[Học thử trên website](https://hidroya.vercel.app) · [Thư viện 240 ảnh](assets/pr/README.md) · [Gợi ý bài đăng Facebook](assets/pr/bai-dang.txt)
+[Học thử trên website](https://hidroya.vercel.app) · [Thư viện 242 ảnh](assets/pr/README.md) · [Gợi ý bài đăng Facebook](assets/pr/bai-dang.txt)
 
 | [Tiếng Nhật](assets/pr/nhat/README.md) | [Tiếng Trung](assets/pr/trung/README.md) |
 | --- | --- |
@@ -25,6 +25,14 @@
 ![Việt](assets/pr/anh-goc/04-tieng-viet.png)
 
 </details>
+
+## Tài khoản trên thanh điều hướng
+
+Chạm ảnh tròn hoặc tên để mở **Trang cá nhân**. HidroYa ưu tiên ảnh đã tải lên. Khi chưa có ảnh riêng, lần đăng nhập Google tiếp theo có thể cung cấp ảnh đại diện. Nếu ảnh không tải được hoặc bạn đã gỡ ảnh, nút hiển thị chữ cái đầu. Trên màn hình hẹp, tên hiển thị được rút gọn. Bạn có thể thay tên và ảnh trong **Chỉnh sửa**.
+
+| Máy tính | Điện thoại |
+| --- | --- |
+| ![Ảnh và tên tài khoản minh họa](assets/pr/minh-hoa/07-ten-va-anh.jpg) | ![Tên rút gọn và ảnh tròn](assets/pr/minh-hoa/08-ten-va-anh-mobile.jpg) |
 
 ## Từ điển và bài học mới
 

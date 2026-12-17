@@ -345,7 +345,15 @@ def account_demo(browser, base):
     p = browser.new_page(viewport={"width": 720, "height": 1000},
                          device_scale_factor=1.5, locale="vi-VN")
     p.set_default_timeout(8000)
-    user = dict(name="Học viên minh họa", birthday="", phone="", citizen="", address="", avatar="")
+    # Hình mèo minh họa và tên giả, chỉ dùng trong phiên chụp ảnh.
+    from urllib.parse import quote
+    cat = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+    <rect width="100" height="100" fill="#ffdda8"/>
+    <path d="M15 58L17 17Q19 9 37 29Q50 24 63 29Q81 9 83 17L85 58C88 95 12 95 15 58" fill="white" stroke="#5b3840" stroke-width="4"/>
+    <path d="M22 25L31 33L22 39M78 25L69 33L78 39" fill="#fb9693"/>
+    <path d="M36 53v4M64 53v4M45 65Q48 69 50 64Q52 69 55 65" stroke="#553342" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <circle cx="27" cy="63" r="5" fill="#ffaaa2"/><circle cx="73" cy="63" r="5" fill="#ffaaa2"/></svg>"""
+    user = dict(name="Minh Anh", birthday="", phone="", citizen="", address="", avatar="data:image/svg+xml,"+quote(cat))
     p.route("**/api/profile", lambda r: r.fulfill(json={"configured": True, "user": user,"admin":True}))
     saved = {"ja桜", "enbook"}
 
@@ -366,7 +374,12 @@ def account_demo(browser, base):
     p.route("**/api/study", study)
     p.add_init_script("""localStorage.setItem('hy.bookmarks',JSON.stringify(['zh爬山','vikhăn']))""")
     p.goto(base, wait_until="networkidle")
-    p.locator(".login").click()
+    p.locator(".member-photo img").wait_for()
+    size(p,1360,800)
+    shot(p,ROOT/"minh-hoa/07-ten-va-anh.jpg")
+    size(p,393,852)
+    shot(p,ROOT/"minh-hoa/08-ten-va-anh-mobile.jpg")
+    p.locator(".member").click()
     p.locator(".saved-account .secondary").wait_for()
     size(p,1140,1000)
     shot(p, ROOT / "minh-hoa/01-tai-khoan.jpg",True)

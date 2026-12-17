@@ -30,15 +30,32 @@ export const configured = !!(
 );
 const signing = () => Buffer.from(process.env.SESSION_SECRET!, "hex");
 const encryption = () => Buffer.from(process.env.PROFILE_KEY!, "hex");
-export const issue = (owner: string) =>
-  new SignJWT({})
+// Chỉ nhận ảnh từ thông tin Google đã xác minh. Không nhận URL do trình duyệt gửi.
+export function googleAvatar(value: unknown) {
+  if (typeof value !== "string" || value.length > 1024) return;
+  try {
+    const url = new URL(value);
+    if (
+      url.protocol === "https:" &&
+      /^lh[0-9]+\.googleusercontent\.com$/.test(url.hostname) &&
+      !url.username &&
+      !url.password &&
+      !url.port
+    )
+      return url.href;
+  } catch {
+    return;
+  }
+}
+export const issue = (owner: string, picture?: unknown) =>
+  new SignJWT({ picture: googleAvatar(picture) })
     .setProtectedHeader({ alg: "HS256" })
     .setSubject(owner)
     .setIssuer("hidroya")
     .setIssuedAt()
     .setExpirationTime("7d")
     .sign(signing());
-export async function identify(token?: string) {
+async function session(token?: string) {
   if (!token || !configured) return;
   try {
     return (
@@ -46,10 +63,13 @@ export async function identify(token?: string) {
         issuer: "hidroya",
         algorithms: ["HS256"],
       })
-    ).payload.sub;
+    ).payload;
   } catch {
     return;
   }
+}
+export async function identify(token?: string) {
+  return (await session(token))?.sub;
 }
 export const ownerId = (sub: string) =>
   createHash("sha256")
@@ -115,12 +135,17 @@ export function decodeProfile(owner: string, encrypted: string): User {
 
 // Vai trò chỉ được cấp trong cơ sở dữ liệu. Kiểm tra lại cả các phiên đã phát hành.
 export async function access(token?: string) {
-  const id = await identify(token);
+  const claims = await session(token);
+  const id = claims?.sub;
   if (!id) return;
   const { rows } = await pool().query(
     "select a.role,a.locked from hidroya.profiles p left join hidroya.account_access a using(owner_hash) where p.owner_hash=$1",
     [id],
   );
   if (!rows.length || rows[0].locked) return;
-  return { id, admin: rows[0].role === "admin" };
+  return {
+    id,
+    admin: rows[0].role === "admin",
+    googleAvatar: googleAvatar(claims.picture),
+  };
 }

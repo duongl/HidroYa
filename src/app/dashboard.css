@@ -87,8 +87,89 @@
   margin-top: -56px;
   box-shadow: 0 4px 22px #271b3012;
 }
-.portrait img {
+.portrait img,
+.member-photo img {
+  display: block;
   width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.member {
+  min-height: 44px;
+  min-width: 0;
+  border-radius: 24px;
+  gap: 9px;
+  font-weight: 700;
+  font-size: 14px;
+}
+.member-photo {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  flex: none;
+  overflow: hidden;
+  border-radius: 50%;
+  color: var(--strong);
+  background: var(--tint);
+  box-shadow:
+    0 0 0 2px white,
+    0 0 0 3px var(--pink);
+  font-size: 17px;
+}
+.member-name {
+  text-align: left;
+  white-space: nowrap;
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.top .right {
+  min-width: 0;
+}
+.top .chooser {
+  flex: none;
+}
+@media (min-width: 1001px) and (max-width: 1340px) {
+  .member-name {
+    max-width: clamp(78px, calc(70vw - 650px), 185px);
+  }
+}
+@media (max-width: 570px) {
+  .member {
+    font-size: 12px;
+    gap: 7px;
+  }
+  .member-photo {
+    width: 34px;
+    height: 34px;
+    font-size: 15px;
+  }
+  .member-name {
+    max-width: 96px;
+  }
+}
+@media (max-width: 570px), (min-width: 1001px) and (max-width: 1170px) {
+  .name-prefix {
+    display: none;
+  }
+}
+@media (max-width: 450px) {
+  .right:has(.member) .select > span:nth-child(2) {
+    display: none;
+  }
+  .right:has(.member) .choices {
+    right: -38px;
+  }
+  .member-name {
+    max-width: clamp(48px, calc(100vw - 280px), 100px);
+  }
+}
+@media (max-width: 350px) {
+  .name-middle {
+    display: none;
+  }
 }
 .dashboard small {
   display: block;

@@ -7,8 +7,73 @@ const fields = {
   citizen: "Căn cước công dân",
   address: "Địa chỉ nhà",
 };
-export type User = Record<keyof typeof fields | "avatar", string>;
-export type Account = { configured: boolean; admin?: boolean; user?: User };
+export type User = Record<keyof typeof fields | "avatar", string> & {
+  hideGoogleAvatar?: boolean;
+};
+export type Account = {
+  configured: boolean;
+  admin?: boolean;
+  googleAvatar?: string;
+  user?: User;
+};
+
+function avatarUrl(account: Account) {
+  const user = account.user;
+  return (
+    user?.avatar || (!user?.hideGoogleAvatar ? account.googleAvatar : undefined)
+  );
+}
+
+export function Avatar({ account }: { account: Account }) {
+  const src = avatarUrl(account);
+  const [failed, setFailed] = useState("");
+  const initial = Array.from(
+    account.user?.name.trim() || "H",
+  )[0].toLocaleUpperCase("vi");
+  return src && src !== failed ? (
+    <img
+      src={src}
+      alt=""
+      referrerPolicy="no-referrer"
+      onError={() => setFailed(src)}
+    />
+  ) : (
+    <>{initial}</>
+  );
+}
+
+export function MemberButton({
+  account,
+  open,
+}: {
+  account: Account;
+  open: () => void;
+}) {
+  const name = account.user?.name.trim() || "Học viên";
+  const parts = name.split(/\s+/);
+  return (
+    <button
+      type="button"
+      className="member"
+      onClick={open}
+      aria-label={"Trang cá nhân của " + name}
+      title={name}
+    >
+      <span className="member-photo" aria-hidden="true">
+        <Avatar account={account} />
+      </span>
+      <span className="member-name">
+        {parts.length > 2 && (
+          <span className="name-prefix">{parts.slice(0, -2).join(" ")} </span>
+        )}
+        {parts.length > 1 && (
+          <span className="name-middle">{parts.at(-2)} </span>
+        )}
+        {parts.at(-1)}
+      </span>
+    </button>
+  );
+}
 async function shrink(file: File) {
   if (
     !["image/png", "image/jpeg", "image/webp"].includes(file.type) ||
@@ -98,6 +163,7 @@ export function Profile({
       </>
     );
   const user = account.user;
+  const preview = avatar ?? avatarUrl(account);
   return (
     <form
       className="profile"
@@ -108,6 +174,8 @@ export function Profile({
           const data = {
             ...Object.fromEntries(new FormData(e.currentTarget)),
             avatar: avatar ?? user.avatar,
+            hideGoogleAvatar:
+              avatar === undefined ? user.hideGoogleAvatar : avatar === "",
           };
           const res = await fetch("/api/profile", {
             method: "PUT",
@@ -124,9 +192,10 @@ export function Profile({
         }
       }}
     >
-      {(avatar ?? user.avatar) && (
+      {preview && (
         <img
-          src={avatar ?? user.avatar}
+          src={preview}
+          referrerPolicy="no-referrer"
           className="avatar"
           alt="Ảnh đại diện"
         />

@@ -21,6 +21,8 @@ Mở từng album để xem trang chủ trên máy tính và điện thoại, me
 
 ## Tính năng mới
 
+[Tên và ảnh đại diện trên máy tính](minh-hoa/07-ten-va-anh.jpg) · [Tên và ảnh đại diện trên điện thoại](minh-hoa/08-ten-va-anh-mobile.jpg)
+
 | [Tài khoản trên điện thoại](minh-hoa/03-ca-nhan-mobile.jpg) | [Chỉnh sửa hồ sơ](minh-hoa/04-chinh-sua.jpg) | [Quản trị trên điện thoại](minh-hoa/06-quan-tri-mobile.jpg) |
 | --- | --- | --- |
 | ![Cá nhân](minh-hoa/03-ca-nhan-mobile.jpg) | ![Chỉnh sửa](minh-hoa/04-chinh-sua.jpg) | ![Quản trị](minh-hoa/06-quan-tri-mobile.jpg) |
@@ -31,7 +33,7 @@ Mở từng album để xem trang chủ trên máy tính và điện thoại, me
 
 230 ảnh chụp giao diện [HidroYa](https://hidroya.vercel.app) trong phiên khách, bao gồm các nhóm từ vựng của 26 cấp độ và hướng luyện thi. Các bài tập dùng lượt học mẫu. Mic dùng tín hiệu thử của Chrome. Các ảnh chấm giọng dùng âm thanh mẫu trong bài đưa qua Whisper trên máy. Điểm chỉ minh họa kết quả nhận diện. Phần video chỉ chụp giao diện HidroYa. [Trang quyền riêng tư](nhat/50-quyen-rieng-tu.jpg) dùng chung cho bốn ngôn ngữ.
 
-Các ảnh [tài khoản](minh-hoa/01-tai-khoan.jpg) và [sổ tay sau khi nhập](minh-hoa/02-so-tay.jpg) dùng hồ sơ giả lập trong trình duyệt. Không có thông tin cá nhân, màn hình chọn tài khoản Google hay nội dung riêng của học viên. Cộng thêm bốn ảnh PNG gốc, thư viện có 240 ảnh.
+Các ảnh [tài khoản](minh-hoa/01-tai-khoan.jpg) và [sổ tay sau khi nhập](minh-hoa/02-so-tay.jpg) dùng hồ sơ giả lập trong trình duyệt. Không có thông tin cá nhân, màn hình chọn tài khoản Google hay nội dung riêng của học viên. Cộng thêm bốn ảnh PNG gốc, thư viện có 242 ảnh.
 
 ## Chụp lại
 
