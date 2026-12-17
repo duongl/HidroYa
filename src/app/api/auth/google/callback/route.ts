@@ -64,7 +64,7 @@ export async function GET(req: NextRequest) {
     session = "";
   }
   const res = NextResponse.redirect(
-    origin + "/?login=" + (session ? "ok" : "error"),
+    origin + (session ? "/ca-nhan" : "/?login=error"),
   );
   for (const k of ["hy_state", "hy_verifier"])
     res.cookies.set(k, "", { ...options, path: "/api/auth/google", maxAge: 0 });

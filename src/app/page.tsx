@@ -23,7 +23,7 @@ import {
   Languages,
   LibraryBig,
   Lightbulb,
-  Map,
+  Map as MapIcon,
   House,
   Info,
   Mic,
@@ -44,16 +44,21 @@ import {
   type Lang,
   type Word,
 } from "@/data";
+import { useDictionary, type Extended } from "./search";
+import type { Draft } from "@/study";
 import { Profile, type Account } from "./profile";
+import { Review, type ReviewWord } from "./review";
 import { Practice } from "./practice";
 import { Pronounce } from "./pronounce";
 import { soundGlossary } from "@/sound-words";
-import { nextWord, readingOf, searchEntries, type Entry } from "@/dictionary";
+import { nextWord, readingOf, type Entry } from "@/dictionary";
 
 import { listen, stopVoice, preview, applyCatalog, setRegion } from "./player";
 import { chat, voices, ids, type Speaker } from "@/voices";
 
 type Panel =
+  | "Bắt đầu học"
+  | "Ôn từ theo chủ đề"
   | "Giọng đọc"
   | "Giới thiệu"
   | "Ôn luyện"
@@ -79,11 +84,13 @@ function Flag({ code }: { code: Lang }) {
 }
 function Modal({
   title,
+  back,
   close,
   motionControl,
   children,
 }: {
   title: string;
+  back?: () => void;
   close: () => void;
   motionControl?: ReactNode;
   children: ReactNode;
@@ -103,7 +110,13 @@ function Modal({
   }, []);
   return (
     <dialog
-      className={title === "Luyện phát âm" ? "pronunciation" : undefined}
+      className={
+        title === "Luyện phát âm"
+          ? "pronunciation"
+          : title === "Đăng nhập"
+            ? "login-modal"
+            : undefined
+      }
       ref={ref}
       aria-labelledby={titleId}
       onCancel={close}
@@ -113,6 +126,11 @@ function Modal({
     >
       <div className="inside">
         <div className="modalTitle">
+          {back && (
+            <button className="back-link" onClick={back} aria-label="Quay lại">
+              <ChevronLeft size={19} />
+            </button>
+          )}
           <h2 id={titleId}>{title}</h2>
           {motionControl}
           <button className="round" aria-label="Đóng" onClick={close}>
@@ -150,6 +168,13 @@ export default function Home() {
   const [code, setCode] = useState<Lang>("ja"),
     [level, setLevel] = useState(0),
     [panel, setPanel] = useState<Panel | null>(null);
+  const [trail, setTrail] = useState<Panel[]>([]),
+    [selected, setSelected] = useState(false),
+    [mouth, setMouth] = useState(false);
+  const [drafts, setDrafts] = useState<Record<string, Draft>>({}),
+    [more, setMore] = useState<Extended[]>([]),
+    [ready, setReady] = useState(false),
+    [revision, setRevision] = useState(0);
   const [menu, setMenu] = useState(""),
     [query, setQuery] = useState(""),
     [quick, setQuick] = useState(""),
@@ -180,13 +205,16 @@ export default function Home() {
   const showJourney = panel === "Lộ trình học" || panel === "Luyện phát âm";
   const [voice, setVoice] = useState<Speaker>("vi-north");
   const [catalog, setCatalog] = useState<Partial<Record<Lang, Word[]>>>({});
+  const [reviews, setReviews] = useState<ReviewWord[]>([]);
   const [supplement, setSupplement] = useState(() =>
     chat.map(([line, translation]) => ({ line, translation })),
   );
   const [syncMessage, setSyncMessage] = useState("");
-  const [guestWords, setGuestWords] = useState<string[]>([]);
   const [saving, setSaving] = useState(false);
   const pending = useRef(Promise.resolve());
+  const waiting = useRef(new Map<string, Record<string, unknown>>());
+  const [writing, setWriting] = useState(0);
+
   const header = useRef<HTMLElement>(null);
   const lang = languages[code],
     all = catalog[code] ?? lexicon(code),
@@ -195,11 +223,35 @@ export default function Home() {
     label = [lang.exam, lang.levels[level]].filter(Boolean).join(" ");
   const key = code + "-" + level + "-",
     done = skills.filter((_, i) => progress.includes(key + i)).length;
-  const entries: Entry[] = [...all, ...glossaries[code]];
+  const entries: Entry[] = [
+    ...all,
+    ...glossaries[code],
+    ...more.filter((w) => w.language === code),
+  ];
   const saved = entries.filter((w) => bookmarks.includes(code + w.word));
-  const quickMatches = quick.trim()
-    ? searchEntries(entries, quick, code).slice(0, 4)
-    : [];
+  const term = lookup ?? (panel === "Từ điển" ? query : quick);
+  const search = useDictionary(code, term, entries);
+  const quickMatches = search.matches.slice(0, 4);
+  const lesson = key + skill;
+  const reviewId = key + "review";
+  const pack = reviews.filter((w) => w.course_id === code + "-" + level);
+  const reviewButton = pack.length === 6 && (
+    <button className="list" onClick={() => open("Ôn từ theo chủ đề")}>
+      <BookOpenText />
+      <span>
+        Ôn từ theo chủ đề
+        <small>
+          {pack[0].theme} ·{" "}
+          {drafts[reviewId]?.done
+            ? "Đã hoàn thành"
+            : drafts[reviewId]
+              ? "Tiếp tục câu " + (drafts[reviewId].pos + 1)
+              : "6 từ"}
+        </small>
+      </span>
+      <ChevronRight />
+    </button>
+  );
   useEffect(() => {
     const storageKey = key + "lastWord";
     const prev = read(storageKey);
@@ -216,6 +268,8 @@ export default function Home() {
       setCode(stored);
       setLevel(savedLevel(stored));
     }
+    setMore(read("extended") || []);
+    setDrafts(read("drafts") || {});
     setProgress(read("progress") || []);
     setBookmarks(read("bookmarks") || []);
     const useVoice = (id: Speaker) => {
@@ -236,6 +290,7 @@ export default function Home() {
           !codes.every((c) => data.catalog[c]?.length === lexicon(c).length)
         )
           return;
+        setReviews(data.reviews || []);
         applyCatalog(data.audio);
         if (data.supplement?.length === chat.length)
           setSupplement(data.supplement);
@@ -244,6 +299,10 @@ export default function Home() {
       .catch(() => {});
     setPaused(window.matchMedia("(prefers-reduced-motion: reduce)").matches);
     const params = new URLSearchParams(location.search);
+    if (params.has("start")) {
+      setPanel("Bắt đầu học");
+      history.replaceState(null, "", "/");
+    }
     if (params.has("login")) {
       setPanel("Thông tin cá nhân");
       if (params.get("login") === "error")
@@ -258,7 +317,12 @@ export default function Home() {
       .then(async (data) => {
         if (signal.aborted) return;
         setAccount(data);
-        if (!data.user) return;
+        if (!data.user) {
+          setReady(true);
+          return;
+        }
+        setDrafts({});
+        setMore([]);
         setProgress([]);
         setBookmarks([]);
         useVoice("vi-north");
@@ -267,15 +331,10 @@ export default function Home() {
           if (!res.ok) throw Error();
           const remote = await res.json();
           if (signal.aborted) return;
+          setDrafts(remote.drafts || {});
+          setMore(remote.words || []);
           setBookmarks(remote.bookmarks);
-          const local = read("bookmarks");
-          if (Array.isArray(local))
-            setGuestWords(
-              local.filter(
-                (id) =>
-                  typeof id === "string" && !remote.bookmarks.includes(id),
-              ),
-            );
+          setReady(true);
           setProgress(remote.progress);
           useVoice(remote.voice || "vi-north");
         } catch {
@@ -284,7 +343,10 @@ export default function Home() {
         }
       })
       .catch(() => {
-        if (!signal.aborted) setError("Chưa kết nối được máy chủ.");
+        if (!signal.aborted) {
+          setError("Chưa kết nối được máy chủ.");
+          setReady(true);
+        }
       });
     function outside(e: PointerEvent) {
       if (!header.current?.contains(e.target as Node)) setMenu("");
@@ -301,17 +363,48 @@ export default function Home() {
       document.removeEventListener("keydown", esc);
     };
   }, []);
+  useEffect(() => {
+    if (!ready) return;
+    const params = new URLSearchParams(location.search);
+    const id = params.get("resume") || "";
+    const language = (id.slice(0, 2) || params.get("book")) as Lang;
+    if (!codes.includes(language)) return;
+    choose(language);
+    if (
+      /^[a-z]{2}-[0-9]-review$/.test(id) &&
+      languages[language].levels[Number(id[3])]
+    ) {
+      setLevel(Number(id[3]));
+      setPanel("Ôn từ theo chủ đề");
+    } else if (id === "ja-school") setPanel("Tiếng Nhật học đường");
+    else if (
+      /^[a-z]{2}-[0-9]-[0-3]$/.test(id) &&
+      languages[language].levels[Number(id[3])]
+    ) {
+      setLevel(Number(id[3]));
+      save(language + ".level", Number(id[3]));
+      setSkill(Number(id[5]));
+      setPanel("Bài tập");
+    } else if (params.has("book")) setPanel("Sổ tay");
+    history.replaceState(null, "", "/");
+  }, [ready]);
   function sync(
     change: Record<string, unknown>,
     onSuccess?: () => void,
     onFailure?: () => void,
   ) {
+    const slot = change.kind === "checkpoint" ? String(change.id) : "";
+    if (slot) waiting.current.set(slot, change);
+    setWriting((n) => n + 1);
     pending.current = pending.current
       .then(async () => {
+        if (slot && waiting.current.get(slot) !== change) return;
+        if (slot) waiting.current.delete(slot);
         const res = await fetch("/api/study", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify(change),
+          keepalive: true,
         });
         if (!res.ok) throw Error();
         setSyncMessage("");
@@ -322,7 +415,8 @@ export default function Home() {
         setSyncMessage(
           "Chưa lưu được trên tài khoản. Hãy kiểm tra kết nối và thử lại.",
         );
-      });
+      })
+      .finally(() => setWriting((n) => n - 1));
   }
   const speaker = code === "vi" ? voice : code;
   function chooseRegion(id: Speaker) {
@@ -352,6 +446,16 @@ export default function Home() {
   function open(p: Panel | null) {
     setLookup(null);
     setMenu("");
+    if (p === "Thông tin cá nhân" && !account?.user) p = "Đăng nhập";
+    if (p === "Thông tin cá nhân" && account?.user) {
+      void pending.current.then(() => location.assign("/ca-nhan"));
+      return;
+    }
+    if (p === "Bắt đầu học") setSelected(false);
+    setTrail((old) =>
+      p && panel && panel !== p ? [...old, panel] : p ? old : [],
+    );
+    setMouth(false);
     setPanel(p);
     stopVoice();
   }
@@ -376,18 +480,34 @@ export default function Home() {
     setQuery(t);
     open("Từ điển");
   }
-  function importWords() {
-    setSaving(true);
-    sync(
-      { kind: "import", entries: guestWords },
-      () => {
-        setBookmarks((old) => Array.from(new Set([...old, ...guestWords])));
-        setGuestWords([]);
-        save("bookmarks", []);
-        setSaving(false);
-      },
-      () => setSaving(false),
-    );
+  function checkpoint(id: string, state?: Draft) {
+    const values = { ...drafts };
+    if (state) values[id] = state;
+    else delete values[id];
+    setDrafts(values);
+    if (
+      (state?.done || !state) &&
+      id !== "ja-school" &&
+      !id.endsWith("-review")
+    ) {
+      const next = state
+        ? Array.from(new Set([...progress, id]))
+        : progress.filter((x) => x !== id);
+      setProgress(next);
+      if (!account?.user) save("progress", next);
+    }
+    if (account?.user) {
+      sync({ kind: state ? "checkpoint" : "reset", id, state });
+    } else save("drafts", values);
+  }
+  useEffect(() => {
+    if (ready && panel === "Bài tập" && !drafts[lesson])
+      checkpoint(lesson, { pos: 0, answer: "", correct: false });
+  }, [panel, lesson, ready]);
+  function reset(id: string) {
+    if (!confirm("Xóa tiến độ của bài này và học lại từ đầu?")) return;
+    checkpoint(id);
+    setRevision((x) => x + 1);
   }
   function toggle(w: Entry) {
     const id = code + w.word;
@@ -395,6 +515,12 @@ export default function Home() {
       ? bookmarks.filter((x) => x !== id)
       : [...bookmarks, id];
     setBookmarks(b);
+    if ("language" in w) {
+      const next = more.filter((item) => item.language + item.word !== id);
+      if (b.includes(id)) next.push(w as Extended);
+      setMore(next);
+      if (!account?.user) save("extended", next);
+    }
     if (account?.user) {
       setSaving(true);
       sync(
@@ -402,6 +528,7 @@ export default function Home() {
         () => setSaving(false),
         () => {
           setBookmarks(bookmarks);
+          setMore(more);
           setSaving(false);
         },
       );
@@ -521,7 +648,7 @@ export default function Home() {
   }
   function dictionaryContent() {
     const term = (lookup ?? query).trim();
-    const matches = term ? searchEntries(entries, term, code) : all;
+    const matches = term ? search.matches : all;
     return (
       <>
         {searchBox(true)}
@@ -534,7 +661,14 @@ export default function Home() {
           Tra “{term || current.word}” trên {lang.dict}
           <ExternalLink size={16} />
         </a>
-        {!matches.length && (
+        <p>
+          <a className="link" href="/nguon-tu-dien" target="_blank">
+            Nguồn từ điển · EN là nghĩa tiếng Anh
+          </a>
+        </p>
+        {search.loading && <small>Đang tra…</small>}
+        {search.error && <small>Chưa tải được kho mở rộng.</small>}
+        {!matches.length && !search.loading && (
           <p>
             Chưa có từ này trong bài học. Hãy tra thêm trên {lang.dict} qua liên
             kết phía trên.
@@ -566,18 +700,15 @@ export default function Home() {
       <span>
         Luyện {s.toLowerCase()}
         <small>
-          {unit.length} câu · {label}
+          {drafts[key + i] && !drafts[key + i].done
+            ? "Tiếp tục câu " + (drafts[key + i].pos + 1) + "/" + unit.length
+            : unit.length + " câu"}{" "}
+          · {label}
         </small>
       </span>
       {progress.includes(key + i) ? <Check /> : <ChevronRight />}
     </button>
   ));
-  const completed = () => {
-    const p = Array.from(new Set([...progress, key + skill]));
-    setProgress(p);
-    if (account?.user) sync({ kind: "finish", id: code + "-" + level, skill });
-    else save("progress", p);
-  };
   return (
     <div className={"site " + code + (paused ? " paused" : "")}>
       <header ref={header}>
@@ -683,25 +814,14 @@ export default function Home() {
                   " cùng HidroYa."}
             </p>
             <div className="row actions">
-              <button
-                className="primary"
-                onClick={() =>
-                  practice(
-                    Math.max(
-                      0,
-                      skills.findIndex((_, i) => !progress.includes(key + i)),
-                    ),
-                  )
-                }
-              >
-                {done > 0 && done < 4 ? "Học tiếp" : "Bắt đầu học"}{" "}
-                <ArrowRight size={19} />
+              <button className="primary" onClick={() => open("Bắt đầu học")}>
+                Bắt đầu học <ArrowRight size={19} />
               </button>
               <button
                 className="secondary"
                 onClick={() => open("Lộ trình học")}
               >
-                <Map size={19} />
+                <MapIcon size={19} />
                 Lộ trình học
               </button>
             </div>
@@ -803,7 +923,8 @@ export default function Home() {
                       {mark(item)}
                     </div>
                   ))}
-                  {!quickMatches.length && (
+                  {search.loading && <small>Đang tra…</small>}
+                  {!quickMatches.length && !search.loading && (
                     <a
                       className="link"
                       target="_blank"
@@ -896,6 +1017,15 @@ export default function Home() {
       {panel && (
         <Modal
           key={panel}
+          back={
+            trail.length
+              ? () => {
+                  stopVoice();
+                  setPanel(trail.at(-1)!);
+                  setTrail(trail.slice(0, -1));
+                }
+              : undefined
+          }
           motionControl={showJourney && motionControl}
           title={
             panel === "Bài tập"
@@ -946,41 +1076,99 @@ export default function Home() {
             ["Bài tập", "Từ vựng", "Từ điển", "Sổ tay"].includes(panel) &&
             accents}
           {(panel === "Thông tin cá nhân" || panel === "Đăng nhập") && (
-            <>
-              {account?.user && (
-                <section className="saved-account">
-                  <h3>Đã lưu · {bookmarks.length} từ</h3>
-                  <div className="quick">
-                    {codes.map((c) => (
-                      <button
-                        key={c}
-                        onClick={() => {
-                          choose(c);
-                          open("Sổ tay");
-                        }}
-                      >
-                        Tiếng {languages[c].name} ·{" "}
-                        {bookmarks.filter((id) => id.startsWith(c)).length}
-                      </button>
-                    ))}
+            <div className="signin">
+              {account?.user ? (
+                <a className="primary" href="/ca-nhan">
+                  Trang cá nhân
+                </a>
+              ) : (
+                <>
+                  <div className="logo">
+                    <img src="/icon.svg" alt="" />
+                    Hidro<span>Ya</span>
                   </div>
-                  {guestWords.length > 0 && (
-                    <button
-                      className="secondary"
-                      disabled={saving}
-                      onClick={importWords}
-                    >
-                      Nhập {guestWords.length} từ đã lưu trên máy
-                    </button>
-                  )}
-                  {syncMessage && <p role="alert">{syncMessage}</p>}
-                </section>
+                  <h3>Học tiếp trên mọi thiết bị</h3>
+                  <Profile
+                    account={account}
+                    error={error}
+                    update={setAccount}
+                  />
+                  <button className="secondary" onClick={() => open(null)}>
+                    Học thử trước
+                  </button>
+                </>
               )}
-              <Profile account={account} error={error} update={setAccount} />
+            </div>
+          )}
+          {panel === "Bắt đầu học" && (
+            <section className="start-flow">
+              <p>
+                Tiếng {lang.name} · {selected ? "Bước 2/2" : "Bước 1/2"}
+              </p>
+              <h3>Chọn cấp độ {lang.exam}</h3>
+              <div className="step-levels">
+                {lang.levels.map((l, i) => (
+                  <button
+                    key={l}
+                    aria-pressed={selected && i === level}
+                    onClick={() => {
+                      changeLevel(i);
+                      setSelected(true);
+                    }}
+                  >
+                    {l}
+                  </button>
+                ))}
+              </div>
+              {selected ? (
+                <>
+                  <h3>Bạn muốn luyện kỹ năng nào?</h3>
+                  {options}
+                </>
+              ) : (
+                <small>Chọn một cấp độ để xem các kỹ năng.</small>
+              )}
+            </section>
+          )}
+          {syncMessage && <small role="alert">{syncMessage}</small>}
+          {writing > 0 && account?.user && (
+            <small role="status">Đang lưu vào tài khoản…</small>
+          )}
+          {!ready &&
+            (panel === "Bài tập" || panel === "Tiếng Nhật học đường") && (
+              <p>Đang tải tiến độ…</p>
+            )}
+          {panel === "Ôn từ theo chủ đề" && ready && (
+            <>
+              <Review
+                words={pack}
+                locale={lang.voice}
+                draft={drafts[reviewId]}
+                save={(value) => checkpoint(reviewId, value)}
+                lookup={setLookup}
+              />
+              {drafts[reviewId] && (
+                <button className="link spaced" onClick={() => reset(reviewId)}>
+                  Học lại từ đầu
+                </button>
+              )}
             </>
           )}
-          {panel === "Tiếng Nhật học đường" && code === "ja" && (
-            <SchoolReview lines={supplement} />
+          {panel === "Tiếng Nhật học đường" && code === "ja" && ready && (
+            <>
+              <SchoolReview
+                key={revision}
+                lines={supplement}
+                initial={drafts["ja-school"]}
+                checkpoint={(d) => checkpoint("ja-school", d)}
+              />
+              <button
+                className="link spaced"
+                onClick={() => reset("ja-school")}
+              >
+                Học lại từ đầu
+              </button>
+            </>
           )}
           {panel === "Giới thiệu" && (
             <>
@@ -990,10 +1178,10 @@ export default function Home() {
                 rồi viết lại từ vừa học.
               </p>
               <p>
-                Mỗi cấp độ đang có một bài mẫu gồm ba từ. Các bài luyện bổ trợ
-                không mô phỏng điểm thi. Khi đăng nhập, tiến độ, sổ tay và giọng
-                tiếng Việt được đồng bộ theo tài khoản. Khi học thử, dữ liệu
-                được lưu trong trình duyệt.
+                Mỗi cấp có bài luyện bốn kỹ năng và sáu từ ôn theo chủ đề. Các
+                bài luyện bổ trợ không mô phỏng điểm thi. Khi đăng nhập, tiến
+                độ, sổ tay và giọng tiếng Việt được đồng bộ theo tài khoản. Khi
+                học thử, dữ liệu được lưu trong trình duyệt.
               </p>
               {code === "ja" && (
                 <p>
@@ -1017,7 +1205,14 @@ export default function Home() {
           )}
           {panel === "Lộ trình học" && (
             <>
-              <p>Tiếng {lang.name} · Chọn bài để luyện cả bốn kỹ năng.</p>
+              <p>
+                Tiếng {lang.name} · Bài luyện do HidroYa biên soạn. Mỗi cấp có 3
+                từ luyện 4 kỹ năng và 6 từ ôn theo chủ đề.
+              </p>
+              <button className="link" onClick={() => open("Tài liệu ôn thi")}>
+                Xem tài liệu thi <ChevronRight size={16} />
+              </button>
+              <p></p>
               {lang.levels.map((l, i) => (
                 <button
                   key={l}
@@ -1041,7 +1236,11 @@ export default function Home() {
                           progress.includes(code + "-" + i + "-" + j),
                         ).length
                       }
-                      /4 kỹ năng
+                      /4 kỹ năng ·{" "}
+                      {
+                        reviews.find((r) => r.course_id === code + "-" + i)
+                          ?.theme
+                      }
                     </small>
                   </span>
                   <ChevronRight />
@@ -1056,6 +1255,7 @@ export default function Home() {
                 Tiếng {lang.name} · {label} · Hoàn thành {done}/4 kỹ năng
               </p>
               {options}
+              {reviewButton}
               <button className="list" onClick={() => open("Luyện phát âm")}>
                 <Mic />
                 {code === "ja"
@@ -1122,18 +1322,30 @@ export default function Home() {
               }}
             />
           )}
-          {panel === "Bài tập" && (
-            <Practice
-              key={skill}
-              skill={skill}
-              lang={lang}
-              unit={unit}
-              onComplete={completed}
-              next={() =>
-                skill === 3 ? open("Ôn luyện") : practice(skill + 1)
-              }
-              pronounce={() => open("Luyện phát âm")}
-            />
+          {panel === "Bài tập" && ready && (
+            <>
+              <Practice
+                key={lesson + "-" + revision}
+                initial={drafts[lesson]}
+                checkpoint={(d) => checkpoint(lesson, d)}
+                skill={skill}
+                lang={lang}
+                unit={unit}
+
+                next={() =>
+                  skill === 3 ? open("Ôn luyện") : practice(skill + 1)
+                }
+                pronounce={() => setMouth(true)}
+              />
+              <div className="lesson-end">
+                <button className="link" onClick={() => reset(lesson)}>
+                  Học lại từ đầu
+                </button>
+                <button className="link" onClick={() => setMouth(true)}>
+                  Bảng phát âm
+                </button>
+              </div>
+            </>
           )}
           {panel === "Từ vựng" && (
             <>
@@ -1164,15 +1376,42 @@ export default function Home() {
           {panel === "Từ điển" && dictionaryContent()}
         </Modal>
       )}
-      {panel === "Luyện phát âm" && lookup !== null && (
-        <Modal title="Từ điển" close={() => setLookup(null)}>
-          <button className="link lookup-back" onClick={() => setLookup(null)}>
+      {mouth && (
+        <Modal
+          title="Luyện phát âm"
+          close={() => setMouth(false)}
+          back={() => setMouth(false)}
+          motionControl={motionControl}
+        >
+          <button className="link" onClick={() => setMouth(false)}>
             <ChevronLeft size={17} />
-            Quay lại luyện phát âm
+            Quay lại luyện {skills[skill].toLowerCase()}
           </button>
-          {dictionaryContent()}
+          <Pronounce
+            accents={code === "vi" ? accents : null}
+            code={code}
+            onLookup={(w) => {
+              stopVoice();
+              setLookup(w);
+            }}
+          />
         </Modal>
       )}
+      {(mouth || panel === "Luyện phát âm" || panel === "Ôn từ theo chủ đề") &&
+        lookup !== null && (
+          <Modal title="Từ điển" close={() => setLookup(null)}>
+            <button
+              className="link lookup-back"
+              onClick={() => setLookup(null)}
+            >
+              <ChevronLeft size={17} />
+              {panel === "Ôn từ theo chủ đề"
+                ? "Quay lại ôn từ"
+                : "Quay lại luyện phát âm"}
+            </button>
+            {dictionaryContent()}
+          </Modal>
+        )}
     </div>
   );
 }

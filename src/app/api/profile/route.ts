@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { configured, identify, get, put, options, origin } from "@/server";
+import { configured, access, get, put, options, origin } from "@/server";
 import type { User } from "../../profile";
 const json = (data: unknown, status = 200) =>
   NextResponse.json(data, {
@@ -7,11 +7,15 @@ const json = (data: unknown, status = 200) =>
     headers: { "Cache-Control": "private, no-store" },
   });
 const owner = (req: NextRequest) =>
-  identify(req.cookies.get("hy_session")?.value);
+  access(req.cookies.get("hy_session")?.value);
 export async function GET(req: NextRequest) {
-  const id = await owner(req);
   try {
-    return json({ configured, user: id ? await get(id) : undefined });
+    const actor = await owner(req);
+    return json({
+      configured,
+      admin: actor?.admin,
+      user: actor ? await get(actor.id) : undefined,
+    });
   } catch {
     return json({ configured, error: true }, 503);
   }
@@ -28,7 +32,7 @@ export async function PUT(req: NextRequest) {
     req.headers.get("content-type") !== "application/json"
   )
     return json({}, 403);
-  const id = await owner(req);
+  const id = (await owner(req))?.id;
   if (!id) return json({}, 401);
   if (Number(req.headers.get("content-length")) > 240000) return json({}, 413);
   const body = await req.json().catch(() => null);

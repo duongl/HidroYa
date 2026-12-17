@@ -57,7 +57,10 @@ def shot(page, path, full=False):
     assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+1"), path
     assert page.locator('dialog').evaluate_all("ds=>ds.every(e=>e.scrollWidth<=e.clientWidth+1)"), path
     path.parent.mkdir(parents=True, exist_ok=True)
-    page.screenshot(path=path, type="jpeg", quality=94, full_page=full, caret="hide")
+    image = page.screenshot(type="jpeg", quality=94, full_page=full, caret="hide")
+    temp = path.with_suffix(".part")
+    temp.write_bytes(image)
+    temp.replace(path)
 
 
 def album(browser, base, code):
@@ -124,6 +127,12 @@ def album(browser, base, code):
     el(".hero .pause").click()
     add("08-tam-dung", "Tạm dừng hiệu ứng")
     el(".hero .pause").click()
+    el(".actions .primary").click()
+    modal("51-chon-cap", "Bắt đầu học · chọn cấp độ")
+    assert not el(".start-flow .list").count()
+    el(".step-levels button").first.click()
+    modal("52-chon-ky-nang", "Bắt đầu học · chọn kỹ năng")
+    close()
     nav("Giới thiệu")
     modal("09-gioi-thieu", "Giới thiệu")
     close()
@@ -132,6 +141,19 @@ def album(browser, base, code):
     close()
     nav("Ôn luyện")
     modal("11-on-luyen", "Ôn luyện theo cấp độ")
+    el("dialog .list").filter(has_text="Ôn từ theo chủ đề").click()
+    el(".review-word").first.wait_for()
+    modal("56-on-tu", "Ôn sáu từ theo chủ đề")
+    el(".review-word .link").first.click()
+    el(".lookup-back").click()
+    btn("Kiểm tra 6 từ").click()
+    modal("57-kiem-tra-tu","Kiểm tra nghĩa của từ")
+    el(".review .school-options button").first.click()
+    btn("Câu tiếp theo").click()
+    close()
+    nav("Ôn luyện")
+    el("dialog .list").filter(has_text="Ôn từ theo chủ đề").click()
+    assert "2 / 6" in el(".review").inner_text()
     close()
     nav("Tài liệu ôn thi")
     modal("12-tai-lieu", "Tài liệu ôn thi và đề mẫu")
@@ -170,6 +192,9 @@ def album(browser, base, code):
     el(".instant-word").first.wait_for()
     el(".features").evaluate("e=>e.scrollIntoView({behavior:'instant',block:'center'})")
     add("18-tra-nhanh", "Tra từ ngay khi gõ")
+    el(".features input").fill({"ja":"densha","zh":"hao peng","en":"butterfly","vi":"học sinh"}[code])
+    el(".instant-word").filter(has_text={"ja":"電車","zh":"好朋友","en":"butterfly","vi":"học sinh"}[code]).first.wait_for()
+    add("53-tra-sql","Tra từ trong kho mở rộng")
     el(".features input").fill("")
     home()
     el(".login").click()
@@ -193,6 +218,12 @@ def album(browser, base, code):
             el(".exercise audio").wait_for()
             p.wait_for_timeout(300)
             modal(prefix + "-phat-lai", "Nghe lại bản ghi thử")
+            btn("Khẩu hình").click()
+            el("dialog.pronunciation").wait_for()
+            size(p,1100,950)
+            add("54-quay-lai","Khẩu hình trong bài luyện nói")
+            btn("Quay lại luyện nói").click()
+            el(".exercise audio").wait_for()
         if skill == 3:
             el(".handwriting button").first.click()
             if code in ["ja", "zh"]:
@@ -300,6 +331,7 @@ def album(browser, base, code):
         el(".privacy article").wait_for()
         size(p, 920, 1100)
         add("50-quyen-rieng-tu", "Quyền riêng tư", True)
+    photos.append(("55-cham-giong","Chấm giọng bằng Whisper trên thiết bị"))
     p.context.close()
     lines = ["# Tiếng " + NAMES[code], "", "[Tất cả chủ đề](../README.md)", "",
              "Chọn ảnh để xem kích thước gốc. Các thao tác ghi âm dùng tín hiệu thử của Chrome.", ""]
@@ -314,12 +346,12 @@ def account_demo(browser, base):
                          device_scale_factor=1.5, locale="vi-VN")
     p.set_default_timeout(8000)
     user = dict(name="Học viên minh họa", birthday="", phone="", citizen="", address="", avatar="")
-    p.route("**/api/profile", lambda r: r.fulfill(json={"configured": True, "user": user}))
+    p.route("**/api/profile", lambda r: r.fulfill(json={"configured": True, "user": user,"admin":True}))
     saved = {"ja桜", "enbook"}
 
     def study(route):
         if route.request.method == "GET":
-            route.fulfill(json={"bookmarks": sorted(saved), "progress": []})
+            route.fulfill(json={"bookmarks": sorted(saved), "progress": ["ja-0-0","zh-0-2"],"drafts":{"ja-0-1":{"pos":1},"zh-0-3":{"pos":2}}})
             return
         change = route.request.post_data_json
         if change["kind"] == "import":
@@ -336,21 +368,30 @@ def account_demo(browser, base):
     p.goto(base, wait_until="networkidle")
     p.locator(".login").click()
     p.locator(".saved-account .secondary").wait_for()
-    height = p.locator("dialog").evaluate("d=>d.scrollHeight")
-    size(p, 720, max(900, math.ceil((height+10)/.88)))
-    shot(p, ROOT / "minh-hoa/01-tai-khoan.jpg")
+    size(p,1140,1000)
+    shot(p, ROOT / "minh-hoa/01-tai-khoan.jpg",True)
+    size(p,393,852)
+    shot(p, ROOT / "minh-hoa/03-ca-nhan-mobile.jpg",True)
+    p.get_by_role("button",name="Chỉnh sửa").click()
+    shot(p, ROOT / "minh-hoa/04-chinh-sua.jpg",True)
+    p.get_by_role("button",name="Đóng chỉnh sửa").click()
     p.locator(".saved-account .secondary").click()
-    p.get_by_text("Đã lưu · 4 từ", exact=True).wait_for()
+    p.get_by_text("Tiếng Trung · 1 từ",exact=True).wait_for()
     assert saved == {"ja桜", "enbook", "zh爬山", "vikhăn"}
-    p.reload(wait_until="networkidle")
-    p.locator(".login").click()
-    p.locator(".saved-account .quick button").filter(has_text="Tiếng Trung · 1").click()
+    p.locator(".saved-account .list").filter(has_text="Tiếng Trung").click()
     p.locator("dialog").get_by_text("爬山", exact=True).wait_for()
     size(p, 720, 900)
     shot(p, ROOT / "minh-hoa/02-so-tay.jpg")
     with p.expect_response(lambda r: r.url.endswith("/api/study") and r.request.method == "POST"):
         p.locator("dialog").get_by_role("button", name="Bỏ lưu từ").click()
     assert "zh爬山" not in saved
+    p.route("**/api/admin*",lambda r:r.fulfill(json={"more":False,"accounts":[dict(id="demo000"+str(i),created="2026-12-06",name=n,admin=i==0,locked=i==2,drafts=[dict(lesson="ja-1-2",pos=2,date="2026-12-10")],finished=[dict(lesson="zh-0-0",count=1,date="2026-12-09")]) for i,n in enumerate(["Quản trị viên minh họa","Học viên A","Học viên B"])]}))
+    size(p,1080,930)
+    p.goto(base+"/admin",wait_until="networkidle")
+    p.locator("details summary").nth(1).click()
+    shot(p,ROOT/"minh-hoa/05-quan-tri.jpg",True)
+    size(p,393,852)
+    shot(p,ROOT/"minh-hoa/06-quan-tri-mobile.jpg",True)
     p.context.close()
 
 

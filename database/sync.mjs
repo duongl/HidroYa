@@ -22,7 +22,7 @@ if (
   start < 0 ||
   end <= start ||
   !sql.includes("create schema if not exists hidroya;") ||
-  /^\s*(drop|truncate|delete|update|insert into hidroya\.(profiles|progress|bookmarks|saved_glossary|preferences))\b/im.test(
+  /^\s*(drop|truncate|delete|update|insert into hidroya\.(account_access|checkpoints|saved_lexicon|profiles|progress|bookmarks|saved_glossary|preferences))\b/im.test(
     sql,
   )
 )
@@ -33,16 +33,42 @@ const names = db
   .prepare("select name from sqlite_master where type='table'")
   .all()
   .map((r) => r.name);
+const release = db.prepare("select * from lexicon_release").get();
+const [base, bulk] = script.split(
+  "-- DICT " + release.digest + " " + release.total + "\n",
+);
+if (!bulk) throw Error("SQL và SQLite khác phiên bản");
+const [inserts, indexes] = bulk.split("\n-- END DICT");
 db.close();
 const pg = pool();
 let client;
 try {
   client = await pg.connect();
   await client.query(
-    "begin; set local lock_timeout='5s'; set local statement_timeout='20s';",
+    "begin; set local lock_timeout='5s'; set local statement_timeout='120s';",
   );
   for (let i = 1; i <= 2; i++) {
-    const results = await client.query(script);
+    const results = await client.query(base);
+    const check = await client.query(
+      "select digest,total,(select count(*) from hidroya.lexicon) as actual from hidroya.lexicon_release where id=1",
+    );
+    const meta = check.rows[0];
+    if (
+      meta?.digest !== release.digest ||
+      Number(meta.actual) < release.total
+    ) {
+      for (const batch of inserts.split(/(?=^insert into hidroya\.lexicon)/m)) {
+        if (batch.trim()) results.push(await client.query(batch));
+      }
+    }
+    await client.query(indexes);
+    if (
+      Number(
+        (await client.query("select count(*) as n from hidroya.lexicon"))
+          .rows[0].n,
+      ) < release.total
+    )
+      throw Error("Thiếu từ");
     const changed = results
       .filter((r) => r.command === "INSERT")
       .reduce((n, r) => n + r.rowCount, 0);

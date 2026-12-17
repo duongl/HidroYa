@@ -1,5 +1,6 @@
 import localFont from "next/font/local";
 import "./style.css";
+import "./dashboard.css";
 const font = localFont({
   src: [
     { path: "./fonts/Montserrat-Medium.woff2", weight: "500" },

@@ -22,10 +22,19 @@ function shuffle(lines: Line[]) {
   return order;
 }
 
-export function SchoolReview({ lines }: { lines: Line[] }) {
-  const [order, setOrder] = useState(() => shuffle(lines));
-  const [answers, setAnswers] = useState<number[]>([]);
-  const [choice, setChoice] = useState<number | null>(null);
+import type { Draft } from "@/study";
+export function SchoolReview({
+  lines,
+  initial,
+  checkpoint,
+}: {
+  lines: Line[];
+  initial?: Draft;
+  checkpoint: (state: Draft) => void;
+}) {
+  const [order, setOrder] = useState(() => initial?.order ?? shuffle(lines));
+  const [answers, setAnswers] = useState<number[]>(initial?.answers ?? []);
+  const [choice, setChoice] = useState<number | null>(initial?.choice ?? null);
   const step = answers.length;
   const done = step === order.length;
   const target = order[step];
@@ -35,6 +44,13 @@ export function SchoolReview({ lines }: { lines: Line[] }) {
     if (choice === null) return;
     stopVoice();
     setAnswers([...answers, choice]);
+    checkpoint({
+      pos: step + 1,
+      answers: [...answers, choice],
+      order,
+      choice: null,
+      done: step + 1 === order.length,
+    });
     setChoice(null);
     if (step + 1 < order.length) listen(lines[order[step + 1]].line, "ja-JP");
   }
@@ -59,7 +75,9 @@ export function SchoolReview({ lines }: { lines: Line[] }) {
             className="secondary"
             onClick={() => {
               stopVoice();
-              setOrder(shuffle(lines));
+              const next = shuffle(lines);
+              setOrder(next);
+              checkpoint({ pos: 0, answers: [], order: next, choice: null });
               setAnswers([]);
             }}
           >
@@ -95,7 +113,10 @@ export function SchoolReview({ lines }: { lines: Line[] }) {
                       ? "wrong"
                       : undefined
                 }
-                onClick={() => setChoice(i)}
+                onClick={() => {
+                  setChoice(i);
+                  checkpoint({ pos: step, order, answers, choice: i });
+                }}
               >
                 {translation}
                 {answered && i === target ? (
@@ -145,8 +166,8 @@ export function SchoolReview({ lines }: { lines: Line[] }) {
         </p>
       </details>
       <small>
-        Bài bổ sung do HidroYa biên soạn. Điểm chỉ hiển thị trong lượt ôn này,
-        không cộng vào tiến độ JLPT.
+        Bài bổ sung do HidroYa biên soạn. Điểm tính riêng, không cộng vào tiến
+        độ JLPT.
       </small>
     </div>
   );

@@ -2,7 +2,7 @@
 
 Mở từng album để xem trang chủ trên máy tính và điện thoại, menu, lộ trình, tài liệu, từ điển, sổ tay, các bài tập và bảng phát âm. Tên tệp bắt đầu bằng số để dễ so sánh cùng một thao tác giữa bốn ngôn ngữ.
 
-| [Tiếng Nhật · 52 ảnh](nhat/README.md) | [Tiếng Trung · 50 ảnh](trung/README.md) | [Tiếng Anh · 49 ảnh](anh/README.md) | [Tiếng Việt · 51 ảnh](viet/README.md) |
+| [Tiếng Nhật · 59 ảnh](nhat/README.md) | [Tiếng Trung · 57 ảnh](trung/README.md) | [Tiếng Anh · 56 ảnh](anh/README.md) | [Tiếng Việt · 58 ảnh](viet/README.md) |
 | --- | --- | --- | --- |
 | ![Nhật](nhat/01-bia.jpg) | ![Trung](trung/01-bia.jpg) | ![Anh](anh/01-bia.jpg) | ![Việt](viet/01-bia.jpg) |
 
@@ -19,11 +19,19 @@ Mở từng album để xem trang chủ trên máy tính và điện thoại, me
 | **[Luyện nói và nghe lại](anh/21-noi-phat-lai.jpg)** | **[Nghe giọng miền Nam](viet/13-giong-nam.jpg)** |
 | ![Luyện nói tiếng Anh](anh/21-noi-phat-lai.jpg) | ![Chọn giọng tiếng Việt](viet/13-giong-nam.jpg) |
 
+## Tính năng mới
+
+| [Tài khoản trên điện thoại](minh-hoa/03-ca-nhan-mobile.jpg) | [Chỉnh sửa hồ sơ](minh-hoa/04-chinh-sua.jpg) | [Quản trị trên điện thoại](minh-hoa/06-quan-tri-mobile.jpg) |
+| --- | --- | --- |
+| ![Cá nhân](minh-hoa/03-ca-nhan-mobile.jpg) | ![Chỉnh sửa](minh-hoa/04-chinh-sua.jpg) | ![Quản trị](minh-hoa/06-quan-tri-mobile.jpg) |
+
+[Quản lý tài khoản trên máy tính](minh-hoa/05-quan-tri.jpg) · [Bắt đầu học](trung/51-chon-cap.jpg) · [Chọn kỹ năng](anh/52-chon-ky-nang.jpg) · [Tra Pinyin](trung/53-tra-sql.jpg) · [Quay lại bài nói](viet/54-quay-lai.jpg) · [Chấm giọng](anh/55-cham-giong.jpg) · [Ôn theo chủ đề](nhat/56-on-tu.jpg) · [Kiểm tra nghĩa](viet/57-kiem-tra-tu.jpg)
+
 ## Phạm vi
 
-202 ảnh chụp từ [website công khai](https://hidroya.vercel.app) trong phiên khách, bao gồm các nhóm từ vựng của 26 cấp độ và hướng luyện thi. Các bài tập dùng lượt học mẫu. Mic dùng tín hiệu thử của Chrome. Phần video chỉ chụp giao diện HidroYa. [Trang quyền riêng tư](nhat/50-quyen-rieng-tu.jpg) dùng chung cho bốn ngôn ngữ.
+230 ảnh chụp giao diện [HidroYa](https://hidroya.vercel.app) trong phiên khách, bao gồm các nhóm từ vựng của 26 cấp độ và hướng luyện thi. Các bài tập dùng lượt học mẫu. Mic dùng tín hiệu thử của Chrome. Các ảnh chấm giọng dùng âm thanh mẫu trong bài đưa qua Whisper trên máy. Điểm chỉ minh họa kết quả nhận diện. Phần video chỉ chụp giao diện HidroYa. [Trang quyền riêng tư](nhat/50-quyen-rieng-tu.jpg) dùng chung cho bốn ngôn ngữ.
 
-Hai ảnh [tài khoản](minh-hoa/01-tai-khoan.jpg) và [sổ tay sau khi nhập](minh-hoa/02-so-tay.jpg) dùng hồ sơ giả lập trong trình duyệt. Không có thông tin cá nhân, màn hình chọn tài khoản Google hay nội dung riêng của học viên. Cộng thêm bốn ảnh PNG gốc, thư viện có 208 ảnh.
+Các ảnh [tài khoản](minh-hoa/01-tai-khoan.jpg) và [sổ tay sau khi nhập](minh-hoa/02-so-tay.jpg) dùng hồ sơ giả lập trong trình duyệt. Không có thông tin cá nhân, màn hình chọn tài khoản Google hay nội dung riêng của học viên. Cộng thêm bốn ảnh PNG gốc, thư viện có 240 ảnh.
 
 ## Chụp lại
 
@@ -32,6 +40,7 @@ Cài Python, Chrome và thư viện Playwright. Từ thư mục gốc của dự
 ```powershell
 python -m pip install playwright
 python scripts/capture_pr.py
+python scripts/capture_speech.py https://hidroya.vercel.app
 ```
 
 Thêm `--lang ja`, `--lang zh`, `--lang en`, `--lang vi` hoặc `--lang demo` để chụp riêng một nhóm. Dùng `--local` khi kiểm tra bản dựng ở cổng 3000. Tệp cùng tên được ghi lại. Luôn kiểm tra ảnh trước khi commit.

@@ -5,7 +5,10 @@ const config: NextConfig = {
     useTypeScriptCli: process.platform !== "win32",
     cpus: 2,
   },
-  outputFileTracingIncludes: { "/api/catalog": ["./database/catalog.sqlite"] },
+  outputFileTracingIncludes: {
+    "/api/dictionary": ["./database/catalog.sqlite"],
+    "/api/catalog": ["./database/catalog.sqlite"],
+  },
   devIndicators: false,
   poweredByHeader: false,
   turbopack: { root: process.cwd() },

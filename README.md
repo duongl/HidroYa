@@ -4,7 +4,7 @@
 
 ## Khám phá HidroYa
 
-[Học thử trên website](https://hidroya.vercel.app) · [Thư viện 208 ảnh](assets/pr/README.md) · [Gợi ý bài đăng Facebook](assets/pr/bai-dang.txt)
+[Học thử trên website](https://hidroya.vercel.app) · [Thư viện 240 ảnh](assets/pr/README.md) · [Gợi ý bài đăng Facebook](assets/pr/bai-dang.txt)
 
 | [Tiếng Nhật](assets/pr/nhat/README.md) | [Tiếng Trung](assets/pr/trung/README.md) |
 | --- | --- |
@@ -26,6 +26,23 @@
 
 </details>
 
+## Từ điển và bài học mới
+
+| [Trang cá nhân](https://hidroya.vercel.app/ca-nhan) | [Quản lý tài khoản](https://hidroya.vercel.app/admin) |
+| --- | --- |
+| ![Trang cá nhân với hồ sơ minh họa](assets/pr/minh-hoa/01-tai-khoan.jpg) | ![Trang quản trị với học viên giả lập](assets/pr/minh-hoa/05-quan-tri.jpg) |
+| **Bắt đầu học** | **Ôn theo chủ đề** |
+| ![Chọn cấp rồi chọn kỹ năng](assets/pr/trung/52-chon-ky-nang.jpg) | ![Ôn sáu từ tiếng Nhật](assets/pr/nhat/56-on-tu.jpg) |
+| **Tra Pinyin** | **Chấm giọng tại máy** |
+| ![Tra hao peng](assets/pr/trung/53-tra-sql.jpg) | ![Chấm câu mẫu](assets/pr/anh/55-cham-giong.jpg) |
+
+- Chọn **Bắt đầu học**, chọn cấp rồi chọn Nghe, Nói, Đọc hoặc Viết. Trong **Lộ trình học**, chọn một cấp và mở **Ôn từ theo chủ đề**. Mỗi nhóm gồm sáu mục tra từ SQL với nghĩa do HidroYa chọn. 26 nhóm có 156 câu ôn. Đây là bài tự soạn. Mục Tài liệu ôn thi liên kết tới nguồn bên ngoài.
+- **Cá nhân** tập hợp bài đang học, bài đã hoàn thành và sổ tay. Chọn **Chỉnh sửa** để sửa hồ sơ. Khi đổi thiết bị, hãy đợi đồng bộ rồi đăng nhập cùng tài khoản. **Học lại từ đầu** xóa tiến độ của đúng bài sau khi xác nhận. Bài viết lưu đáp án hiện tại, bài ôn lưu thứ tự và lựa chọn. Bản ghi, lời nhận diện và nét bút thô không lưu trong SQL.
+- **Quản trị** hiển thị tên, mã, trạng thái, thời điểm tham gia và tiến độ, cho phép khóa và mở lại tài khoản học viên. API kiểm tra vai trò trong `hidroya.account_access` mỗi lần truy cập. Tài khoản mới mặc định là học viên. Khi dựng dự án riêng, chủ cơ sở dữ liệu xác minh đúng mã chủ sở hữu, rồi cấp vai trò `admin` cho hồ sơ tương ứng bằng kết nối riêng. Kho mã không lưu danh sách quản trị viên.
+- Trong bài Nói, chọn **Ghi âm thử → Dừng ghi → Chấm giọng**. Chrome tải [Transformers.js](https://huggingface.co/docs/transformers.js/) và [Whisper Tiny đa ngôn ngữ](https://huggingface.co/Xenova/whisper-tiny) lần đầu. Web Worker chạy trên thiết bị. Ghi lại hoặc rời câu sẽ bỏ âm thanh. Trở về từ Khẩu hình giữ nguyên câu và bản ghi. Điểm dựa trên khoảng cách chỉnh sửa từ, có tính từ thừa. Chữ xanh ✓ khớp mẫu, đỏ × cần kiểm tra. Mô hình có thể nghe nhầm, đặc biệt với từ đồng âm. Điểm không đo độ chính xác từng âm vị.
+- [Kho tra cứu](https://hidroya.vercel.app/nguon-tu-dien) gồm 121.815 mục Trung, 216.411 Nhật, 119.364 Anh và 42.424 Việt. Dữ liệu rút gọn từ [CC-CEDICT do MDBG phát hành](https://www.mdbg.net/chinese/dictionary?page=cc-cedict), [JMdict của EDRDG qua jmdict-simplified](https://github.com/scriptin/jmdict-simplified) và [Wiktionary tiếng Việt](https://vi.wiktionary.org/) qua [Kaikki, Wiktextract](https://kaikki.org/viwiktionary/). Dữ liệu chuyển đổi theo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Gộp từ trùng, chuẩn hóa Pinyin và rút gọn nghĩa. Nhãn EN chỉ nghĩa tiếng Anh. Các mục đa nghĩa có thể thiếu cách đọc hoặc nghĩa phụ.
+- `database/lexicon.jsonl.gz` là nguồn nén cho bản dựng, `database/review.json` chứa nhóm ôn và nghĩa đã chọn. Khi muốn lấy bản từ điển mới, cài Python 3 và requests, tạo thư mục tmp rồi chạy `python scripts/download_dict.py` và `python scripts/lexicon.py`. Kiểm tra dữ liệu và giấy phép trước khi cập nhật bản dựng.
+
 ## Chạy trên máy
 
 Dùng Node.js 24 và npm. Tại thư mục dự án, chạy `npm ci`, sau đó `npm run dev` và mở [localhost](http://localhost:3000). Khi phụ thuộc đã được cài, có thể bỏ qua bước đầu. Chạy `npm run build` rồi `npm start` để xem bản production.
@@ -33,15 +50,15 @@ Dùng Node.js 24 và npm. Tại thư mục dự án, chạy `npm ci`, sau đó `
 - Trong 26 nhóm học, mỗi nhóm có 3 mục từ, ví dụ, lời giải thích và bài tập 4 kỹ năng. Các nhóm IELTS, TOEIC là hướng luyện thi riêng. HSK 7–9 dùng chung một nhóm. Cấp độ do HidroYa gợi ý, chưa kiểm định từng từ theo danh mục thi.
 - Đổi ngôn ngữ bằng bộ chọn trên đầu trang. Chọn **Luyện phát âm** ngay trên trang chủ hoặc qua **Ôn luyện** để mở bảng âm, khẩu hình 3D hoặc 2D và video.
 - Khi chưa đăng nhập, tiến độ, sổ tay và giọng đọc được lưu trên trình duyệt. Sau đăng nhập các mục này dùng dữ liệu tài khoản riêng trên Supabase. Bản ghi của học viên chỉ phát trên thiết bị. Mic cần localhost hoặc HTTPS. Chọn nút loa cạnh Luyện tập kỹ năng để nghe thử OmniVoice.
-- **Tra từ nhanh** hiện tối đa bốn kết quả khi gõ từ, cách đọc hoặc nghĩa. Bấm biểu tượng dấu trang để lưu ngay hoặc chọn một dòng để xem chi tiết. Ngoài 78 từ trong bài, có 346 mục bổ sung từ bảng âm. Có thể tra thêm trên [Jisho](https://jisho.org/), [MDBG](https://www.mdbg.net/chinese/dictionary), [Cambridge](https://dictionary.cambridge.org/dictionary/english-vietnamese/) và [Wiktionary](https://vi.wiktionary.org/).
+- **Tra từ nhanh** hiện tối đa bốn kết quả khi gõ từ, cách đọc hoặc nghĩa. Bấm biểu tượng dấu trang để lưu ngay hoặc chọn một dòng để xem chi tiết. Ngoài 78 từ trong bài và 346 mục từ bảng âm, kho SQL có 500.014 mục, một số trùng với từ bài học. Có thể tra thêm trên [Jisho](https://jisho.org/), [MDBG](https://www.mdbg.net/chinese/dictionary), [Cambridge](https://dictionary.cambridge.org/dictionary/english-vietnamese/) và [Wiktionary](https://vi.wiktionary.org/).
 - **Từ vựng hôm nay** chọn ngẫu nhiên khi tải trang hoặc đổi cấp độ, tránh lặp lựa chọn ngẫu nhiên trước đó trong cùng nhóm. Chọn **Nghe thử giọng** để nghe mẫu hoặc đổi vùng tiếng Việt.
-- Sau khi đăng nhập Google, mở **Cá nhân → Đã lưu** rồi chọn ngôn ngữ. Dùng nút **Nhập từ đã lưu trên máy** để chuyển sổ tay khách vào tài khoản đang mở. Các từ lưu khi đã đăng nhập tự đồng bộ với Supabase. Xem [quyền riêng tư](https://hidroya.vercel.app/quyen-rieng-tu).
-- Ở tiếng Nhật, vào **Bổ sung → Tiếng Nhật học đường** từ trang chủ, Ôn luyện hoặc Lộ trình học. Bài “Gặp bạn ở trường” có bốn câu nghe, phần chọn nghĩa và hội thoại song ngữ. Điểm chỉ tính trong lượt ôn, độc lập với JLPT N5–N1. HidroYa tự soạn bài để học kèm [日本語大好き 1 · 愛學日本語](https://www.jlbooks.com.tw/book/book_more.asp?Booksid=1367), chưa đối chiếu nội dung từng trang sách.
+- Sau khi đăng nhập Google, mở **Cá nhân → Sổ tay** rồi chọn ngôn ngữ. Dùng nút **Nhập từ đã lưu trên máy** để chuyển sổ tay khách vào tài khoản đang mở. Các từ lưu khi đã đăng nhập tự đồng bộ với Supabase. Xem [quyền riêng tư](https://hidroya.vercel.app/quyen-rieng-tu).
+- Ở tiếng Nhật, vào **Bổ sung → Tiếng Nhật học đường** từ trang chủ, Ôn luyện hoặc Lộ trình học. Bài “Gặp bạn ở trường” có bốn câu nghe, phần chọn nghĩa và hội thoại song ngữ. Tiến độ lưu riêng, độc lập với JLPT N5–N1. HidroYa tự soạn bài để học kèm [日本語大好き 1 · 愛學日本語](https://www.jlbooks.com.tw/book/book_more.asp?Booksid=1367), chưa đối chiếu nội dung từng trang sách.
 - Nguồn luyện thi gồm [JLPT](https://samplequestions.jlpt.jp/e/index.cgi), [HSK](https://www.chinesetest.cn/), [IELTS](https://ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test), [TOEIC](https://www.ets.org/toeic/test-takers/prepare.html) và [đề mẫu tiếng Việt](https://vietnamesestudies.tdtu.edu.vn/danh-gia-nang-luc-tieng-viet/de-thi-mau).
 
 ## Tra từ, nghe và viết tay
 
-- Trong **Tra từ nhanh** và **Từ điển** tiếng Trung, gõ `nǐ hǎo`, `nihao` hoặc `ni3hao3` để tìm 你好. Có thể thay ü bằng v hoặc u:. Kết quả ưu tiên cách đọc khớp thanh điệu, sau đó mở rộng sang các từ gần giống trong kho.
+- Trong **Tra từ nhanh** và **Từ điển** tiếng Trung, gõ `nǐ hǎo`, `nihao` hoặc `ni3hao3` để tìm 你好. Có thể thay ü bằng v hoặc u:. Kho SQL tra theo tiền tố đã bỏ thanh điệu. Thử `hao peng` để tìm 好朋友.
 - Với cả bốn kỹ năng, chọn **Nghe từ**, **Nghe câu**, **Nghe chậm** hoặc **Nghe cụm từ khác**. Nút loa bên cạnh phương án phát từ tương ứng mà không chọn đáp án. Các bài và từ gợi ý dùng MP3 có sẵn. Cụm tự nhập ngoài kho dùng chức năng đọc của trình duyệt, phụ thuộc giọng được hỗ trợ trên máy.
 - Chọn **Viết → Viết tay**. Viết rời từng chữ bằng ngón tay, bút cảm ứng hoặc chuột rồi chọn một trong năm gợi ý gần nhất. Khi viết tiếng Anh và tiếng Việt, viết chữ thường, thêm dấu và khoảng cách qua các nút. Nét bút được so khớp cục bộ theo hình, hướng và thứ tự, có thể nhận sai khi viết liền hoặc khác mẫu.
 - Chọn **Thứ tự nét** trong bài Nhật hoặc Trung để xem mẫu cho từng chữ của đáp án. Chấm màu đánh dấu điểm bắt đầu. Bấm nút phát hoặc đi từng nét bằng hai mũi tên. Mẫu bao phủ từ trong bài, dùng [KanjiVG](https://kanjivg.tagaini.net/) và [Hanzi Writer Data](https://github.com/chanind/hanzi-writer-data). Xem [nguồn và giấy phép](public/strokes/nguon.txt).
@@ -84,7 +101,7 @@ Khi cập nhật bản cũ, chạy toàn bộ [database/schema.sql](database/sch
 
 ## Kết nối riêng cho HidroYa
 
-Để kiểm tra dự án đã cài đặt, mở **Database → Schema Visualizer** trong Supabase rồi đổi **schema public** thành **hidroya**. Ứng dụng dùng 16 bảng trong schema riêng này. Schema `public` có thể trống. SQL Editor mở với trang soạn thảo trống cũng không cho biết dữ liệu đã được tạo hay chưa.
+Để kiểm tra dự án đã cài đặt, mở **Database → Schema Visualizer** trong Supabase rồi đổi **schema public** thành **hidroya**. Ứng dụng dùng 22 bảng trong schema riêng này. Schema `public` có thể trống. SQL Editor mở với trang soạn thảo trống cũng không cho biết dữ liệu đã được tạo hay chưa.
 
 Có thể chạy truy vấn chỉ đọc sau trong SQL Editor để xem các bảng.
 
@@ -99,7 +116,7 @@ order by tablename;
 
 ### Thiết lập dự án mới
 
-1. Tạo tổ chức và dự án HidroYa ở [Supabase](https://supabase.com/dashboard/organizations). Trong SQL Editor của **dự án mới**, sao chép toàn bộ [database/schema.sql](database/schema.sql) và chạy. Đây là tệp cập nhật tích lũy. Mỗi thay đổi cơ sở dữ liệu phải được thêm vào chính tệp này và chạy lại được trên dữ liệu cũ.
+1. Tạo tổ chức và dự án HidroYa ở [Supabase](https://supabase.com/dashboard/organizations). Trong SQL Editor của **dự án mới**, sao chép toàn bộ [database/schema.sql](database/schema.sql) và chạy. Đây là tệp cập nhật tích lũy cho PostgreSQL, gồm cấu trúc, chỉ mục, quyền và học liệu công khai. Với tệp gần 49 MB, nếu trình soạn thảo giới hạn dung lượng, chạy `psql -v ON_ERROR_STOP=1 -f database/schema.sql` bằng kết nối PostgreSQL đã cấu hình tới đích. Khi chuyển hệ thống, sao lưu và phục hồi riêng hồ sơ, tiến độ, sổ tay, vai trò quản trị và khóa mã hóa qua kênh bảo mật. SQL không chứa tài khoản thật, thông tin OAuth hay tệp âm thanh. Cần mang theo thư mục public. Hệ quản trị khác PostgreSQL cần chuyển cú pháp. Mỗi thay đổi cơ sở dữ liệu phải được thêm vào chính tệp này và chạy lại được trên dữ liệu cũ.
 2. Sao chép `.env.example` thành `.env.local`. Điền `DATABASE_URL` bằng chuỗi PostgreSQL của pooler trong mục Connect. Dùng tài khoản chủ bảng trên server. Mã kết nối xác minh chứng thư TLS. Nếu cần, thêm CA PEM của dự án vào `DATABASE_CA` với các dấu xuống dòng dạng `\n`.
 3. Tạo hai giá trị độc lập cho `SESSION_SECRET` và `PROFILE_KEY`. Chạy lệnh dưới đây **hai lần** và lưu mỗi kết quả trong kho bí mật. Giữ bản sao an toàn của PROFILE_KEY vì thay khóa khi chưa chuyển dữ liệu sẽ khiến hồ sơ cũ không đọc được.
 4. Dùng [Google Cloud](https://console.cloud.google.com/auth/clients) tạo OAuth Client loại Web application cho HidroYa. Khai báo redirect URI là `http://localhost:3000/api/auth/google/callback` khi chạy tại máy và `https://TEN-MIEN/api/auth/google/callback` trên production. Điền `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` và `APP_ORIGIN` đúng giao thức, tên miền và cổng. APP_ORIGIN không bao gồm đường dẫn callback. Nếu ứng dụng Google ở trạng thái thử nghiệm, thêm tài khoản thử vào danh sách được phép.
@@ -116,7 +133,7 @@ HidroYa dùng Google OAuth trực tiếp, PKCE, xác minh ID token và cookie Ht
 Áp dụng cho **mọi lần cập nhật**, kể cả ảnh và tài liệu. Codex thực hiện tuần tự trong phiên làm việc, tự commit và push sau khi kiểm tra thành công.
 
 1. Chạy `npm run db:build` để tạo lại [SQL tích lũy](database/schema.sql) và SQLite. Chỉnh cấu trúc và dữ liệu nguồn trong [trình tạo](database/build.mjs). Nếu tệp tạo ra giống bản cũ, giữ nguyên nội dung. Không chèn mốc thời gian để tạo khác biệt.
-2. Kiểm tra thay đổi SQL, chạy `npm run db:check` rồi các kiểm tra bên dưới. Lệnh kiểm tra chạy SQL hai lần trong một giao dịch và hoàn tác. Bản SQL phải tương thích với website đang chạy, giữ nguyên hồ sơ, sổ tay, tiến độ và giọng đọc.
+2. Kiểm tra thay đổi SQL, chạy `npm run db:check` rồi các kiểm tra bên dưới. Lệnh kiểm tra chạy phần cấu trúc và học liệu hai lần trong một giao dịch rồi hoàn tác. Phần từ điển được bỏ qua khi mã SHA-256 của bản phát hành đã khớp và số dòng đủ. Bản SQL phải tương thích với website đang chạy, giữ nguyên hồ sơ, sổ tay, tiến độ và giọng đọc.
 3. Chạy `npm run db:sync` để đồng bộ lên Supabase HidroYa trước khi phát hành mã phụ thuộc vào bảng mới. Cả hai lệnh chỉ dùng cấu hình máy chủ trong `.env.vercel.local` của HidroYa, kiểm tra dự án đích, RLS và lần chạy thứ hai. Dừng khi có lỗi. Không dùng cấu hình của BenLuc Review.
 4. Kiểm tra bốn chủ đề và màn hình máy tính, máy tính bảng, điện thoại. Cập nhật ảnh liên quan trong `assets/pr`. Soát `git status`, chỉ thêm các tệp thuộc thay đổi, chạy `git diff --cached --check`, tự commit rồi `git push origin main` trên nhánh phát hành. Giữ [kho GitHub](https://github.com/duongl/HidroYa) ở chế độ riêng tư. Tuyệt đối không commit tệp môi trường, JSON OAuth, bản sao lưu hay thông tin người học.
 5. [Vercel](https://vercel.com/duongls-projects/hidroya/deployments) tự triển khai nhánh main. Chờ bản tương ứng sẵn sàng, kiểm tra lại [trang công khai](https://hidroya.vercel.app), đăng nhập, API và âm thanh trên tên miền thật. Xác nhận `/api/catalog` trả về nguồn `postgres`.
@@ -130,7 +147,8 @@ npm run check
 node tests/content.mjs
 node tests/profile.mjs
 node tests/catalog.mjs
+node tests/learning.mjs
 npm run build
 ```
 
-Khi máy chủ đang chạy, dùng `node tests/http.mjs http://localhost:3000` và `node tests/catalog.mjs http://localhost:3000`. Thay địa chỉ bằng `https://hidroya.vercel.app` để kiểm tra bản phát hành. Kiểm thử hồ sơ sử dụng bộ nhớ giả lập, không gọi Google hoặc truy vấn tài khoản Supabase thật.
+Khi máy chủ đang chạy, chạy thêm `node tests/learning.mjs http://localhost:3000`, dùng `node tests/http.mjs http://localhost:3000` và `node tests/catalog.mjs http://localhost:3000`. Thay địa chỉ bằng `https://hidroya.vercel.app` để kiểm tra bản phát hành. Kiểm thử hồ sơ sử dụng bộ nhớ giả lập, không gọi Google hoặc truy vấn tài khoản Supabase thật.

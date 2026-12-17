@@ -8,15 +8,16 @@
     "pg": "^8.23.1",
     "react": "19.3.0",
     "react-dom": "19.3.0",
-    "three": "0.187.0"
+    "three": "0.187.0",
+    "wanakana": "^5.3.1"
   },
   "devDependencies": {
     "@types/node": "^20",
     "@types/pg": "^8.23.1",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "typescript": "^5",
-    "@types/three": "0.187.0"
+    "@types/three": "0.187.0",
+    "typescript": "^5"
   },
   "private": true,
   "scripts": {

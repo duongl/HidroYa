@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { LogIn, LogOut, ShieldCheck } from "lucide-react";
+import { ShieldCheck } from "lucide-react";
 const fields = {
   name: "Họ và tên",
   birthday: "Ngày sinh",
@@ -8,7 +8,7 @@ const fields = {
   address: "Địa chỉ nhà",
 };
 export type User = Record<keyof typeof fields | "avatar", string>;
-export type Account = { configured: boolean; user?: User };
+export type Account = { configured: boolean; admin?: boolean; user?: User };
 async function shrink(file: File) {
   if (
     !["image/png", "image/jpeg", "image/webp"].includes(file.type) ||
@@ -56,7 +56,30 @@ export function Profile({
         {error && <p>{error}</p>}
         {account.configured ? (
           <a className="primary google-login" href="/api/auth/google">
-            <LogIn size={17} />
+            <svg
+              className="google-g"
+              viewBox="0 0 24 24"
+              width="28"
+              height="28"
+              aria-hidden="true"
+            >
+              <path
+                fill="#4285F4"
+                d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.76h3.58c2.1-1.94 3.26-4.8 3.26-8.09Z"
+              />
+              <path
+                fill="#34A853"
+                d="M12 23c2.97 0 5.46-.98 7.3-2.66l-3.58-2.76c-.98.66-2.24 1.05-3.72 1.05-2.86 0-5.29-1.93-6.16-4.53H2.15v2.84A11 11 0 0 0 12 23Z"
+              />
+              <path
+                fill="#FBBC05"
+                d="M5.84 14.1a6.61 6.61 0 0 1 0-4.2V7.06H2.15a11 11 0 0 0 0 9.88Z"
+              />
+              <path
+                fill="#EA4335"
+                d="M12 5.37c1.62 0 3.06.56 4.2 1.64l3.15-3.15A10.58 10.58 0 0 0 12 1a11 11 0 0 0-9.85 6.06L5.84 9.9A6.52 6.52 0 0 1 12 5.37Z"
+              />
+            </svg>
             Tiếp tục với Google
           </a>
         ) : (
@@ -166,18 +189,6 @@ export function Profile({
       <div className="row">
         <button className="primary" disabled={busy}>
           Lưu hồ sơ
-        </button>
-        <button
-          className="link"
-          type="button"
-          onClick={async () => {
-            const r = await fetch("/api/profile", { method: "DELETE" });
-            if (r.ok) location.reload();
-            else setStatus("Chưa đăng xuất được.");
-          }}
-        >
-          <LogOut size={16} />
-          Đăng xuất
         </button>
       </div>
     </form>

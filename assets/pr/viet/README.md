@@ -36,6 +36,14 @@ Chọn ảnh để xem kích thước gốc. Các thao tác ghi âm dùng tín h
 
 [![Tạm dừng hiệu ứng](08-tam-dung.jpg)](08-tam-dung.jpg)
 
+### Bắt đầu học · chọn cấp độ
+
+[![Bắt đầu học · chọn cấp độ](51-chon-cap.jpg)](51-chon-cap.jpg)
+
+### Bắt đầu học · chọn kỹ năng
+
+[![Bắt đầu học · chọn kỹ năng](52-chon-ky-nang.jpg)](52-chon-ky-nang.jpg)
+
 ### Giới thiệu
 
 [![Giới thiệu](09-gioi-thieu.jpg)](09-gioi-thieu.jpg)
@@ -47,6 +55,14 @@ Chọn ảnh để xem kích thước gốc. Các thao tác ghi âm dùng tín h
 ### Ôn luyện theo cấp độ
 
 [![Ôn luyện theo cấp độ](11-on-luyen.jpg)](11-on-luyen.jpg)
+
+### Ôn sáu từ theo chủ đề
+
+[![Ôn sáu từ theo chủ đề](56-on-tu.jpg)](56-on-tu.jpg)
+
+### Kiểm tra nghĩa của từ
+
+[![Kiểm tra nghĩa của từ](57-kiem-tra-tu.jpg)](57-kiem-tra-tu.jpg)
 
 ### Tài liệu ôn thi và đề mẫu
 
@@ -88,6 +104,10 @@ Chọn ảnh để xem kích thước gốc. Các thao tác ghi âm dùng tín h
 
 [![Tra từ ngay khi gõ](18-tra-nhanh.jpg)](18-tra-nhanh.jpg)
 
+### Tra từ trong kho mở rộng
+
+[![Tra từ trong kho mở rộng](53-tra-sql.jpg)](53-tra-sql.jpg)
+
 ### Đăng nhập ở chế độ khách
 
 [![Đăng nhập ở chế độ khách](19-dang-nhap.jpg)](19-dang-nhap.jpg)
@@ -115,6 +135,10 @@ Chọn ảnh để xem kích thước gốc. Các thao tác ghi âm dùng tín h
 ### Nghe lại bản ghi thử
 
 [![Nghe lại bản ghi thử](21-noi-phat-lai.jpg)](21-noi-phat-lai.jpg)
+
+### Khẩu hình trong bài luyện nói
+
+[![Khẩu hình trong bài luyện nói](54-quay-lai.jpg)](54-quay-lai.jpg)
 
 ### Hoàn thành bài nói
 
@@ -207,3 +231,7 @@ Chọn ảnh để xem kích thước gốc. Các thao tác ghi âm dùng tín h
 ### Từ vựng và mẫu câu · 6
 
 [![Từ vựng và mẫu câu · 6](45-mau-cau.jpg)](45-mau-cau.jpg)
+
+### Chấm giọng bằng Whisper trên thiết bị
+
+[![Chấm giọng bằng Whisper trên thiết bị](55-cham-giong.jpg)](55-cham-giong.jpg)

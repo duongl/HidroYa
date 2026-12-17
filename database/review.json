@@ -1,0 +1,808 @@
+[
+  {
+    "code": "ja",
+    "level": 0,
+    "theme": "Quanh em",
+    "words": [
+      [
+        "学校",
+        "Trường học"
+      ],
+      [
+        "先生",
+        "Giáo viên"
+      ],
+      [
+        "電車",
+        "Tàu điện"
+      ],
+      [
+        "駅",
+        "Nhà ga"
+      ],
+      [
+        "雨",
+        "Mưa"
+      ],
+      [
+        "犬",
+        "Chó"
+      ]
+    ]
+  },
+  {
+    "code": "ja",
+    "level": 1,
+    "theme": "Sinh hoạt",
+    "words": [
+      [
+        "家族",
+        "Gia đình"
+      ],
+      [
+        "旅行",
+        "Chuyến du lịch"
+      ],
+      [
+        "地図",
+        "Bản đồ"
+      ],
+      [
+        "料理",
+        "Món ăn, nấu ăn"
+      ],
+      [
+        "病院",
+        "Bệnh viện"
+      ],
+      [
+        "住所",
+        "Địa chỉ"
+      ]
+    ]
+  },
+  {
+    "code": "ja",
+    "level": 2,
+    "theme": "Công việc",
+    "words": [
+      [
+        "予定",
+        "Kế hoạch, dự định"
+      ],
+      [
+        "連絡",
+        "Liên lạc"
+      ],
+      [
+        "必要",
+        "Cần thiết"
+      ],
+      [
+        "残業",
+        "Làm thêm giờ"
+      ],
+      [
+        "会議",
+        "Cuộc họp"
+      ],
+      [
+        "意見",
+        "Ý kiến"
+      ]
+    ]
+  },
+  {
+    "code": "ja",
+    "level": 3,
+    "theme": "Môi trường",
+    "words": [
+      [
+        "環境",
+        "Môi trường"
+      ],
+      [
+        "資源",
+        "Tài nguyên"
+      ],
+      [
+        "汚染",
+        "Ô nhiễm"
+      ],
+      [
+        "対策",
+        "Biện pháp ứng phó"
+      ],
+      [
+        "保護",
+        "Bảo vệ"
+      ],
+      [
+        "責任",
+        "Trách nhiệm"
+      ]
+    ]
+  },
+  {
+    "code": "ja",
+    "level": 4,
+    "theme": "Lập luận",
+    "words": [
+      [
+        "概念",
+        "Khái niệm"
+      ],
+      [
+        "検証",
+        "Kiểm chứng"
+      ],
+      [
+        "仮説",
+        "Giả thuyết"
+      ],
+      [
+        "論理",
+        "Lô-gic"
+      ],
+      [
+        "矛盾",
+        "Mâu thuẫn"
+      ],
+      [
+        "根拠",
+        "Căn cứ, cơ sở"
+      ]
+    ]
+  },
+  {
+    "code": "zh",
+    "level": 0,
+    "theme": "Mọi người",
+    "words": [
+      [
+        "妈妈",
+        "Mẹ"
+      ],
+      [
+        "爸爸",
+        "Bố"
+      ],
+      [
+        "朋友",
+        "Bạn bè"
+      ],
+      [
+        "老师",
+        "Giáo viên"
+      ],
+      [
+        "学生",
+        "Học sinh, sinh viên"
+      ],
+      [
+        "医生",
+        "Bác sĩ"
+      ]
+    ]
+  },
+  {
+    "code": "zh",
+    "level": 1,
+    "theme": "Đi lại",
+    "words": [
+      [
+        "机场",
+        "Sân bay"
+      ],
+      [
+        "车站",
+        "Nhà ga, bến xe"
+      ],
+      [
+        "旅游",
+        "Du lịch"
+      ],
+      [
+        "机票",
+        "Vé máy bay"
+      ],
+      [
+        "宾馆",
+        "Khách sạn"
+      ],
+      [
+        "路",
+        "Đường"
+      ]
+    ]
+  },
+  {
+    "code": "zh",
+    "level": 2,
+    "theme": "Văn phòng",
+    "words": [
+      [
+        "经理",
+        "Người quản lý"
+      ],
+      [
+        "公司",
+        "Công ty"
+      ],
+      [
+        "同事",
+        "Đồng nghiệp"
+      ],
+      [
+        "办公室",
+        "Văn phòng"
+      ],
+      [
+        "会议",
+        "Cuộc họp"
+      ],
+      [
+        "工作",
+        "Công việc"
+      ]
+    ]
+  },
+  {
+    "code": "zh",
+    "level": 3,
+    "theme": "Giao tiếp",
+    "words": [
+      [
+        "交流",
+        "Giao lưu, trao đổi"
+      ],
+      [
+        "解释",
+        "Giải thích"
+      ],
+      [
+        "联系",
+        "Liên lạc"
+      ],
+      [
+        "建议",
+        "Đề nghị, góp ý"
+      ],
+      [
+        "讨论",
+        "Thảo luận"
+      ],
+      [
+        "语言",
+        "Ngôn ngữ"
+      ]
+    ]
+  },
+  {
+    "code": "zh",
+    "level": 4,
+    "theme": "Thiên nhiên",
+    "words": [
+      [
+        "污染",
+        "Ô nhiễm"
+      ],
+      [
+        "能源",
+        "Năng lượng"
+      ],
+      [
+        "资源",
+        "Tài nguyên"
+      ],
+      [
+        "保护",
+        "Bảo vệ"
+      ],
+      [
+        "森林",
+        "Rừng"
+      ],
+      [
+        "气候",
+        "Khí hậu"
+      ]
+    ]
+  },
+  {
+    "code": "zh",
+    "level": 5,
+    "theme": "Kinh tế",
+    "words": [
+      [
+        "政策",
+        "Chính sách"
+      ],
+      [
+        "经济",
+        "Kinh tế"
+      ],
+      [
+        "通货膨胀",
+        "Lạm phát"
+      ],
+      [
+        "贸易",
+        "Thương mại"
+      ],
+      [
+        "投资",
+        "Đầu tư"
+      ],
+      [
+        "财政",
+        "Tài chính công"
+      ]
+    ]
+  },
+  {
+    "code": "zh",
+    "level": 6,
+    "theme": "Lập luận",
+    "words": [
+      [
+        "辩证",
+        "Biện chứng"
+      ],
+      [
+        "推理",
+        "Suy luận"
+      ],
+      [
+        "论证",
+        "Luận chứng"
+      ],
+      [
+        "假设",
+        "Giả thiết"
+      ],
+      [
+        "逻辑",
+        "Lô-gic"
+      ],
+      [
+        "证据",
+        "Bằng chứng"
+      ]
+    ]
+  },
+  {
+    "code": "en",
+    "level": 0,
+    "theme": "Đồ ăn",
+    "words": [
+      [
+        "apple",
+        "Quả táo"
+      ],
+      [
+        "bread",
+        "Bánh mì"
+      ],
+      [
+        "milk",
+        "Sữa"
+      ],
+      [
+        "rice",
+        "Gạo, cơm"
+      ],
+      [
+        "cheese",
+        "Phô mai"
+      ],
+      [
+        "water",
+        "Nước"
+      ]
+    ]
+  },
+  {
+    "code": "en",
+    "level": 1,
+    "theme": "Du lịch",
+    "words": [
+      [
+        "ticket",
+        "Vé"
+      ],
+      [
+        "bicycle",
+        "Xe đạp"
+      ],
+      [
+        "airport",
+        "Sân bay"
+      ],
+      [
+        "train",
+        "Tàu hỏa"
+      ],
+      [
+        "luggage",
+        "Hành lý"
+      ],
+      [
+        "flight",
+        "Chuyến bay"
+      ]
+    ]
+  },
+  {
+    "code": "en",
+    "level": 2,
+    "theme": "Nghề nghiệp",
+    "words": [
+      [
+        "salary",
+        "Tiền lương"
+      ],
+      [
+        "meeting",
+        "Cuộc họp"
+      ],
+      [
+        "career",
+        "Sự nghiệp"
+      ],
+      [
+        "interview",
+        "Phỏng vấn"
+      ],
+      [
+        "colleague",
+        "Đồng nghiệp"
+      ],
+      [
+        "training",
+        "Đào tạo"
+      ]
+    ]
+  },
+  {
+    "code": "en",
+    "level": 3,
+    "theme": "Môi trường",
+    "words": [
+      [
+        "climate",
+        "Khí hậu"
+      ],
+      [
+        "pollution",
+        "Ô nhiễm"
+      ],
+      [
+        "wildlife",
+        "Động vật hoang dã"
+      ],
+      [
+        "conservation",
+        "Sự bảo tồn"
+      ],
+      [
+        "drought",
+        "Hạn hán"
+      ],
+      [
+        "habitat",
+        "Môi trường sống"
+      ]
+    ]
+  },
+  {
+    "code": "en",
+    "level": 4,
+    "theme": "Nghiên cứu",
+    "words": [
+      [
+        "hypothesis",
+        "Giả thuyết"
+      ],
+      [
+        "inference",
+        "Suy luận"
+      ],
+      [
+        "correlation",
+        "Mối tương quan"
+      ],
+      [
+        "analysis",
+        "Sự phân tích"
+      ],
+      [
+        "evidence",
+        "Bằng chứng"
+      ],
+      [
+        "methodology",
+        "Phương pháp luận"
+      ]
+    ]
+  },
+  {
+    "code": "en",
+    "level": 5,
+    "theme": "Tu từ",
+    "words": [
+      [
+        "ambiguity",
+        "Sự mơ hồ"
+      ],
+      [
+        "paradox",
+        "Nghịch lý"
+      ],
+      [
+        "rhetoric",
+        "Thuật hùng biện"
+      ],
+      [
+        "nuance",
+        "Sắc thái tinh tế"
+      ],
+      [
+        "irony",
+        "Sự mỉa mai"
+      ],
+      [
+        "metaphor",
+        "Ẩn dụ"
+      ]
+    ]
+  },
+  {
+    "code": "en",
+    "level": 6,
+    "theme": "Mô tả số liệu",
+    "words": [
+      [
+        "research",
+        "Nghiên cứu"
+      ],
+      [
+        "survey",
+        "Cuộc khảo sát"
+      ],
+      [
+        "statistic",
+        "Số liệu thống kê"
+      ],
+      [
+        "trend",
+        "Xu hướng"
+      ],
+      [
+        "proportion",
+        "Tỷ lệ"
+      ],
+      [
+        "diagram",
+        "Sơ đồ"
+      ]
+    ]
+  },
+  {
+    "code": "en",
+    "level": 7,
+    "theme": "Giao dịch",
+    "words": [
+      [
+        "invoice",
+        "Hóa đơn"
+      ],
+      [
+        "shipment",
+        "Lô hàng vận chuyển"
+      ],
+      [
+        "supplier",
+        "Nhà cung cấp"
+      ],
+      [
+        "budget",
+        "Ngân sách"
+      ],
+      [
+        "contract",
+        "Hợp đồng"
+      ],
+      [
+        "deadline",
+        "Hạn chót"
+      ]
+    ]
+  },
+  {
+    "code": "vi",
+    "level": 0,
+    "theme": "Gia đình",
+    "words": [
+      [
+        "mẹ",
+        "Người phụ nữ trong quan hệ với con mình"
+      ],
+      [
+        "bố",
+        "Người đàn ông trong quan hệ với con mình"
+      ],
+      [
+        "anh",
+        "Con trai sinh trước trong cùng gia đình"
+      ],
+      [
+        "chị",
+        "Con gái sinh trước trong cùng gia đình"
+      ],
+      [
+        "em",
+        "Người con sinh sau trong cùng gia đình"
+      ],
+      [
+        "bà",
+        "Mẹ của bố hoặc mẹ"
+      ]
+    ]
+  },
+  {
+    "code": "vi",
+    "level": 1,
+    "theme": "Đi chợ",
+    "words": [
+      [
+        "chợ",
+        "Nơi họp mua bán hàng hóa"
+      ],
+      [
+        "bánh mì",
+        "Thức ăn làm từ bột mì nướng"
+      ],
+      [
+        "rau",
+        "Cây dùng làm thức ăn, thường ăn lá"
+      ],
+      [
+        "gạo",
+        "Hạt thóc đã xay bỏ vỏ"
+      ],
+      [
+        "cá",
+        "Động vật có vây và mang sống dưới nước"
+      ],
+      [
+        "thịt",
+        "Phần mềm của cơ thể động vật dùng làm thức ăn"
+      ]
+    ]
+  },
+  {
+    "code": "vi",
+    "level": 2,
+    "theme": "Giao thông",
+    "words": [
+      [
+        "đường",
+        "Lối dành cho người và xe đi lại"
+      ],
+      [
+        "cầu",
+        "Công trình bắc qua sông hoặc đường"
+      ],
+      [
+        "bến xe",
+        "Nơi xe khách đón trả người"
+      ],
+      [
+        "xe đạp",
+        "Phương tiện hai bánh chạy bằng sức đạp"
+      ],
+      [
+        "tàu",
+        "Phương tiện chở khách hoặc hàng trên đường sắt hoặc đường thủy"
+      ],
+      [
+        "ga",
+        "Nơi tàu hỏa dừng để đón trả khách"
+      ]
+    ]
+  },
+  {
+    "code": "vi",
+    "level": 3,
+    "theme": "Công sở",
+    "words": [
+      [
+        "nghề nghiệp",
+        "Công việc thường xuyên để kiếm sống"
+      ],
+      [
+        "công ty",
+        "Tổ chức kinh doanh"
+      ],
+      [
+        "nhân viên",
+        "Người làm việc trong cơ quan hoặc doanh nghiệp"
+      ],
+      [
+        "giám đốc",
+        "Người điều hành doanh nghiệp"
+      ],
+      [
+        "hợp đồng",
+        "Thỏa thuận ràng buộc quyền và nghĩa vụ các bên"
+      ],
+      [
+        "tiền lương",
+        "Khoản trả cho người lao động theo thỏa thuận"
+      ]
+    ]
+  },
+  {
+    "code": "vi",
+    "level": 4,
+    "theme": "Văn hóa",
+    "words": [
+      [
+        "văn hóa",
+        "Các giá trị vật chất và tinh thần của một cộng đồng"
+      ],
+      [
+        "truyền thống",
+        "Nếp sống và giá trị truyền qua nhiều thế hệ"
+      ],
+      [
+        "lễ hội",
+        "Sinh hoạt cộng đồng có phần nghi lễ và vui chơi"
+      ],
+      [
+        "phong tục",
+        "Thói quen được cộng đồng duy trì lâu đời"
+      ],
+      [
+        "di sản",
+        "Tài sản hoặc giá trị thế hệ trước để lại"
+      ],
+      [
+        "lịch sử",
+        "Quá trình diễn ra các sự kiện trong quá khứ"
+      ]
+    ]
+  },
+  {
+    "code": "vi",
+    "level": 5,
+    "theme": "Học thuật",
+    "words": [
+      [
+        "giả thuyết",
+        "Nhận định tạm thời cần kiểm chứng"
+      ],
+      [
+        "suy luận",
+        "Rút ra kết luận từ những điều đã biết"
+      ],
+      [
+        "nghiên cứu",
+        "Tìm hiểu có hệ thống để phát hiện tri thức"
+      ],
+      [
+        "luận điểm",
+        "Ý kiến chính cần được chứng minh"
+      ],
+      [
+        "chứng cứ",
+        "Điều dùng làm căn cứ xác nhận sự việc"
+      ],
+      [
+        "phân tích",
+        "Chia đối tượng thành các phần để tìm hiểu"
+      ]
+    ]
+  }
+]

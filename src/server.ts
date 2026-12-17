@@ -97,7 +97,10 @@ export async function get(owner: string): Promise<User> {
     "select encrypted_profile from hidroya.profiles where owner_hash=$1",
     [owner],
   );
-  const buf = Buffer.from(result.rows[0].encrypted_profile, "base64");
+  return decodeProfile(owner, result.rows[0].encrypted_profile);
+}
+export function decodeProfile(owner: string, encrypted: string): User {
+  const buf = Buffer.from(encrypted, "base64");
   const dec = createDecipheriv(
     "aes-256-gcm",
     encryption(),
@@ -108,4 +111,16 @@ export async function get(owner: string): Promise<User> {
   return JSON.parse(
     Buffer.concat([dec.update(buf.subarray(28)), dec.final()]).toString("utf8"),
   );
+}
+
+// Vai trò chỉ được cấp trong cơ sở dữ liệu. Kiểm tra lại cả các phiên đã phát hành.
+export async function access(token?: string) {
+  const id = await identify(token);
+  if (!id) return;
+  const { rows } = await pool().query(
+    "select a.role,a.locked from hidroya.profiles p left join hidroya.account_access a using(owner_hash) where p.owner_hash=$1",
+    [id],
+  );
+  if (!rows.length || rows[0].locked) return;
+  return { id, admin: rows[0].role === "admin" };
 }

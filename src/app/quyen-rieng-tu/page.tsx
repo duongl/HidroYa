@@ -30,7 +30,18 @@ export default function Privacy() {
           Đăng nhập giúp đồng bộ từ đã lưu, tiến độ học và giọng tiếng Việt. Các
           từ đã lưu khi học thử được nhập vào tài khoản khi bạn chọn nhập. Các
           trường thông tin cá nhân và ảnh đại diện đều có thể bỏ trống. Hồ sơ
-          được mã hóa trước khi lưu. Bản ghi luyện nói chỉ phát trên thiết bị.
+          được mã hóa trước khi lưu. Hệ thống lưu câu hiện tại, đáp án viết,
+          điểm khớp gần nhất và các bài đã hoàn thành. Quản trị viên có thể xem
+          tên, bài đã học, tiến độ và khóa truy cập tài khoản. Bạn có thể chọn
+          Học lại từ đầu để xóa tiến độ từng bài.
+        </p>
+        <h2>Luyện nói và tra cứu</h2>
+        <p>
+          Bản ghi và lời nhận diện chỉ nằm trong bộ nhớ của trình duyệt khi
+          luyện câu đó. Ghi lại, chuyển câu hoặc đóng bài sẽ bỏ bản ghi. Khi bấm
+          Chấm giọng, trình duyệt tải thư viện và mô hình Whisper từ jsDelivr và
+          Hugging Face để xử lý ngay trên máy. Từ khóa tra cứu được gửi đến máy
+          chủ để tìm trong từ điển.
         </p>
         <h2>Viết tay và nghe cụm từ</h2>
         <p>

@@ -1,0 +1,368 @@
+.dashboard {
+  padding: 24px 0 80px;
+  line-height: 1.6;
+}
+.dash-wrap {
+  width: min(940px, 92%);
+  margin: auto;
+}
+.dashboard h1 {
+  font-size: clamp(21px, 4vw, 30px);
+  line-height: 1.25;
+  letter-spacing: -0.7px;
+  overflow-wrap: anywhere;
+  color: #22283f;
+}
+.dashboard h2,
+.dash-bar,
+.bio-body,
+.lesson-end {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.dash-bar,
+.lesson-end {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin: 8px 0 22px;
+}
+.dash-bar .link {
+  font-size: 13px;
+}
+.dashboard h2 {
+  font-size: 19px;
+  margin: 0 0 12px;
+  overflow-wrap: anywhere;
+}
+.dashboard h2:not(:first-child) {
+  margin-top: 24px;
+}
+.dashboard h2 svg {
+  color: var(--strong);
+}
+.dashboard .box,
+.bio,
+.stats {
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: white;
+  padding: 24px;
+  box-shadow: 0 6px 32px #28244205;
+  min-width: 0;
+}
+.dashboard .box {
+  display: block;
+}
+.bio {
+  padding: 0;
+  overflow: hidden;
+}
+.cover {
+  height: clamp(105px, 17vw, 188px);
+  background-size: cover;
+  background-position: 70% center;
+}
+.bio-body {
+  padding: 18px 24px;
+  gap: 18px;
+}
+.bio-body .secondary {
+  margin-left: auto;
+  flex-shrink: 0;
+}
+.portrait {
+  display: grid;
+  place-items: center;
+  flex: none;
+  border: 5px solid white;
+  border-radius: 50%;
+  overflow: hidden;
+  background: var(--tint);
+  color: var(--strong);
+  font-weight: 800;
+  font-size: 32px;
+  width: 96px;
+  height: 96px;
+  margin-top: -56px;
+  box-shadow: 0 4px 22px #271b3012;
+}
+.portrait img {
+  width: 100%;
+}
+.dashboard small {
+  display: block;
+  color: #636781;
+  font-size: 13px;
+}
+.edit {
+  max-width: 620px;
+  margin: auto;
+  padding: 0 20px 30px;
+}
+.edit .profile input {
+  min-width: 0;
+  max-width: 100%;
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+.profile input::file-selector-button {
+  border-radius: 24px;
+  border: none;
+  background: var(--tint);
+  color: var(--strong);
+  font: inherit;
+  padding: 7px 12px;
+  cursor: pointer;
+}
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  text-align: center;
+  padding: 18px 0;
+  margin: 18px 0;
+  color: #62657f;
+  font-size: 14px;
+}
+.stats div + div {
+  border-left: 1px solid var(--line);
+}
+.stats b {
+  display: block;
+  color: var(--strong);
+  font-size: 26px;
+  line-height: 1.35;
+}
+.dash-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 18px;
+  align-items: start;
+}
+.dashboard .list {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  margin: 10px 0;
+}
+.dashboard .list:hover {
+  background: var(--tint);
+}
+.dashboard p {
+  color: #62657f;
+  font-size: 14px;
+}
+.dashboard .student {
+  margin: 18px 0;
+}
+.student .dash-bar > div {
+  min-width: 0;
+}
+.student summary {
+  border-radius: 12px;
+  background: var(--tint);
+  padding: 10px 14px;
+  color: var(--strong);
+  cursor: pointer;
+  font-weight: 600;
+}
+.student details p {
+  padding: 10px 6px;
+  border-bottom: 1px solid var(--line);
+}
+dialog.login-modal {
+  max-width: min(92vw, 475px);
+  border-radius: 28px;
+}
+.login-modal .modalTitle {
+  padding: 12px 0 0;
+}
+.login-modal h2 {
+  font-size: 15px;
+}
+.signin {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 14px;
+  padding: 0 0 8px;
+}
+.signin .logo {
+  display: flex;
+  align-items: center;
+  font-size: 25px;
+}
+.signin h3 {
+  margin-top: 6px;
+}
+.signin p,
+.signin small {
+  margin: 0;
+  line-height: 1.65;
+}
+.signin .google-login,
+.signin .secondary {
+  width: 100%;
+  border-radius: 999px;
+  min-height: 48px;
+  padding: 9px 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.signin small {
+  order: 5;
+}
+.google-g {
+  background: white;
+  padding: 4px;
+  border-radius: 50%;
+}
+.top .login {
+  flex-shrink: 0;
+  border-radius: 999px;
+}
+.start-flow h3 {
+  margin: 12px 0;
+}
+.step-levels {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 14px 0 23px;
+}
+.step-levels button,
+.back-link {
+  border-radius: 22px;
+  padding: 10px 16px;
+  background: var(--tint);
+  color: var(--strong);
+  font-weight: 700;
+}
+.step-levels [aria-pressed="true"] {
+  background: var(--strong);
+  color: white;
+}
+.back-link {
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  flex: none;
+  margin-right: 8px;
+}
+.modalTitle h2 {
+  flex: 1;
+}
+.lesson-end {
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+  margin: 20px 0 0;
+}
+.recorder audio {
+  max-width: 100%;
+  width: 100%;
+  margin: 14px 0;
+}
+.recorder small,
+.speech-grade p {
+  margin: 10px 0 0;
+  display: block;
+}
+.speech-grade {
+  background: #fafafd;
+  border-radius: 18px;
+  padding: 16px;
+  margin-bottom: 10px;
+  overflow-wrap: anywhere;
+}
+.speech-grade button {
+  border-radius: 10px;
+  font-weight: 700;
+  background: #ffe4e4;
+  color: #a11b27;
+  padding: 6px 9px;
+  margin: 10px 5px 0 0;
+}
+.speech-grade button[data-ok="true"] {
+  background: #daf6e6;
+  color: #106141;
+}
+@media (max-width: 760px) {
+  .dash-grid {
+    grid-template-columns: 1fr;
+  }
+  .dashboard .box {
+    padding: 17px;
+  }
+  .bio-body {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 10px;
+    padding: 14px 16px;
+  }
+  .portrait {
+    width: 75px;
+    height: 75px;
+    grid-column: 1/-1;
+  }
+  .bio-body .secondary,
+  .student .secondary {
+    padding: 6px 11px;
+    font-size: 12px;
+  }
+  .stats,
+  .dashboard .dash-bar .link {
+    font-size: 12px;
+  }
+  .dash-bar {
+    gap: 7px;
+  }
+  .dashboard h2 {
+    font-size: 17px;
+  }
+  .top .login:has(span) {
+    aspect-ratio: 1;
+  }
+}
+.review h3 {
+  margin: 14px 0;
+}
+.review .row {
+  flex-wrap: wrap;
+}
+.review-word {
+  display: grid;
+  grid-template-columns: auto minmax(80px, 1fr) 1.6fr;
+  gap: 10px;
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+}
+.review-word .link {
+  justify-content: flex-start;
+  overflow-wrap: anywhere;
+  text-align: left;
+}
+.review-word span {
+  overflow-wrap: anywhere;
+}
+.review .school-options .list {
+  padding: 12px;
+  margin: 4px 0;
+}
+.review progress {
+  flex: 1;
+  accent-color: var(--strong);
+}
+@media (max-width: 520px) {
+  .review-word {
+    grid-template-columns: auto 1fr;
+  }
+  .review-word span {
+    grid-column: 2;
+  }
+}
