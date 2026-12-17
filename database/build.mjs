@@ -2,6 +2,7 @@
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { mkdirSync, renameSync, unlinkSync } from "node:fs";
 import { DatabaseSync } from "node:sqlite";
+import assert from "node:assert/strict";
 import {
   codes,
   japaneseBook,
@@ -42,6 +43,10 @@ const tables = {
     "id text primary key, entry_id text not null references vocabulary(id), skill_id integer not null references skills(id), unique(entry_id,skill_id)",
   materials:
     "id text primary key, language text not null references languages(code), title text not null, kind text not null, url text not null",
+  school_lessons:
+    "id text primary key, material_id text not null references materials(id), number integer not null, metadata text not null, unique(material_id,number)",
+  school_items:
+    "id text primary key, lesson_id text not null references school_lessons(id), section text not null, position integer not null, content text not null",
   dialogues:
     "id text primary key, course_id text references courses(id), material_id text references materials(id), position integer not null, line text not null, translation text not null, constraint dialogues_one_source check ((course_id is null) <> (material_id is null))",
   kana: "symbol text primary key, parallel_form text not null, position integer not null",
@@ -159,6 +164,57 @@ rows.materials.push(
   },
   japaneseBook,
 );
+const school = JSON.parse(readFileSync("database/nihongo/index.json", "utf8"));
+for (const entry of school) {
+  const id = entry.lesson_id;
+  const lesson = JSON.parse(
+    readFileSync("database/nihongo/" + id + ".json", "utf8"),
+  );
+  const {
+    vocabulary,
+    grammar,
+    dialogues,
+    reading_passages,
+    exercises,
+    ...metadata
+  } = lesson;
+  assert.equal(metadata.book_id, "nihongo-daisuki-1");
+  assert.equal(metadata.category, "supplement");
+  assert.equal(metadata.language, "ja");
+  assert.deepEqual(entry, {
+    lesson_id: metadata.lesson_id,
+    lesson_number: metadata.lesson_number,
+    title_vi: metadata.title_vi,
+    title_ja: metadata.title_ja,
+    words: vocabulary.length,
+    patterns: grammar.length,
+    ids: exercises.map((e) => e.id),
+  });
+  rows.school_lessons.push({
+    id,
+    material_id: japaneseBook.id,
+    number: entry.lesson_number,
+    metadata: JSON.stringify(metadata),
+  });
+  for (const [section, items] of Object.entries({
+    vocabulary,
+    grammar,
+    dialogues,
+    reading_passages,
+    exercises,
+  })) {
+    items.forEach((item, position) => {
+      assert.match(item.id, /^L\d{2}-[VGDER]\d{3}$/);
+      rows.school_items.push({
+        id: item.id,
+        lesson_id: id,
+        section,
+        position,
+        content: JSON.stringify(item),
+      });
+    });
+  }
+}
 chat.forEach(([line, translation], position) =>
   rows.dialogues.push({
     // Giữ khóa cũ khi chuyển các câu từ N5 sang tài liệu bổ sung.

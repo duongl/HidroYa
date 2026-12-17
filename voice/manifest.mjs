@@ -1,7 +1,8 @@
 import { lexicon, languages } from "../src/data.ts";
 import { ids, voices, chat, hira } from "../src/voices.ts";
 import { createHash } from "node:crypto";
-import { writeFileSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
+import { schoolIndex } from "../src/school.ts";
 import {alphabets} from '../src/phonetics.ts'
 import {soundGlossary} from '../src/sound-words.ts'
 const script = {},
@@ -39,6 +40,14 @@ for (const id of ids) {
   for(const group of alphabets[lang]??[])for(const item of group.items)add(item.audio,item.audio,"alphabet")
   for(const entry of soundGlossary(lang))
     add(entry.word,lang==="ja"?entry.reading:entry.word,"word");
+  if (lang === "ja") {
+    for (const {lesson_id} of schoolIndex) {
+      const lesson = JSON.parse(readFileSync("database/nihongo/" + lesson_id + ".json", "utf8"));
+      for (const e of lesson.exercises)
+        if (["listening", "speaking", "writing"].includes(e.skill))
+          add(e.audio_text);
+    }
+  }
 }
 writeFileSync("voice/script.json", JSON.stringify(script, null, 2) + "\n");
 writeFileSync("src/audio.json", JSON.stringify(manifest, null, 2) + "\n");

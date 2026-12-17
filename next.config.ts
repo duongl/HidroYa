@@ -8,6 +8,7 @@ const config: NextConfig = {
   outputFileTracingIncludes: {
     "/api/dictionary": ["./database/catalog.sqlite"],
     "/api/catalog": ["./database/catalog.sqlite"],
+    "/api/school": ["./database/catalog.sqlite"],
   },
   devIndicators: false,
   poweredByHeader: false,

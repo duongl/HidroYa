@@ -73,6 +73,8 @@ type Panel =
   | "Đăng nhập";
 const nav: Panel[] = ["Giới thiệu", "Ôn luyện", "Tài liệu ôn thi", "Từ điển"];
 import { SchoolReview } from "./japanese";
+import { SchoolMenu, SchoolUnit } from "./school-unit";
+import { schoolInfo, schoolTotal } from "@/school";
 import { FallingLeaves, Journey } from "./seasons";
 function Flag({ code }: { code: Lang }) {
   return (
@@ -114,7 +116,9 @@ function Modal({
           ? "pronunciation"
           : title === "Đăng nhập"
             ? "login-modal"
-            : undefined
+            : title === "Tiếng Nhật học đường"
+              ? "school-modal"
+              : undefined
       }
       ref={ref}
       aria-labelledby={titleId}
@@ -174,6 +178,7 @@ export default function Home() {
     [more, setMore] = useState<Extended[]>([]),
     [ready, setReady] = useState(false),
     [revision, setRevision] = useState(0);
+  const [school, setSchool] = useState("");
   const [menu, setMenu] = useState(""),
     [query, setQuery] = useState(""),
     [quick, setQuick] = useState(""),
@@ -375,8 +380,10 @@ export default function Home() {
     ) {
       setLevel(Number(id[3]));
       setPanel("Ôn từ theo chủ đề");
-    } else if (id === "ja-school") setPanel("Tiếng Nhật học đường");
-    else if (
+    } else if (id === "ja-school" || schoolInfo(id)) {
+      setSchool(id);
+      setPanel("Tiếng Nhật học đường");
+    } else if (
       /^[a-z]{2}-[0-9]-[0-3]$/.test(id) &&
       languages[language].levels[Number(id[3])]
     ) {
@@ -443,6 +450,7 @@ export default function Home() {
     </div>
   );
   function open(p: Panel | null) {
+    setSchool("");
     setLookup(null);
     setMenu("");
     if (p === "Thông tin cá nhân" && !account?.user) p = "Đăng nhập";
@@ -486,7 +494,7 @@ export default function Home() {
     setDrafts(values);
     if (
       (state?.done || !state) &&
-      id !== "ja-school" &&
+      !id.startsWith("ja-school") &&
       !id.endsWith("-review")
     ) {
       const next = state
@@ -685,8 +693,8 @@ export default function Home() {
         <span>
           Tiếng Nhật học đường
           <small>
-            <span lang="ja">{japaneseBook.title}</span> · Luyện nghe{" "}
-            {supplement.length} câu
+            <span lang="ja">{japaneseBook.title}</span> · Bài 2–6 ·{" "}
+            {schoolTotal} bài tập
           </small>
         </span>
         <ChevronRight aria-hidden />
@@ -1016,15 +1024,17 @@ export default function Home() {
       </footer>
       {panel && (
         <Modal
-          key={panel}
+          key={panel + school}
           back={
-            trail.length
-              ? () => {
-                  stopVoice();
-                  setPanel(trail.at(-1)!);
-                  setTrail(trail.slice(0, -1));
-                }
-              : undefined
+            school
+              ? () => setSchool("")
+              : trail.length
+                ? () => {
+                    stopVoice();
+                    setPanel(trail.at(-1)!);
+                    setTrail(trail.slice(0, -1));
+                  }
+                : undefined
           }
           motionControl={showJourney && motionControl}
           title={
@@ -1154,22 +1164,35 @@ export default function Home() {
               )}
             </>
           )}
-          {panel === "Tiếng Nhật học đường" && code === "ja" && ready && (
-            <>
-              <SchoolReview
-                key={revision}
-                lines={supplement}
-                initial={drafts["ja-school"]}
-                checkpoint={(d) => checkpoint("ja-school", d)}
+          {panel === "Tiếng Nhật học đường" &&
+            code === "ja" &&
+            ready &&
+            (!school ? (
+              <SchoolMenu drafts={drafts} select={setSchool} />
+            ) : school !== "ja-school" ? (
+              <SchoolUnit
+                key={school + revision}
+                id={school}
+                draft={drafts[school]}
+                save={(d) => checkpoint(school, d)}
+                reset={() => reset(school)}
               />
-              <button
-                className="link spaced"
-                onClick={() => reset("ja-school")}
-              >
-                Học lại từ đầu
-              </button>
-            </>
-          )}
+            ) : (
+              <>
+                <SchoolReview
+                  key={revision}
+                  lines={supplement}
+                  initial={drafts["ja-school"]}
+                  checkpoint={(d) => checkpoint("ja-school", d)}
+                />
+                <button
+                  className="link spaced"
+                  onClick={() => reset("ja-school")}
+                >
+                  Học lại từ đầu
+                </button>
+              </>
+            ))}
           {panel === "Giới thiệu" && (
             <>
               <p>
@@ -1192,7 +1215,8 @@ export default function Home() {
                   >
                     Tiếng Nhật học đường
                   </button>{" "}
-                  để luyện hội thoại. Kết quả bài này được tính riêng với JLPT.
+                  để học từ, ngữ pháp và luyện theo sách. Kết quả tính riêng với
+                  JLPT.
                 </p>
               )}
               {code === "vi" && (

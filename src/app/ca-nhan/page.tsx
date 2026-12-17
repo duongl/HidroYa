@@ -13,6 +13,7 @@ import {
 import { Avatar, Profile, type Account } from "../profile";
 import { codes, languages, type Lang } from "@/data";
 import { lessonLabel, type Study } from "@/study";
+import { schoolInfo } from "@/school";
 export default function Personal() {
   const [account, setAccount] = useState<Account | null>(null),
     [study, setStudy] = useState<Study>(),
@@ -180,11 +181,12 @@ export default function Personal() {
                           {lessonLabel(id)}
                           <small>
                             Câu {d.pos + 1}/
-                            {id === "ja-school"
-                              ? 4
-                              : id.endsWith("-review")
-                                ? 6
-                                : 3}
+                            {schoolInfo(id)?.ids.length ??
+                              (id === "ja-school"
+                                ? 4
+                                : id.endsWith("-review")
+                                  ? 6
+                                  : 3)}
                             {d.score !== undefined
                               ? " · Khớp " + d.score + "%"
                               : ""}

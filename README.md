@@ -4,7 +4,7 @@
 
 ## Khám phá HidroYa
 
-[Học thử trên website](https://hidroya.vercel.app) · [Thư viện 242 ảnh](assets/pr/README.md) · [Gợi ý bài đăng Facebook](assets/pr/bai-dang.txt)
+[Học thử trên website](https://hidroya.vercel.app) · [Thư viện 248 ảnh](assets/pr/README.md) · [Gợi ý bài đăng Facebook](assets/pr/bai-dang.txt)
 
 | [Tiếng Nhật](assets/pr/nhat/README.md) | [Tiếng Trung](assets/pr/trung/README.md) |
 | --- | --- |
@@ -61,8 +61,25 @@ Dùng Node.js 24 và npm. Tại thư mục dự án, chạy `npm ci`, sau đó `
 - **Tra từ nhanh** hiện tối đa bốn kết quả khi gõ từ, cách đọc hoặc nghĩa. Bấm biểu tượng dấu trang để lưu ngay hoặc chọn một dòng để xem chi tiết. Ngoài 78 từ trong bài và 346 mục từ bảng âm, kho SQL có 500.014 mục, một số trùng với từ bài học. Có thể tra thêm trên [Jisho](https://jisho.org/), [MDBG](https://www.mdbg.net/chinese/dictionary), [Cambridge](https://dictionary.cambridge.org/dictionary/english-vietnamese/) và [Wiktionary](https://vi.wiktionary.org/).
 - **Từ vựng hôm nay** chọn ngẫu nhiên khi tải trang hoặc đổi cấp độ, tránh lặp lựa chọn ngẫu nhiên trước đó trong cùng nhóm. Chọn **Nghe thử giọng** để nghe mẫu hoặc đổi vùng tiếng Việt.
 - Sau khi đăng nhập Google, mở **Cá nhân → Sổ tay** rồi chọn ngôn ngữ. Dùng nút **Nhập từ đã lưu trên máy** để chuyển sổ tay khách vào tài khoản đang mở. Các từ lưu khi đã đăng nhập tự đồng bộ với Supabase. Xem [quyền riêng tư](https://hidroya.vercel.app/quyen-rieng-tu).
-- Ở tiếng Nhật, vào **Bổ sung → Tiếng Nhật học đường** từ trang chủ, Ôn luyện hoặc Lộ trình học. Bài “Gặp bạn ở trường” có bốn câu nghe, phần chọn nghĩa và hội thoại song ngữ. Tiến độ lưu riêng, độc lập với JLPT N5–N1. HidroYa tự soạn bài để học kèm [日本語大好き 1 · 愛學日本語](https://www.jlbooks.com.tw/book/book_more.asp?Booksid=1367), chưa đối chiếu nội dung từng trang sách.
+- Vào **Tiếng Nhật → Bổ sung → Tiếng Nhật học đường** từ trang chủ, Ôn luyện hoặc Lộ trình học. Bài “Gặp bạn ở trường” vẫn có bốn câu nghe và giữ tiến độ cũ.
 - Nguồn luyện thi gồm [JLPT](https://samplequestions.jlpt.jp/e/index.cgi), [HSK](https://www.chinesetest.cn/), [IELTS](https://ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test), [TOEIC](https://www.ets.org/toeic/test-takers/prepare.html) và [đề mẫu tiếng Việt](https://vietnamesestudies.tdtu.edu.vn/danh-gia-nang-luc-tieng-viet/de-thi-mau).
+
+## Tiếng Nhật học đường
+
+[Mở bài 2](https://hidroya.vercel.app/?resume=ja-school-lesson-02) · [Xem sách 日本語大好き 1 · 愛學日本語](https://www.jlbooks.com.tw/book/book_more.asp?Booksid=1367) · [Album tiếng Nhật](assets/pr/nhat/README.md)
+
+| Chọn bài | Từ vựng và ví dụ |
+| --- | --- |
+| ![Bài 2–6](assets/pr/nhat/25-hoc-duong.jpg) | ![Từ vựng](assets/pr/nhat/60-tu-vung-sach.jpg) |
+| **Ngữ pháp** | **Đọc và hội thoại** |
+| ![Mẫu câu](assets/pr/nhat/61-ngu-phap-sach.jpg) | ![Bài đọc](assets/pr/nhat/63-doc-sach.jpg) |
+| **Chữa bài** | **Xếp câu** |
+| ![Phản hồi](assets/pr/nhat/62-bai-tap-sach.jpg) | ![Xếp từ](assets/pr/nhat/64-xep-cau.jpg) |
+
+- Bài 2–6 có 213 từ, 23 mẫu ngữ pháp, 7 hội thoại, 3 bài đọc và 38 mục luyện chữ. Bản nhập từ gói JSON v3 còn thiếu bài 1 và một số trang. Mở **Mục tiêu và trang còn thiếu** trong từng bài để xem chi tiết. Bài 5 chưa có bài đọc hoặc hội thoại.
+- Trong **Bài tập**, dùng danh sách câu để chuyển giữa từ vựng, ngữ pháp, [nghe](assets/pr/nhat/65-nghe-sach-mobile.jpg), nói, đọc, viết và ôn tập. Gói dữ liệu ghi 84 câu theo sách và 28 câu do AI biên soạn. Đáp án dựa trên bản nhập và các cách trả lời được liệt kê, chưa đối chiếu từng trang bản in. Câu đúng khác mẫu có thể cần tự kiểm tra. Bài nói tính riêng là tự luyện.
+- Nghe, nói và chính tả dùng 14 bản đọc tổng hợp OmniVoice cho 15 câu, có một câu trùng. Các nút loa ngoài kho MP3 dùng giọng Nhật của thiết bị. Bản ghi học viên ở trên thiết bị. Tiến độ bài tập lưu riêng từng bài, độc lập với JLPT. **Thử lại** làm lại một câu, **Học lại từ đầu** đặt lại cả bài sau khi xác nhận.
+- [Nguồn học liệu đã lọc](database/nihongo/) giữ ID từng mục, không chứa ghi chú cá nhân hoặc bản OCR thô. Khi bổ sung trang, giữ nguyên ID và cập nhật mục lục cùng bài. Trình tạo SQL chép nội dung vào `school_lessons` và `school_items`. API `/api/school?lesson=lesson-02` tải riêng bài được chọn. Tiến độ dùng `checkpoints` với khóa dạng `ja-school-lesson-02`.
 
 ## Tra từ, nghe và viết tay
 
@@ -109,7 +126,7 @@ Khi cập nhật bản cũ, chạy toàn bộ [database/schema.sql](database/sch
 
 ## Kết nối riêng cho HidroYa
 
-Để kiểm tra dự án đã cài đặt, mở **Database → Schema Visualizer** trong Supabase rồi đổi **schema public** thành **hidroya**. Ứng dụng dùng 22 bảng trong schema riêng này. Schema `public` có thể trống. SQL Editor mở với trang soạn thảo trống cũng không cho biết dữ liệu đã được tạo hay chưa.
+Để kiểm tra dự án đã cài đặt, mở **Database → Schema Visualizer** trong Supabase rồi đổi **schema public** thành **hidroya**. Ứng dụng dùng 24 bảng trong schema riêng này. Schema `public` có thể trống. SQL Editor mở với trang soạn thảo trống cũng không cho biết dữ liệu đã được tạo hay chưa.
 
 Có thể chạy truy vấn chỉ đọc sau trong SQL Editor để xem các bảng.
 
@@ -156,7 +173,8 @@ node tests/content.mjs
 node tests/profile.mjs
 node tests/catalog.mjs
 node tests/learning.mjs
+node tests/school.mjs
 npm run build
 ```
 
-Khi máy chủ đang chạy, chạy thêm `node tests/learning.mjs http://localhost:3000`, dùng `node tests/http.mjs http://localhost:3000` và `node tests/catalog.mjs http://localhost:3000`. Thay địa chỉ bằng `https://hidroya.vercel.app` để kiểm tra bản phát hành. Kiểm thử hồ sơ sử dụng bộ nhớ giả lập, không gọi Google hoặc truy vấn tài khoản Supabase thật.
+Khi máy chủ đang chạy, chạy thêm `node tests/school.mjs http://localhost:3000`, `node tests/learning.mjs http://localhost:3000`, dùng `node tests/http.mjs http://localhost:3000` và `node tests/catalog.mjs http://localhost:3000`. Thay địa chỉ bằng `https://hidroya.vercel.app` để kiểm tra bản phát hành. Kiểm thử hồ sơ sử dụng bộ nhớ giả lập, không gọi Google hoặc truy vấn tài khoản Supabase thật.

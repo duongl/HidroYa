@@ -1,0 +1,1451 @@
+{
+  "book_id": "nihongo-daisuki-1",
+  "book_title": "日本語大好き 1",
+  "category": "supplement",
+  "language": "ja",
+  "lesson_id": "lesson-04",
+  "lesson_number": 4,
+  "title_ja": "第4課 毎朝 7時に 起きます。",
+  "title_vi": "Bài 4: Mỗi sáng tôi thức dậy lúc 7 giờ.",
+  "pages": [
+    60,
+    61,
+    62,
+    63,
+    66,
+    67,
+    69
+  ],
+  "objectives": [
+    "Hỏi và trả lời về giờ giấc (今 何時ですか) và các thứ trong tuần (今日は 何曜日ですか).",
+    "Sử dụng trợ từ に sau thời điểm cụ thể với động từ chia thể ます / ました.",
+    "Diễn đạt khoảng thời gian bắt đầu và kết thúc với ～から ～まで.",
+    "Mô tả lịch sinh hoạt, giờ học và lịch làm thêm hàng ngày."
+  ],
+  "vocabulary": [
+    {
+      "id": "L04-V001",
+      "word": "始まります",
+      "hiragana": "はじまります",
+      "romaji": "hajimarimasu",
+      "meaning_zh": "開始",
+      "meaning_vi": "bắt đầu (tự động từ)",
+      "part_of_speech": "động từ nhóm 1",
+      "example": "午前の授業は8時10分に始まります。",
+      "example_reading": "ごぜんの じゅぎょうは はちじじゅっぷんに はじまります。",
+      "translation": "Tiết học buổi sáng bắt đầu lúc 8 giờ 10 phút.",
+      "memory_tip": "始 (thủy/bắt đầu).",
+      "source_page": 60
+    },
+    {
+      "id": "L04-V002",
+      "word": "終わります",
+      "hiragana": "おわります",
+      "romaji": "owarimasu",
+      "meaning_zh": "結束",
+      "meaning_vi": "kết thúc (tự động từ)",
+      "part_of_speech": "động từ nhóm 1",
+      "example": "午後の授業は5時10分に終わります。",
+      "example_reading": "ごごの じゅぎょうは ごじじゅっぷんに おわります。",
+      "translation": "Tiết học buổi chiều kết thúc lúc 5 giờ 10 phút.",
+      "memory_tip": "終 (chung/kết thúc).",
+      "source_page": 60
+    },
+    {
+      "id": "L04-V003",
+      "word": "頑張ります",
+      "hiragana": "がんばります",
+      "romaji": "ganbarimasu",
+      "meaning_zh": "努力；加油",
+      "meaning_vi": "cố gắng, nỗ lực",
+      "part_of_speech": "động từ nhóm 1",
+      "example": "毎日頑張ります。",
+      "example_reading": "まいにち がんばります。",
+      "translation": "Tôi cố gắng mỗi ngày.",
+      "memory_tip": "Cụm quen thuộc: 頑張ってください (Hãy cố lên!).",
+      "source_page": 60
+    },
+    {
+      "id": "L04-V004",
+      "word": "起きます",
+      "hiragana": "おきます",
+      "romaji": "okimasu",
+      "meaning_zh": "起床",
+      "meaning_vi": "thức dậy",
+      "part_of_speech": "động từ nhóm 2",
+      "example": "わたしは毎朝7時に起きます。",
+      "example_reading": "わたしは まいあさ しちじに おきます。",
+      "translation": "Mỗi sáng tôi thức dậy lúc 7 giờ.",
+      "memory_tip": "起 (khởi) — động từ nhóm 2 (Thượng nhất đoạn).",
+      "source_page": 60
+    },
+    {
+      "id": "L04-V005",
+      "word": "寝ます",
+      "hiragana": "ねます",
+      "romaji": "nemasu",
+      "meaning_zh": "睡覺",
+      "meaning_vi": "ngủ, đi ngủ",
+      "part_of_speech": "động từ nhóm 2",
+      "example": "わたしは昨日の夜12時に寝ました。",
+      "example_reading": "わたしは きのうの よる じゅうにじに ねました。",
+      "translation": "Tối hôm qua tôi đã đi ngủ lúc 12 giờ.",
+      "memory_tip": "寝 (tẩm/ngủ) — động từ nhóm 2 (Hạ nhất đoạn).",
+      "source_page": 60
+    },
+    {
+      "id": "L04-V006",
+      "word": "勉強します",
+      "hiragana": "べんきょうします",
+      "romaji": "benkyou shimasu",
+      "meaning_zh": "用功；學習",
+      "meaning_vi": "học bài, học tập",
+      "part_of_speech": "động từ nhóm 3",
+      "example": "今週は毎日図書館で勉強します。",
+      "example_reading": "こんしゅうは まいにち としょかんで べんきょうします。",
+      "translation": "Tuần này mỗi ngày tôi đều học ở thư viện.",
+      "memory_tip": "勉強 (miễn cưỡng → chăm chỉ học hành) + します.",
+      "source_page": 60
+    },
+    {
+      "id": "L04-V007",
+      "word": "今",
+      "hiragana": "いま",
+      "romaji": "ima",
+      "meaning_zh": "現在",
+      "meaning_vi": "bây giờ, hiện tại",
+      "part_of_speech": "danh từ",
+      "example": "今何時ですか。",
+      "example_reading": "いま なんじですか。",
+      "translation": "Bây giờ là mấy giờ?",
+      "memory_tip": "今 (kim) đọc là いま.",
+      "source_page": 60
+    },
+    {
+      "id": "L04-V008",
+      "word": "～時",
+      "hiragana": "～じ",
+      "romaji": "~ji",
+      "meaning_zh": "～點鐘",
+      "meaning_vi": "~ giờ",
+      "part_of_speech": "hậu tố",
+      "example": "朝7時に起きます。",
+      "example_reading": "あさ しちじに おきます。",
+      "translation": "Thức dậy lúc 7 giờ sáng.",
+      "memory_tip": "Lưu ý cách đọc đặc biệt: 4時 (よじ), 7時 (しちじ), 9時 (くじ).",
+      "source_page": 60
+    },
+    {
+      "id": "L04-V009",
+      "word": "～分〔分〕",
+      "hiragana": "～ふん〔ぷん〕",
+      "romaji": "~fun [~pun]",
+      "meaning_zh": "～分",
+      "meaning_vi": "~ phút",
+      "part_of_speech": "hậu tố",
+      "example": "8時15分です。",
+      "example_reading": "はちじ じゅうごふんです。",
+      "translation": "Là 8 giờ 15 phút.",
+      "memory_tip": "1, 3, 4, 6, 8, 10 phút đọc là ぷん (いっぷん, さんぷん, よんぷん, ろっぷん, はっぷん, じゅっぷん).",
+      "source_page": 60
+    },
+    {
+      "id": "L04-V010",
+      "word": "半",
+      "hiragana": "はん",
+      "romaji": "han",
+      "meaning_zh": "30分；一半",
+      "meaning_vi": "rưỡi (30 phút); một nửa",
+      "part_of_speech": "danh từ",
+      "example": "朝8時半からです。",
+      "example_reading": "あさ はちじはんからです。",
+      "translation": "Từ 8 giờ rưỡi sáng.",
+      "memory_tip": "Đặt sau ～時: 8時半 = 8 giờ 30 phút.",
+      "source_page": 60
+    },
+    {
+      "id": "L04-V011",
+      "word": "何時",
+      "hiragana": "なんじ",
+      "romaji": "nanji",
+      "meaning_zh": "幾點",
+      "meaning_vi": "mấy giờ",
+      "part_of_speech": "danh từ nghi vấn",
+      "example": "今何時ですか。",
+      "example_reading": "いま なんじですか。",
+      "translation": "Bây giờ là mấy giờ?",
+      "memory_tip": "何 (なん) + 時 (じ).",
+      "source_page": 60
+    },
+    {
+      "id": "L04-V012",
+      "word": "午前",
+      "hiragana": "ごぜん",
+      "romaji": "gozen",
+      "meaning_zh": "上午",
+      "meaning_vi": "buổi sáng (AM, trước 12 giờ trưa)",
+      "part_of_speech": "danh từ",
+      "example": "午前の授業は8時10分に始まります。",
+      "example_reading": "ごぜんの じゅぎょうは はちじじゅっぷんに はじまります。",
+      "translation": "Tiết học buổi sáng bắt đầu lúc 8 giờ 10 phút.",
+      "memory_tip": "午 (ngọ/trưa) + 前 (trước) = trước trưa (AM).",
+      "source_page": 60
+    },
+    {
+      "id": "L04-V013",
+      "word": "午後",
+      "hiragana": "ごご",
+      "romaji": "gogo",
+      "meaning_zh": "下午",
+      "meaning_vi": "buổi chiều (PM, sau 12 giờ trưa)",
+      "part_of_speech": "danh từ",
+      "example": "講義は午後1時から2時半までです。",
+      "example_reading": "こうぎは ごご いちじから にじはんまでです。",
+      "translation": "Bài giảng từ 1 giờ chiều đến 2 giờ rưỡi.",
+      "memory_tip": "午 (ngọ/trưa) + 後 (sau) = sau trưa (PM).",
+      "source_page": 60
+    },
+    {
+      "id": "L04-V014",
+      "word": "昼",
+      "hiragana": "ひる",
+      "romaji": "hiru",
+      "meaning_zh": "中午",
+      "meaning_vi": "buổi trưa",
+      "part_of_speech": "danh từ",
+      "example": "朝9時から昼1時までです。",
+      "example_reading": "あさ くじから ひる いちじまでです。",
+      "translation": "Từ 9 giờ sáng đến 1 giờ trưa.",
+      "memory_tip": "昼 (trú) đọc là ひる.",
+      "source_page": 60
+    },
+    {
+      "id": "L04-V015",
+      "word": "朝",
+      "hiragana": "あさ",
+      "romaji": "asa",
+      "meaning_zh": "早上",
+      "meaning_vi": "buổi sáng",
+      "part_of_speech": "danh từ",
+      "example": "わたしは朝6時に起きます。",
+      "example_reading": "わたしは あさ ろくじに おきます。",
+      "translation": "Tôi thức dậy lúc 6 giờ sáng.",
+      "memory_tip": "朝 (triêu) đọc là あさ.",
+      "source_page": 60
+    },
+    {
+      "id": "L04-V016",
+      "word": "夜",
+      "hiragana": "よる",
+      "romaji": "yoru",
+      "meaning_zh": "夜間",
+      "meaning_vi": "ban đêm, buổi tối",
+      "part_of_speech": "danh từ",
+      "example": "昨日の夜12時に寝ました。",
+      "example_reading": "きのうの よる じゅうにじに ねました。",
+      "translation": "Tối hôm qua tôi ngủ lúc 12 giờ.",
+      "memory_tip": "夜 (dạ) đọc là よる.",
+      "source_page": 60
+    },
+    {
+      "id": "L04-V017",
+      "word": "晩",
+      "hiragana": "ばん",
+      "romaji": "ban",
+      "meaning_zh": "晚上",
+      "meaning_vi": "buổi tối",
+      "part_of_speech": "danh từ",
+      "example": "わたしは朝から晩まで勉強します。",
+      "example_reading": "わたしは あさから ばんまで べんきょうします。",
+      "translation": "Tôi học từ sáng đến tối.",
+      "memory_tip": "Thường đi cặp với 朝: 朝から晩まで (từ sáng đến tối).",
+      "source_page": 60
+    },
+    {
+      "id": "L04-V018",
+      "word": "毎日",
+      "hiragana": "まいにち",
+      "romaji": "mainichi",
+      "meaning_zh": "每天",
+      "meaning_vi": "mỗi ngày, hàng ngày",
+      "part_of_speech": "danh từ",
+      "example": "図書館は毎日朝8時半からです。",
+      "example_reading": "としょかんは まいにち あさ はちじはんからです。",
+      "translation": "Thư viện mở cửa mỗi ngày từ 8 giờ rưỡi sáng.",
+      "memory_tip": "毎 (mỗi) + 日 (ngày).",
+      "source_page": 60
+    },
+    {
+      "id": "L04-V019",
+      "word": "毎朝",
+      "hiragana": "まいあさ",
+      "romaji": "maiasa",
+      "meaning_zh": "每天早上",
+      "meaning_vi": "mỗi sáng",
+      "part_of_speech": "danh từ",
+      "example": "わたしは毎朝7時に起きます。",
+      "example_reading": "わたしは まいあさ しちじに おきます。",
+      "translation": "Mỗi sáng tôi thức dậy lúc 7 giờ.",
+      "memory_tip": "毎 (mỗi) + 朝 (sáng).",
+      "source_page": 60
+    },
+    {
+      "id": "L04-V020",
+      "word": "毎晩",
+      "hiragana": "まいばん",
+      "romaji": "maiban",
+      "meaning_zh": "每天晚上",
+      "meaning_vi": "mỗi tối",
+      "part_of_speech": "danh từ",
+      "example": "毎晩勉強します。",
+      "example_reading": "まいばん べんきょうします。",
+      "translation": "Mỗi tối tôi đều học bài.",
+      "memory_tip": "毎 (mỗi) + 晩 (tối).",
+      "source_page": 60
+    },
+    {
+      "id": "L04-V021",
+      "word": "今晩",
+      "hiragana": "こんばん",
+      "romaji": "konban",
+      "meaning_zh": "今天晚上",
+      "meaning_vi": "tối nay",
+      "part_of_speech": "danh từ",
+      "example": "今晩10時まで勉強します。",
+      "example_reading": "こんばん じゅうじまで べんきょうします。",
+      "translation": "Tối nay tôi sẽ học đến 10 giờ.",
+      "memory_tip": "Gốc của câu chào こんばんは (Chào buổi tối).",
+      "source_page": 60
+    },
+    {
+      "id": "L04-V022",
+      "word": "毎週",
+      "hiragana": "まいしゅう",
+      "romaji": "maishuu",
+      "meaning_zh": "每週；每個禮拜",
+      "meaning_vi": "mỗi tuần, hàng tuần",
+      "part_of_speech": "danh từ",
+      "example": "毎週月曜日から金曜日まで勉強します。",
+      "example_reading": "まいしゅう げつようびから きんようびまで べんきょうします。",
+      "translation": "Hàng tuần tôi học từ thứ Hai đến thứ Sáu.",
+      "memory_tip": "毎 (mỗi) + 週 (tuần).",
+      "source_page": 61
+    },
+    {
+      "id": "L04-V023",
+      "word": "今週",
+      "hiragana": "こんしゅう",
+      "romaji": "konshuu",
+      "meaning_zh": "這週；這個禮拜",
+      "meaning_vi": "tuần này",
+      "part_of_speech": "danh từ",
+      "example": "今週は毎日図書館で勉強します。",
+      "example_reading": "こんしゅうは まいにち としょかんで べんきょうします。",
+      "translation": "Tuần này mỗi ngày tôi đều học ở thư viện.",
+      "memory_tip": "今 (này) + 週 (tuần).",
+      "source_page": 61
+    },
+    {
+      "id": "L04-V024",
+      "word": "来週",
+      "hiragana": "らいしゅう",
+      "romaji": "raishuu",
+      "meaning_zh": "下週；下個禮拜",
+      "meaning_vi": "tuần sau, tuần tới",
+      "part_of_speech": "danh từ",
+      "example": "来週は中間テストです。",
+      "example_reading": "らいしゅうは ちゅうかんてすとです。",
+      "translation": "Tuần sau là kỳ thi giữa kỳ.",
+      "memory_tip": "来 (lai/tới) + 週 (tuần).",
+      "source_page": 61
+    },
+    {
+      "id": "L04-V025",
+      "word": "おととい",
+      "hiragana": "おととい",
+      "romaji": "ototoi",
+      "meaning_zh": "前天",
+      "meaning_vi": "hôm kia (2 ngày trước)",
+      "part_of_speech": "danh từ",
+      "example": "おとといは何曜日でしたか。",
+      "example_reading": "おとといは なんようびでしたか。",
+      "translation": "Hôm kia là thứ mấy?",
+      "memory_tip": "Đi với thì quá khứ でした / ました.",
+      "source_page": 61
+    },
+    {
+      "id": "L04-V026",
+      "word": "昨日",
+      "hiragana": "きのう",
+      "romaji": "kinou",
+      "meaning_zh": "昨天",
+      "meaning_vi": "hôm qua",
+      "part_of_speech": "danh từ",
+      "example": "昨日は何曜日でしたか。",
+      "example_reading": "きのうは なんようびでしたか。",
+      "translation": "Hôm qua là thứ mấy?",
+      "memory_tip": "Cách đọc đặc biệt: 昨日 đọc là きのう.",
+      "source_page": 61
+    },
+    {
+      "id": "L04-V027",
+      "word": "今日",
+      "hiragana": "きょう",
+      "romaji": "kyou",
+      "meaning_zh": "今天",
+      "meaning_vi": "hôm nay",
+      "part_of_speech": "danh từ",
+      "example": "今日は何曜日ですか。",
+      "example_reading": "きょうは なんようびですか。",
+      "translation": "Hôm nay là thứ mấy?",
+      "memory_tip": "Cách đọc đặc biệt: 今日 đọc là きょう.",
+      "source_page": 61
+    },
+    {
+      "id": "L04-V028",
+      "word": "明日",
+      "hiragana": "あした",
+      "romaji": "ashita",
+      "meaning_zh": "明天",
+      "meaning_vi": "ngày mai",
+      "part_of_speech": "danh từ",
+      "example": "明日は何曜日ですか。",
+      "example_reading": "あしたは なんようびですか。",
+      "translation": "Ngày mai là thứ mấy?",
+      "memory_tip": "Cách đọc đặc biệt: 明日 đọc là あした.",
+      "source_page": 61
+    },
+    {
+      "id": "L04-V029",
+      "word": "あさって",
+      "hiragana": "あさって",
+      "romaji": "asatte",
+      "meaning_zh": "後天",
+      "meaning_vi": "ngày kia (2 ngày sau)",
+      "part_of_speech": "danh từ",
+      "example": "あさっては何曜日ですか。",
+      "example_reading": "あさっては なんようびですか。",
+      "translation": "Ngày kia là thứ mấy?",
+      "memory_tip": "Chuỗi 5 ngày: おととい → きのう → きょう → あした → あさって.",
+      "source_page": 61
+    },
+    {
+      "id": "L04-V030",
+      "word": "何曜日",
+      "hiragana": "なんようび",
+      "romaji": "nanyoubi",
+      "meaning_zh": "星期幾",
+      "meaning_vi": "thứ mấy",
+      "part_of_speech": "danh từ nghi vấn",
+      "example": "今日は何曜日ですか。",
+      "example_reading": "きょうは なんようびですか。",
+      "translation": "Hôm nay là thứ mấy?",
+      "memory_tip": "何 (mấy) + 曜日 (thứ trong tuần).",
+      "source_page": 61
+    },
+    {
+      "id": "L04-V031",
+      "word": "休み",
+      "hiragana": "やすみ",
+      "romaji": "yasumi",
+      "meaning_zh": "休息；休假",
+      "meaning_vi": "nghỉ ngơi, ngày nghỉ, kỳ nghỉ",
+      "part_of_speech": "danh từ",
+      "example": "日曜日は休みです。",
+      "example_reading": "にちようびは やすみです。",
+      "translation": "Chủ nhật là ngày nghỉ.",
+      "memory_tip": "Danh từ hóa của động từ 休みます.",
+      "source_page": 61
+    },
+    {
+      "id": "L04-V032",
+      "word": "昼休み",
+      "hiragana": "ひるやすみ",
+      "romaji": "hiruyasumi",
+      "meaning_zh": "午休",
+      "meaning_vi": "giờ nghỉ trưa",
+      "part_of_speech": "danh từ",
+      "example": "昼休みは12時10分から1時20分までです。",
+      "example_reading": "ひるやすみは じゅうにじじゅっぷんから いちじにじゅっぷんまでです。",
+      "translation": "Giờ nghỉ trưa từ 12 giờ 10 đến 1 giờ 20.",
+      "memory_tip": "昼 (trưa) + 休み (nghỉ).",
+      "source_page": 61
+    },
+    {
+      "id": "L04-V033",
+      "word": "授業",
+      "hiragana": "じゅぎょう",
+      "romaji": "jugyou",
+      "meaning_zh": "課堂",
+      "meaning_vi": "giờ học, tiết học",
+      "part_of_speech": "danh từ",
+      "example": "日本語の授業は10時20分に始まります。",
+      "example_reading": "にほんごの じゅぎょうは じゅうじにじゅっぷんに はじまります。",
+      "translation": "Tiết học tiếng Nhật bắt đầu lúc 10 giờ 20.",
+      "memory_tip": "授 (truyền thụ) + 業 (nghiệp/bài học).",
+      "source_page": 61
+    },
+    {
+      "id": "L04-V034",
+      "word": "講義",
+      "hiragana": "こうぎ",
+      "romaji": "kougi",
+      "meaning_zh": "（大學）課堂",
+      "meaning_vi": "bài giảng, tiết giảng (ở đại học)",
+      "part_of_speech": "danh từ",
+      "example": "講義は10時半から12時までです。",
+      "example_reading": "こうぎは じゅうじはんから じゅうにじまでです。",
+      "translation": "Bài giảng từ 10 giờ rưỡi đến 12 giờ.",
+      "memory_tip": "講 (giảng) + 義 (nghĩa).",
+      "source_page": 61
+    },
+    {
+      "id": "L04-V035",
+      "word": "中間テスト",
+      "hiragana": "ちゅうかんてすと",
+      "romaji": "chuukan tesuto",
+      "meaning_zh": "期中考",
+      "meaning_vi": "kỳ thi giữa kỳ",
+      "part_of_speech": "danh từ",
+      "example": "来週は中間テストです。",
+      "example_reading": "らいしゅうは ちゅうかんてすとです。",
+      "translation": "Tuần sau là kỳ thi giữa kỳ.",
+      "memory_tip": "中間 (trung gian/giữa) + test (テスト).",
+      "source_page": 61
+    },
+    {
+      "id": "L04-V036",
+      "word": "アルバイト",
+      "hiragana": "あるばいと",
+      "romaji": "arubaito",
+      "meaning_zh": "打工（＝バイト）",
+      "meaning_vi": "việc làm thêm (part-time)",
+      "part_of_speech": "danh từ",
+      "example": "アルバイトは月曜日と水曜日の夜です。",
+      "example_reading": "あるばいとは げつようびと すいようびの よるです。",
+      "translation": "Việc làm thêm vào tối thứ Hai và thứ Tư.",
+      "memory_tip": "Bắt nguồn từ tiếng Đức: Arbeit.",
+      "source_page": 61
+    },
+    {
+      "id": "L04-V037",
+      "word": "よく",
+      "hiragana": "よく",
+      "romaji": "yoku",
+      "meaning_zh": "非常；很",
+      "meaning_vi": "thường xuyên; rất, kỹ",
+      "part_of_speech": "phó từ",
+      "example": "よく勉強します。",
+      "example_reading": "よく べんきょうします。",
+      "translation": "Tôi học bài rất chăm/thường xuyên.",
+      "memory_tip": "Dạng phó từ của いい (tốt).",
+      "source_page": 61
+    },
+    {
+      "id": "L04-V038",
+      "word": "～から",
+      "hiragana": "～から",
+      "romaji": "~kara",
+      "meaning_zh": "從～",
+      "meaning_vi": "từ ~ (điểm bắt đầu)",
+      "part_of_speech": "trợ từ",
+      "example": "朝8時半からです。",
+      "example_reading": "あさ はちじはんからです。",
+      "translation": "Từ 8 giờ rưỡi sáng.",
+      "memory_tip": "Thường đi cặp với ～まで (từ ~ đến ~).",
+      "source_page": 61
+    },
+    {
+      "id": "L04-V039",
+      "word": "～まで",
+      "hiragana": "～まで",
+      "romaji": "~made",
+      "meaning_zh": "到～",
+      "meaning_vi": "đến ~ (điểm kết thúc)",
+      "part_of_speech": "trợ từ",
+      "example": "夜10時までです。",
+      "example_reading": "よる じゅうじまでです。",
+      "translation": "Đến 10 giờ tối.",
+      "memory_tip": "Có thể dùng độc lập hoặc đi sau ～から.",
+      "source_page": 61
+    },
+    {
+      "id": "L04-V040",
+      "word": "そうですか。",
+      "hiragana": "そうですか。",
+      "romaji": "Sou desu ka.",
+      "meaning_zh": "這樣啊；原來如此。",
+      "meaning_vi": "Thế à / Ra là vậy.",
+      "part_of_speech": "cụm cố định",
+      "example": "そうですか。大変ですね。",
+      "example_reading": "そうですか。たいへんですね。",
+      "translation": "Ra là vậy à.",
+      "memory_tip": "Xuống giọng ở cuối câu để biểu thị sự tiếp nhận thông tin.",
+      "source_page": 61
+    },
+    {
+      "id": "L04-V041",
+      "word": "日曜日",
+      "hiragana": "にちようび",
+      "romaji": "nichiyoubi",
+      "meaning_zh": "星期日",
+      "meaning_vi": "Chủ Nhật",
+      "part_of_speech": "danh từ",
+      "example": "日曜日は休みです。",
+      "example_reading": "にちようびは やすみです。",
+      "translation": "Chủ Nhật là ngày nghỉ.",
+      "memory_tip": "日 (mặt trời - Sun-day).",
+      "source_page": 61
+    },
+    {
+      "id": "L04-V042",
+      "word": "月曜日",
+      "hiragana": "げつようび",
+      "romaji": "getsuyoubi",
+      "meaning_zh": "星期一",
+      "meaning_vi": "Thứ Hai",
+      "part_of_speech": "danh từ",
+      "example": "月曜日から金曜日まで勉強します。",
+      "example_reading": "げつようびから きんようびまで べんきょうします。",
+      "translation": "Tôi học từ Thứ Hai đến Thứ Sáu.",
+      "memory_tip": "月 (mặt trăng - Mon-day).",
+      "source_page": 61
+    },
+    {
+      "id": "L04-V043",
+      "word": "火曜日",
+      "hiragana": "かようび",
+      "romaji": "kayoubi",
+      "meaning_zh": "星期二",
+      "meaning_vi": "Thứ Ba",
+      "part_of_speech": "danh từ",
+      "example": "昨日は火曜日でした。",
+      "example_reading": "きのうは かようびでした。",
+      "translation": "Hôm qua là Thứ Ba.",
+      "memory_tip": "火 (hỏa/lửa).",
+      "source_page": 61
+    },
+    {
+      "id": "L04-V044",
+      "word": "水曜日",
+      "hiragana": "すいようび",
+      "romaji": "suiyoubi",
+      "meaning_zh": "星期三",
+      "meaning_vi": "Thứ Tư",
+      "part_of_speech": "danh từ",
+      "example": "今日は水曜日です。",
+      "example_reading": "きょうは すいようびです。",
+      "translation": "Hôm nay là Thứ Tư.",
+      "memory_tip": "水 (thủy/nước).",
+      "source_page": 61
+    },
+    {
+      "id": "L04-V045",
+      "word": "木曜日",
+      "hiragana": "もくようび",
+      "romaji": "mokuyoubi",
+      "meaning_zh": "星期四",
+      "meaning_vi": "Thứ Năm",
+      "part_of_speech": "danh từ",
+      "example": "明日は木曜日です。",
+      "example_reading": "あしたは もくようびです。",
+      "translation": "Ngày mai là Thứ Năm.",
+      "memory_tip": "木 (mộc/cây).",
+      "source_page": 61
+    },
+    {
+      "id": "L04-V046",
+      "word": "金曜日",
+      "hiragana": "きんようび",
+      "romaji": "kinyoubi",
+      "meaning_zh": "星期五",
+      "meaning_vi": "Thứ Sáu",
+      "part_of_speech": "danh từ",
+      "example": "あさっては金曜日です。",
+      "example_reading": "あさっては きんようびです。",
+      "translation": "Ngày kia là Thứ Sáu.",
+      "memory_tip": "金 (kim/vàng).",
+      "source_page": 61
+    },
+    {
+      "id": "L04-V047",
+      "word": "土曜日",
+      "hiragana": "どようび",
+      "romaji": "doyoubi",
+      "meaning_zh": "星期六",
+      "meaning_vi": "Thứ Bảy",
+      "part_of_speech": "danh từ",
+      "example": "土曜日はアルバイトです。",
+      "example_reading": "どようびは あるばいとです。",
+      "translation": "Thứ Bảy tôi đi làm thêm.",
+      "memory_tip": "土 (thổ/đất).",
+      "source_page": 61
+    }
+  ],
+  "grammar": [
+    {
+      "id": "L04-G001",
+      "pattern": "今 何時ですか。／今日は 何曜日ですか。",
+      "meaning": "Bây giờ là mấy giờ? / Hôm nay là thứ mấy?",
+      "structure": "今 + 何時 + ですか。 / 今日（昨日・明日...）は + 何曜日 + ですか（でしたか）。",
+      "explanation": "Dùng để hỏi giờ giấc hiện tại hoặc thứ trong tuần. Với thời gian quá khứ (昨日, おととい), đổi ですか thành でしたか.",
+      "examples": [
+        {
+          "ja": "今何時ですか。",
+          "hiragana": "いま なんじですか。",
+          "romaji": "Ima nanji desu ka.",
+          "vi": "Bây giờ là mấy giờ?"
+        },
+        {
+          "ja": "今日は何曜日ですか。",
+          "hiragana": "きょうは なんようびですか。",
+          "romaji": "Kyou wa nanyoubi desu ka.",
+          "vi": "Hôm nay là thứ mấy?"
+        },
+        {
+          "ja": "昨日は何曜日でしたか。",
+          "hiragana": "きのうは なんようびでしたか。",
+          "romaji": "Kinou wa nanyoubi deshita ka.",
+          "vi": "Hôm qua là thứ mấy?"
+        }
+      ],
+      "common_mistakes": [
+        "Quên chia quá khứ でしたか khi hỏi về 昨日 (hôm qua) hoặc おととい (hôm kia)."
+      ]
+    },
+    {
+      "id": "L04-G002",
+      "pattern": "～は 〈時間〉に ～ます。",
+      "meaning": "~ làm [hành động] vào lúc [thời gian].",
+      "structure": "Chủ ngữ + は + Thời điểm cụ thể (giờ/thứ) + に + Động từ-ます。",
+      "explanation": "Trợ từ に đặt sau mốc thời gian có con số cụ thể (giờ, phút, ngày, tháng) để chỉ thời điểm xảy ra hành động. Không dùng に sau 毎日, 毎朝, 今日, 昨日, 明日.",
+      "examples": [
+        {
+          "ja": "わたしは毎朝7時に起きます。",
+          "hiragana": "わたしは まいあさ しちじに おきます。",
+          "romaji": "Watashi wa maiasa shichiji ni okimasu.",
+          "vi": "Mỗi sáng tôi thức dậy lúc 7 giờ."
+        },
+        {
+          "ja": "午前の授業は8時10分に始まります。",
+          "hiragana": "ごぜんの じゅぎょうは はちじじゅっぷんに はじまります。",
+          "romaji": "Gozen no jugyou wa hachiji-juppun ni hajimarimasu.",
+          "vi": "Tiết học buổi sáng bắt đầu lúc 8 giờ 10 phút."
+        }
+      ],
+      "common_mistakes": [
+        "Thêm に sau 毎日 hoặc 毎朝 (sai: 毎朝に7時に起きます → đúng: 毎朝7時に起きます)."
+      ]
+    },
+    {
+      "id": "L04-G003",
+      "pattern": "～は 〈時間〉に ～ました。",
+      "meaning": "~ đã làm [hành động] vào lúc [thời gian] (thì quá khứ).",
+      "structure": "Chủ ngữ + は + Thời điểm quá khứ + に + Động từ-ました。",
+      "explanation": "Chuyển đuôi động từ từ ～ます sang ～ました để diễn đạt hành động đã hoàn thành trong quá khứ.",
+      "examples": [
+        {
+          "ja": "わたしは昨日の夜12時に寝ました。",
+          "hiragana": "わたしは きのうの よる じゅうにじに ねました。",
+          "romaji": "Watashi wa kinou no yoru juuniji ni nemashita.",
+          "vi": "Tối hôm qua tôi đã đi ngủ lúc 12 giờ."
+        },
+        {
+          "ja": "わたしは昨日夜12時まで勉強しました。",
+          "hiragana": "わたしは きのう よる じゅうにじまで べんきょうしました。",
+          "romaji": "Watashi wa kinou yoru juuniji made benkyou shimashita.",
+          "vi": "Tối hôm qua tôi đã học bài đến 12 giờ."
+        }
+      ],
+      "common_mistakes": [
+        "Dùng ～ます khi câu có trạng từ quá khứ như 昨日 (hôm qua)."
+      ]
+    },
+    {
+      "id": "L04-G004",
+      "pattern": "～は 〈時間1〉から 〈時間2〉まで ～ます。",
+      "meaning": "~ làm [hành động] từ [thời gian 1] đến [thời gian 2].",
+      "structure": "Chủ ngữ + は + Thời gian 1 + から + Thời gian 2 + まで + Động từ-ます。",
+      "explanation": "から chỉ điểm bắt đầu, まで chỉ điểm kết thúc của một hành động kéo dài theo thời gian.",
+      "examples": [
+        {
+          "ja": "わたしは10時から12時まで勉強します。",
+          "hiragana": "わたしは じゅうじから じゅうにじまで べんきょうします。",
+          "romaji": "Watashi wa juuji kara juuniji made benkyou shimasu.",
+          "vi": "Tôi học bài từ 10 giờ đến 12 giờ."
+        },
+        {
+          "ja": "わたしは朝から晩まで勉強します。",
+          "hiragana": "わたしは あさから ばんまで べんきょうします。",
+          "romaji": "Watashi wa asa kara ban made benkyou shimasu.",
+          "vi": "Tôi học từ sáng đến tối."
+        }
+      ],
+      "common_mistakes": [
+        "Quên trợ từ まで sau mốc thời gian thứ 2 (sai: 月曜日から金曜日勉強します → đúng: 月曜日から金曜日まで勉強します)."
+      ]
+    },
+    {
+      "id": "L04-G005",
+      "pattern": "～は 〈時間1〉から 〈時間2〉までです。",
+      "meaning": "~ là từ [thời gian 1] đến [thời gian 2].",
+      "structure": "Danh từ (sự kiện/địa điểm) + は + Thời gian 1 + から + Thời gian 2 + まで + です。",
+      "explanation": "Dùng trực tiếp với です khi nói giờ mở cửa, giờ học, giờ nghỉ trưa, ca làm việc mà không cần lặp lại động từ.",
+      "examples": [
+        {
+          "ja": "図書館は毎日朝8時半から夜10時までです。",
+          "hiragana": "としょかんは まいにち あさ はちじはんから よる じゅうじまでです。",
+          "romaji": "Toshokan wa mainichi asa hachijihan kara yoru juuji made desu.",
+          "vi": "Thư viện mở cửa mỗi ngày từ 8 giờ rưỡi sáng đến 10 giờ tối."
+        },
+        {
+          "ja": "講義は10時半から12時までです。",
+          "hiragana": "こうぎは じゅうじはんから じゅうにじまでです。",
+          "romaji": "Kougi wa juujihan kara juuniji made desu.",
+          "vi": "Bài giảng từ 10 giờ rưỡi đến 12 giờ."
+        }
+      ],
+      "common_mistakes": [
+        "Thiếu です ở cuối câu lịch sự."
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "L04-D001",
+      "title": "宿題 二 (Trang 69): Hỏi đáp về các thứ trong tuần",
+      "lines": [
+        {
+          "speaker": "先生",
+          "line": "今日は水曜日ですか。",
+          "hiragana": "きょうは すいようびですか。",
+          "romaji": "Kyou wa suiyoubi desu ka.",
+          "translation": "Hôm nay là Thứ Tư phải không?"
+        },
+        {
+          "speaker": "学生",
+          "line": "はい、そうです。水曜日です。",
+          "hiragana": "はい、そうです。すいようびです。",
+          "romaji": "Hai, sou desu. Suiyoubi desu.",
+          "translation": "Vâng, đúng ạ. Là Thứ Tư."
+        },
+        {
+          "speaker": "先生",
+          "line": "明日は何曜日ですか。",
+          "hiragana": "あしたは なんようびですか。",
+          "romaji": "Ashita wa nanyoubi desu ka.",
+          "translation": "Ngày mai là thứ mấy?"
+        },
+        {
+          "speaker": "学生",
+          "line": "木曜日です。",
+          "hiragana": "もくようびです。",
+          "romaji": "Mokuyoubi desu.",
+          "translation": "Là Thứ Năm ạ."
+        },
+        {
+          "speaker": "先生",
+          "line": "あさっては何曜日ですか。",
+          "hiragana": "あさっては なんようびですか。",
+          "romaji": "Asatte wa nanyoubi desu ka.",
+          "translation": "Ngày kia là thứ mấy?"
+        },
+        {
+          "speaker": "学生",
+          "line": "金曜日です。",
+          "hiragana": "きんようびです。",
+          "romaji": "Kinyoubi desu.",
+          "translation": "Là Thứ Sáu ạ."
+        },
+        {
+          "speaker": "先生",
+          "line": "昨日は何曜日でしたか。",
+          "hiragana": "きのうは なんようびでしたか。",
+          "romaji": "Kinou wa nanyoubi deshita ka.",
+          "translation": "Hôm qua là thứ mấy?"
+        },
+        {
+          "speaker": "学生",
+          "line": "火曜日でした。",
+          "hiragana": "かようびでした。",
+          "romaji": "Kayoubi deshita.",
+          "translation": "Là Thứ Ba ạ."
+        },
+        {
+          "speaker": "先生",
+          "line": "おとといは何曜日でしたか。",
+          "hiragana": "おとといは なんようびでしたか。",
+          "romaji": "Ototoi wa nanyoubi deshita ka.",
+          "translation": "Hôm kia là thứ mấy?"
+        },
+        {
+          "speaker": "学生",
+          "line": "月曜日でした。",
+          "hiragana": "げつようびでした。",
+          "romaji": "Getsuyoubi deshita.",
+          "translation": "Là Thứ Hai ạ."
+        }
+      ]
+    }
+  ],
+  "reading_passages": [
+    {
+      "id": "L04-R001",
+      "title": "本文 (Trang 63): Lịch sinh hoạt và học tập của tôi",
+      "source_page": 63,
+      "sentences": [
+        {
+          "ja": "わたしは毎朝7時に起きます。",
+          "hiragana": "わたしは まいあさ しちじに おきます。",
+          "romaji": "Watashi wa maiasa shichiji ni okimasu.",
+          "translation": "Mỗi sáng tôi thức dậy lúc 7 giờ."
+        },
+        {
+          "ja": "午前の授業は8時10分に始まります。",
+          "hiragana": "ごぜんの じゅぎょうは はちじじゅっぷんに はじまります。",
+          "romaji": "Gozen no jugyou wa hachiji-juppun ni hajimarimasu.",
+          "translation": "Tiết học buổi sáng bắt đầu lúc 8 giờ 10 phút."
+        },
+        {
+          "ja": "昼休みは12時10分から1時20分までです。",
+          "hiragana": "ひるやすみは じゅうにじじゅっぷんから いちじにじゅっぷんまでです。",
+          "romaji": "Hiruyasumi wa juuniji-juppun kara ichiji-nijuppun made desu.",
+          "translation": "Giờ nghỉ trưa từ 12 giờ 10 đến 1 giờ 20."
+        },
+        {
+          "ja": "午後の授業は5時10分に終わります。",
+          "hiragana": "ごごの じゅぎょうは ごじじゅっぷんに おわります。",
+          "romaji": "Gogo no jugyou wa goji-juppun ni owarimasu.",
+          "translation": "Tiết học buổi chiều kết thúc lúc 5 giờ 10 phút."
+        },
+        {
+          "ja": "アルバイトは月曜日と水曜日の夜6時半から10時までです。",
+          "hiragana": "あるばいとは げつようびと すいようびの よる ろくじはんから じゅうじまでです。",
+          "romaji": "Arubaito wa getsuyoubi to suiyoubi no yoru rokujihan kara juuji made desu.",
+          "translation": "Việc làm thêm vào tối Thứ Hai và Thứ Tư từ 6 giờ rưỡi đến 10 giờ."
+        },
+        {
+          "ja": "来週は中間テストです。",
+          "hiragana": "らいしゅうは ちゅうかんてすとです。",
+          "romaji": "Raishuu wa chuukan tesuto desu.",
+          "translation": "Tuần sau là kỳ thi giữa kỳ."
+        },
+        {
+          "ja": "今週は毎日図書館で勉強します。",
+          "hiragana": "こんしゅうは まいにち としょかんで べんきょうします。",
+          "romaji": "Konshuu wa mainichi toshokan de benkyou shimasu.",
+          "translation": "Tuần này mỗi ngày tôi đều học ở thư viện."
+        }
+      ]
+    }
+  ],
+  "writing_characters": [
+    {
+      "character": "毎朝",
+      "reading": "まいあさ",
+      "meaning_vi": "mỗi sáng"
+    },
+    {
+      "character": "起きます",
+      "reading": "おきます",
+      "meaning_vi": "thức dậy"
+    },
+    {
+      "character": "寝ます",
+      "reading": "ねます",
+      "meaning_vi": "ngủ"
+    },
+    {
+      "character": "勉強",
+      "reading": "べんきょう",
+      "meaning_vi": "học tập"
+    },
+    {
+      "character": "授業",
+      "reading": "じゅぎょう",
+      "meaning_vi": "giờ học"
+    },
+    {
+      "character": "曜日",
+      "reading": "ようび",
+      "meaning_vi": "thứ trong tuần"
+    },
+    {
+      "character": "午前",
+      "reading": "ごぜん",
+      "meaning_vi": "buổi sáng (AM)"
+    },
+    {
+      "character": "午後",
+      "reading": "ごご",
+      "meaning_vi": "buổi chiều (PM)"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L04-E001",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 1-① (Trang 66): Tạo câu theo mẫu わたしは 朝 〈時間〉に 起きます。 Từ gợi ý: 7時",
+      "audio_text": "わたしは朝7時に起きます。",
+      "target_text": "わたしは朝7時に起きます。",
+      "options": [],
+      "correct_answer": "わたしは朝7時に起きます。",
+      "accepted_answers": [
+        "わたしは朝7時に起きます",
+        "わたしはあさしちじにおきます"
+      ],
+      "explanation_vi": "7時 đọc là しちじ. Cả câu: Tôi thức dậy lúc 7 giờ sáng.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 66
+    },
+    {
+      "id": "L04-E002",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 1-② (Trang 66): Tạo câu theo mẫu わたしは 朝 〈時間〉に 起きます。 Từ gợi ý: 7時半",
+      "audio_text": "わたしは朝7時半に起きます。",
+      "target_text": "わたしは朝7時半に起きます。",
+      "options": [],
+      "correct_answer": "わたしは朝7時半に起きます。",
+      "accepted_answers": [
+        "わたしは朝7時半に起きます",
+        "わたしはあさしちじはんにおきます"
+      ],
+      "explanation_vi": "7時半 đọc là しちじはん. Cả câu: Tôi thức dậy lúc 7 giờ rưỡi sáng.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 66
+    },
+    {
+      "id": "L04-E003",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 1-③ (Trang 66): Tạo câu theo mẫu わたしは 朝 〈時間〉に 起きます。 Từ gợi ý: 8時15分",
+      "audio_text": "わたしは朝8時15分に起きます。",
+      "target_text": "わたしは朝8時15分に起きます。",
+      "options": [],
+      "correct_answer": "わたしは朝8時15分に起きます。",
+      "accepted_answers": [
+        "わたしは朝8時15分に起きます",
+        "わたしはあさはちじじゅうごふんにおきます"
+      ],
+      "explanation_vi": "8時15分 đọc là はちじじゅうごふん. Cả câu: Tôi thức dậy lúc 8 giờ 15 phút sáng.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 66
+    },
+    {
+      "id": "L04-E004",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 2-① (Trang 66): Tạo câu quá khứ theo mẫu わたしは 昨日の夜 〈時間〉に 寝ました。 Từ gợi ý: 10時半",
+      "audio_text": "わたしは昨日の夜10時半に寝ました。",
+      "target_text": "わたしは昨日の夜10時半に寝ました。",
+      "options": [],
+      "correct_answer": "わたしは昨日の夜10時半に寝ました。",
+      "accepted_answers": [
+        "わたしは昨日の夜10時半に寝ました",
+        "私は昨日の夜10時半に寝ました"
+      ],
+      "explanation_vi": "Tối hôm qua tôi đã ngủ lúc 10 giờ rưỡi.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 66
+    },
+    {
+      "id": "L04-E005",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 2-② (Trang 66): Tạo câu quá khứ theo mẫu わたしは 昨日の夜 〈時間〉に 寝ました。 Từ gợi ý: 11時40分",
+      "audio_text": "わたしは昨日の夜11時40分に寝ました。",
+      "target_text": "わたしは昨日の夜11時40分に寝ました。",
+      "options": [],
+      "correct_answer": "わたしは昨日の夜11時40分に寝ました。",
+      "accepted_answers": [
+        "わたしは昨日の夜11時40分に寝ました",
+        "私は昨日の夜11時40分に寝ました"
+      ],
+      "explanation_vi": "11時40分 đọc là じゅういちじ よんじゅっぷん.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 66
+    },
+    {
+      "id": "L04-E006",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 2-③ (Trang 66): Tạo câu quá khứ theo mẫu わたしは 昨日の夜 〈時間〉に 寝ました。 Từ gợi ý: 9時",
+      "audio_text": "わたしは昨日の夜9時に寝ました。",
+      "target_text": "わたしは昨日の夜9時に寝ました。",
+      "options": [],
+      "correct_answer": "わたしは昨日の夜9時に寝ました。",
+      "accepted_answers": [
+        "わたしは昨日の夜9時に寝ました",
+        "私は昨日の夜9時に寝ました"
+      ],
+      "explanation_vi": "9時 đọc là くじ (không phải きゅうじ).",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 66
+    },
+    {
+      "id": "L04-E007",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 3-① (Trang 67): Tạo câu theo mẫu わたしは 〈時間〉から 〈時間〉まで 勉強します。 Từ gợi ý: 9時半・11時",
+      "audio_text": "わたしは9時半から11時まで勉強します。",
+      "target_text": "わたしは9時半から11時まで勉強します。",
+      "options": [],
+      "correct_answer": "わたしは9時半から11時まで勉強します。",
+      "accepted_answers": [
+        "わたしは9時半から11時まで勉強します"
+      ],
+      "explanation_vi": "Tôi học từ 9 giờ rưỡi đến 11 giờ.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 67
+    },
+    {
+      "id": "L04-E008",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 3-② (Trang 67): Tạo câu theo mẫu わたしは 〈時間〉から 〈時間〉まで 勉強します。 Từ gợi ý: 朝・晩",
+      "audio_text": "わたしは朝から晩まで勉強します。",
+      "target_text": "わたしは朝から晩まで勉強します。",
+      "options": [],
+      "correct_answer": "わたしは朝から晩まで勉強します。",
+      "accepted_answers": [
+        "わたしは朝から晩まで勉強します"
+      ],
+      "explanation_vi": "Tôi học từ sáng đến tối.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 67
+    },
+    {
+      "id": "L04-E009",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 3-③ (Trang 67): Tạo câu theo mẫu わたしは 〈時間〉から 〈時間〉まで 勉強します。 Từ gợi ý: 月曜日・金曜日",
+      "audio_text": "わたしは月曜日から金曜日まで勉強します。",
+      "target_text": "わたしは月曜日から金曜日まで勉強します。",
+      "options": [],
+      "correct_answer": "わたしは月曜日から金曜日まで勉強します。",
+      "accepted_answers": [
+        "わたしは月曜日から金曜日まで勉強します"
+      ],
+      "explanation_vi": "Lưu ý không được thiếu trợ từ まで sau 金曜日.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 67
+    },
+    {
+      "id": "L04-E010",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 4-① (Trang 67): Tạo câu theo mẫu 講義は 〈時間〉から 〈時間〉までです。 Từ gợi ý: 午後1時・2時半",
+      "audio_text": "講義は午後1時から2時半までです。",
+      "target_text": "講義は午後1時から2時半までです。",
+      "options": [],
+      "correct_answer": "講義は午後1時から2時半までです。",
+      "accepted_answers": [
+        "講義は午後1時から2時半までです"
+      ],
+      "explanation_vi": "Bài giảng từ 1 giờ chiều đến 2 giờ rưỡi.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 67
+    },
+    {
+      "id": "L04-E011",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 4-② (Trang 67): Tạo câu theo mẫu 講義は 〈時間〉から 〈時間〉までです。 Từ gợi ý: 朝8時・9時",
+      "audio_text": "講義は朝8時から9時までです。",
+      "target_text": "講義は朝8時から9時までです。",
+      "options": [],
+      "correct_answer": "講義は朝8時から9時までです。",
+      "accepted_answers": [
+        "講義は朝8時から9時までです"
+      ],
+      "explanation_vi": "Bài giảng từ 8 giờ sáng đến 9 giờ.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 67
+    },
+    {
+      "id": "L04-E012",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 4-③ (Trang 67): Tạo câu theo mẫu 講義は 〈時間〉から 〈時間〉までです。 Từ gợi ý: 朝9時・昼1時",
+      "audio_text": "講義は朝9時から昼1時までです。",
+      "target_text": "講義は朝9時から昼1時までです。",
+      "options": [],
+      "correct_answer": "講義は朝9時から昼1時までです。",
+      "accepted_answers": [
+        "講義は朝9時から昼1時までです"
+      ],
+      "explanation_vi": "Bài giảng từ 9 giờ sáng đến 1 giờ trưa.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 67
+    },
+    {
+      "id": "L04-E013",
+      "skill": "reading",
+      "type": "sentence_reordering",
+      "question": "宿題 一-1 (Trang 69): Sắp xếp các từ sau thành câu hoàn chỉnh:\nから ／ 1時半 ／ 12時 ／ は ／ 昼 ／ です ／ 休み ／ 会社の ／ まで",
+      "audio_text": "会社の昼休みは12時から1時半までです。",
+      "target_text": "会社の昼休みは12時から1時半までです。",
+      "options": [
+        "から",
+        "1時半",
+        "12時",
+        "は",
+        "昼",
+        "です",
+        "休み",
+        "会社の",
+        "まで"
+      ],
+      "correct_answer": "会社の昼休みは12時から1時半までです。",
+      "accepted_answers": [
+        "会社の昼休みは12時から1時半までです"
+      ],
+      "explanation_vi": "Giờ nghỉ trưa của công ty là từ 12 giờ đến 1 giờ rưỡi.",
+      "difficulty": 2,
+      "source": "textbook",
+      "source_page": 69
+    },
+    {
+      "id": "L04-E014",
+      "skill": "reading",
+      "type": "sentence_reordering",
+      "question": "宿題 一-2 (Trang 69): Sắp xếp các từ sau thành câu hoàn chỉnh:\n授業 ／ の ／ 始まります ／ 10時20分 ／ 日本語 ／ に ／ は",
+      "audio_text": "日本語の授業は10時20分に始まります。",
+      "target_text": "日本語の授業は10時20分に始まります。",
+      "options": [
+        "授業",
+        "の",
+        "始まります",
+        "10時20分",
+        "日本語",
+        "に",
+        "は"
+      ],
+      "correct_answer": "日本語の授業は10時20分に始まります。",
+      "accepted_answers": [
+        "日本語の授業は10時20分に始まります"
+      ],
+      "explanation_vi": "Tiết học tiếng Nhật bắt đầu lúc 10 giờ 20 phút.",
+      "difficulty": 2,
+      "source": "textbook",
+      "source_page": 69
+    },
+    {
+      "id": "L04-E015",
+      "skill": "reading",
+      "type": "sentence_reordering",
+      "question": "宿題 一-3 (Trang 69): Sắp xếp các từ sau thành câu hoàn chỉnh:\nは ／ 昨日 ／ 夜 ／ に ／ 12時 ／ わたし ／ の ／ 寝ました",
+      "audio_text": "わたしは昨日の夜12時に寝ました。",
+      "target_text": "わたしは昨日の夜12時に寝ました。",
+      "options": [
+        "は",
+        "昨日",
+        "夜",
+        "に",
+        "12時",
+        "わたし",
+        "の",
+        "寝ました"
+      ],
+      "correct_answer": "わたしは昨日の夜12時に寝ました。",
+      "accepted_answers": [
+        "わたしは昨日の夜12時に寝ました"
+      ],
+      "explanation_vi": "Tối hôm qua tôi đã ngủ lúc 12 giờ.",
+      "difficulty": 2,
+      "source": "textbook",
+      "source_page": 69
+    },
+    {
+      "id": "L04-E016",
+      "skill": "reading",
+      "type": "sentence_reordering",
+      "question": "宿題 一-4 (Trang 69): Sắp xếp các từ sau thành câu hoàn chỉnh:\n金曜日 ／ 勉強します ／ 月曜日 ／ まで ／ 毎週 ／ から",
+      "audio_text": "毎週月曜日から金曜日まで勉強します。",
+      "target_text": "毎週月曜日から金曜日まで勉強します。",
+      "options": [
+        "金曜日",
+        "勉強します",
+        "月曜日",
+        "まで",
+        "毎週",
+        "から"
+      ],
+      "correct_answer": "毎週月曜日から金曜日まで勉強します。",
+      "accepted_answers": [
+        "毎週月曜日から金曜日まで勉強します"
+      ],
+      "explanation_vi": "Mỗi tuần tôi học từ Thứ Hai đến Thứ Sáu.",
+      "difficulty": 2,
+      "source": "textbook",
+      "source_page": 69
+    },
+    {
+      "id": "L04-E017",
+      "skill": "grammar",
+      "type": "fill_in_the_blank",
+      "question": "宿題 二 (Trang 69): Biết hôm nay là Thứ Tư (水曜日), điền thứ thích hợp vào 4 chỗ trống:\n明日は（ ① ）です。\nあさっては（ ② ）です。\n昨日は（ ③ ）でした。\nおとといは（ ④ ）でした。",
+      "audio_text": "明日は木曜日です。あさっては金曜日です。昨日は火曜日でした。おとといは月曜日でした。",
+      "target_text": "①木曜日 ②金曜日 ③火曜日 ④月曜日",
+      "options": [
+        "月曜日",
+        "火曜日",
+        "水曜日",
+        "木曜日",
+        "金曜日",
+        "土曜日",
+        "日曜日"
+      ],
+      "correct_answer": "①木曜日, ②金曜日, ③火曜日, ④月曜日",
+      "accepted_answers": [
+        "木曜日, 金曜日, 火曜日, 月曜日"
+      ],
+      "explanation_vi": "Hôm nay = 水曜日 (Thứ 4) → 明日 (mai) = 木曜日 (Thứ 5), あさって (ngày kia) = 金曜日 (Thứ 6), 昨日 (hôm qua) = 火曜日 (Thứ 3), おととい (hôm kia) = 月曜日 (Thứ 2).",
+      "difficulty": 2,
+      "source": "textbook",
+      "source_page": 69
+    },
+    {
+      "id": "L04-E018",
+      "skill": "listening",
+      "type": "multiple_choice",
+      "question": "Nghe câu sau và chọn khoảng thời gian đúng:",
+      "audio_text": "昼休みは12時10分から1時20分までです。",
+      "target_text": "12:10 - 13:20",
+      "options": [
+        "12:00 - 13:00",
+        "12:10 - 13:20",
+        "12:20 - 13:10",
+        "12:30 - 13:30"
+      ],
+      "correct_answer": "12:10 - 13:20",
+      "accepted_answers": [
+        "12:10 - 13:20"
+      ],
+      "explanation_vi": "12時10分 (じゅうにじじゅっぷん) から 1時20分 (いちじにじゅっぷん) まで.",
+      "difficulty": 1,
+      "source": "ai_generated",
+      "source_page": 63
+    },
+    {
+      "id": "L04-E019",
+      "skill": "speaking",
+      "type": "read_aloud",
+      "question": "Đọc to câu sau (chú ý phát âm 7時 là しちじ):",
+      "audio_text": "わたしは毎朝7時に起きます。",
+      "target_text": "わたしは毎朝7時に起きます。",
+      "options": [],
+      "correct_answer": "わたしは毎朝7時に起きます。",
+      "accepted_answers": [
+        "わたしはまいあさしちじにおきます"
+      ],
+      "explanation_vi": "Đọc chuẩn: Watashi wa maiasa shichiji ni okimasu.",
+      "difficulty": 1,
+      "source": "ai_generated",
+      "source_page": 63
+    },
+    {
+      "id": "L04-E020",
+      "skill": "reading",
+      "type": "multiple_choice",
+      "question": "Dựa vào bài đọc 本文 (trang 63), nhân vật 'tôi' đi làm thêm (アルバイト) vào các ngày nào?",
+      "audio_text": "アルバイトは月曜日と水曜日の夜6時半から10時までです。",
+      "target_text": "Thứ Hai và Thứ Tư",
+      "options": [
+        "Thứ Hai và Thứ Sáu",
+        "Thứ Hai và Thứ Tư",
+        "Thứ Ba và Thứ Năm",
+        "Mỗi ngày"
+      ],
+      "correct_answer": "Thứ Hai và Thứ Tư",
+      "accepted_answers": [
+        "Thứ Hai và Thứ Tư"
+      ],
+      "explanation_vi": "月曜日 (Thứ Hai) と 水曜日 (Thứ Tư).",
+      "difficulty": 1,
+      "source": "ai_generated",
+      "source_page": 63
+    },
+    {
+      "id": "L04-E021",
+      "skill": "writing",
+      "type": "dictation",
+      "question": "Nghe và gõ lại câu tiếng Nhật:",
+      "audio_text": "来週は中間テストです。",
+      "target_text": "来週は中間テストです。",
+      "options": [],
+      "correct_answer": "来週は中間テストです。",
+      "accepted_answers": [
+        "らいしゅうはちゅうかんてすとです",
+        "来週は中間テストです"
+      ],
+      "explanation_vi": "来週 (らいしゅう - tuần sau), 中間テスト (ちゅうかんてすと - thi giữa kỳ).",
+      "difficulty": 2,
+      "source": "ai_generated",
+      "source_page": 63
+    },
+    {
+      "id": "L04-E022",
+      "skill": "vocabulary",
+      "type": "multiple_choice",
+      "question": "Từ 「おととい」 có nghĩa là gì?",
+      "audio_text": "おととい",
+      "target_text": "Hôm kia",
+      "options": [
+        "Hôm qua",
+        "Hôm kia",
+        "Ngày mai",
+        "Ngày kia"
+      ],
+      "correct_answer": "Hôm kia",
+      "accepted_answers": [
+        "Hôm kia"
+      ],
+      "explanation_vi": "おととい = hôm kia (2 ngày trước), あさって = ngày kia (2 ngày sau).",
+      "difficulty": 1,
+      "source": "ai_generated",
+      "source_page": 61
+    },
+    {
+      "id": "L04-E023",
+      "skill": "review",
+      "type": "multiple_choice",
+      "question": "Chọn câu đúng ngữ pháp:",
+      "audio_text": "わたしは昨日夜12時まで勉強しました。",
+      "target_text": "わたしは昨日夜12時まで勉強しました。",
+      "options": [
+        "わたしは昨日夜12時まで勉強します。",
+        "わたしは昨日夜12時にまで勉強しました。",
+        "わたしは昨日夜12時まで勉強しました。",
+        "わたしは昨日に夜12時まで勉強しました。"
+      ],
+      "correct_answer": "わたしは昨日夜12時まで勉強しました。",
+      "accepted_answers": [
+        "わたしは昨日夜12時まで勉強しました。"
+      ],
+      "explanation_vi": "Có 昨日 (hôm qua) nên động từ phải chia quá khứ 勉強しました, và không thêm に sau 昨日 hoặc trước まで.",
+      "difficulty": 2,
+      "source": "ai_generated",
+      "source_page": 62
+    }
+  ],
+  "missing": [
+    64,
+    65,
+    68
+  ]
+}

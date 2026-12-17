@@ -1,0 +1,881 @@
+{
+  "book_id": "nihongo-daisuki-1",
+  "book_title": "日本語大好き 1",
+  "category": "supplement",
+  "language": "ja",
+  "lesson_id": "lesson-05",
+  "lesson_number": 5,
+  "title_ja": "第5課 わたしは MRTで 大学へ 行きます。",
+  "title_vi": "Bài 5: Tôi đi đến trường đại học bằng tàu điện MRT.",
+  "pages": [
+    70,
+    76,
+    77,
+    79
+  ],
+  "objectives": [
+    "Sử dụng động từ di chuyển (行きます, 来ます, 帰ります) cùng trợ từ chỉ phương hướng へ.",
+    "Diễn đạt phương tiện giao thông với trợ từ で (và trường hợp ngoại lệ 歩いて không dùng で).",
+    "Diễn đạt đi cùng ai với trợ từ と.",
+    "Hỏi và trả lời về ngày tháng năm sinh (何月何日ですか) và thời điểm di chuyển (いつ)."
+  ],
+  "vocabulary": [
+    {
+      "id": "L05-V001",
+      "word": "行きます",
+      "hiragana": "いきます",
+      "romaji": "ikimasu",
+      "meaning_zh": "去",
+      "meaning_vi": "đi",
+      "part_of_speech": "động từ nhóm 1",
+      "example": "わたしはMRTで大学へ行きます。",
+      "example_reading": "わたしは えむあーるてぃーで だいがくへ いきます。",
+      "translation": "Tôi đi đến trường đại học bằng tàu điện MRT.",
+      "memory_tip": "行 (hành) + きます.",
+      "source_page": 70
+    },
+    {
+      "id": "L05-V002",
+      "word": "帰ります",
+      "hiragana": "かえります",
+      "romaji": "kaerimasu",
+      "meaning_zh": "回家；回去；回來",
+      "meaning_vi": "về (nhà, quê, nước)",
+      "part_of_speech": "động từ nhóm 1",
+      "example": "うちへ帰ります。",
+      "example_reading": "うちへ かえります。",
+      "translation": "Tôi về nhà.",
+      "memory_tip": "帰 (quy) — động từ nhóm 1 đặc biệt.",
+      "source_page": 70
+    },
+    {
+      "id": "L05-V003",
+      "word": "休みます",
+      "hiragana": "やすみます",
+      "romaji": "yasumimasu",
+      "meaning_zh": "休息",
+      "meaning_vi": "nghỉ ngơi, nghỉ học/nghỉ làm",
+      "part_of_speech": "động từ nhóm 1",
+      "example": "うちで休みます。",
+      "example_reading": "うちで やすみます。",
+      "translation": "Tôi nghỉ ngơi ở nhà.",
+      "memory_tip": "Chữ 休 gồm Nhân (亻 - người) tựa vào Mộc (木 - cây) = nghỉ ngơi.",
+      "source_page": 70
+    },
+    {
+      "id": "L05-V004",
+      "word": "疲れます",
+      "hiragana": "つかれます",
+      "romaji": "tsukaremasu",
+      "meaning_zh": "疲累；疲倦",
+      "meaning_vi": "mệt mỏi",
+      "part_of_speech": "động từ nhóm 2",
+      "example": "毎日勉強しますから、疲れます。",
+      "example_reading": "まいにち べんきょうしますから、つかれます。",
+      "translation": "Vì mỗi ngày đều học nên mệt mỏi.",
+      "memory_tip": "疲 (bì/mệt).",
+      "source_page": 70
+    },
+    {
+      "id": "L05-V005",
+      "word": "来ます",
+      "hiragana": "きます",
+      "romaji": "kimasu",
+      "meaning_zh": "來",
+      "meaning_vi": "đến, tới",
+      "part_of_speech": "động từ nhóm 3",
+      "example": "バスで学校へ来ます。",
+      "example_reading": "ばすで がっこうへ きます。",
+      "translation": "Tôi đến trường bằng xe buýt.",
+      "memory_tip": "Động từ nhóm 3 (biến cách カ).",
+      "source_page": 70
+    },
+    {
+      "id": "L05-V006",
+      "word": "バイク",
+      "hiragana": "ばいく",
+      "romaji": "baiku",
+      "meaning_zh": "機車（＝モーターバイク）",
+      "meaning_vi": "xe máy, xe mô tô",
+      "part_of_speech": "danh từ",
+      "example": "バイクで会社へ行きます。",
+      "example_reading": "ばいくで かいしゃへ いきます。",
+      "translation": "Tôi đi đến công ty bằng xe máy.",
+      "memory_tip": "Viết gọn của motor bike (ở Nhật/Đài Loan chỉ xe máy).",
+      "source_page": 70
+    },
+    {
+      "id": "L05-V007",
+      "word": "タクシー",
+      "hiragana": "たくしー",
+      "romaji": "takushii",
+      "meaning_zh": "計程車",
+      "meaning_vi": "xe taxi",
+      "part_of_speech": "danh từ",
+      "example": "タクシーで病院へ行きます。",
+      "example_reading": "たくしーで びょういんへ いきます。",
+      "translation": "Tôi đi bệnh viện bằng taxi.",
+      "memory_tip": "Phiên âm từ tiếng Anh: taxi.",
+      "source_page": 70
+    },
+    {
+      "id": "L05-V008",
+      "word": "バス",
+      "hiragana": "ばす",
+      "romaji": "basu",
+      "meaning_zh": "公車；巴士",
+      "meaning_vi": "xe buýt",
+      "part_of_speech": "danh từ",
+      "example": "バスで駅へ行きます。",
+      "example_reading": "ばすで えきへ いきます。",
+      "translation": "Tôi đi ra ga bằng xe buýt.",
+      "memory_tip": "Phiên âm từ tiếng Anh: bus.",
+      "source_page": 70
+    },
+    {
+      "id": "L05-V009",
+      "word": "地下鉄",
+      "hiragana": "ちかてつ",
+      "romaji": "chikatetsu",
+      "meaning_zh": "地下鐵",
+      "meaning_vi": "tàu điện ngầm",
+      "part_of_speech": "danh từ",
+      "example": "地下鉄でデパートへ行きます。",
+      "example_reading": "ちかてつで でぱーとへ いきます。",
+      "translation": "Tôi đi trung tâm thương mại bằng tàu điện ngầm.",
+      "memory_tip": "地 (đất) + 下 (dưới) + 鉄 (sắt/đường sắt).",
+      "source_page": 70
+    },
+    {
+      "id": "L05-V010",
+      "word": "MRT",
+      "hiragana": "えむあーるてぃー",
+      "romaji": "emu-aaru-tii",
+      "meaning_zh": "捷運；MRT",
+      "meaning_vi": "tàu điện MRT (hệ thống tàu điện đô thị Đài Loan)",
+      "part_of_speech": "danh từ",
+      "example": "わたしはMRTで大学へ行きます。",
+      "example_reading": "わたしは えむあーるてぃーで だいがくへ いきます。",
+      "translation": "Tôi đi đến trường đại học bằng MRT.",
+      "memory_tip": "Viết tắt của Mass Rapid Transit.",
+      "source_page": 70
+    },
+    {
+      "id": "L05-V011",
+      "word": "うち",
+      "hiragana": "うち",
+      "romaji": "uchi",
+      "meaning_zh": "家",
+      "meaning_vi": "nhà, gia đình",
+      "part_of_speech": "danh từ",
+      "example": "うちへ帰ります。",
+      "example_reading": "うちへ かえります。",
+      "translation": "Tôi về nhà.",
+      "memory_tip": "Thường viết bằng Hiragana うち.",
+      "source_page": 70
+    },
+    {
+      "id": "L05-V012",
+      "word": "本屋",
+      "hiragana": "ほんや",
+      "romaji": "honya",
+      "meaning_zh": "書店",
+      "meaning_vi": "hiệu sách, nhà sách",
+      "part_of_speech": "danh từ",
+      "example": "本屋へ行きます。",
+      "example_reading": "ほんやへ いきます。",
+      "translation": "Tôi đi hiệu sách.",
+      "memory_tip": "本 (sách) + 屋 (cửa hàng).",
+      "source_page": 70
+    },
+    {
+      "id": "L05-V013",
+      "word": "病院",
+      "hiragana": "びょういん",
+      "romaji": "byouin",
+      "meaning_zh": "醫院",
+      "meaning_vi": "bệnh viện",
+      "part_of_speech": "danh từ",
+      "example": "病院へ行きます。",
+      "example_reading": "びょういんへ いきます。",
+      "translation": "Tôi đi bệnh viện.",
+      "memory_tip": "Cẩn thận nhầm với 美容院 (びよういん - tiệm làm tóc).",
+      "source_page": 70
+    },
+    {
+      "id": "L05-V014",
+      "word": "映画館",
+      "hiragana": "えいがかん",
+      "romaji": "eigakan",
+      "meaning_zh": "電影院",
+      "meaning_vi": "rạp chiếu phim",
+      "part_of_speech": "danh từ",
+      "example": "映画館へ行きます。",
+      "example_reading": "えいがかんへ いきます。",
+      "translation": "Tôi đi rạp chiếu phim.",
+      "memory_tip": "映画 (điện ảnh/phim) + 館 (quán/tòa nhà).",
+      "source_page": 70
+    },
+    {
+      "id": "L05-V015",
+      "word": "動物園",
+      "hiragana": "どうぶつえん",
+      "romaji": "doubutsuen",
+      "meaning_zh": "動物園",
+      "meaning_vi": "sở thú, vườn bách thú",
+      "part_of_speech": "danh từ",
+      "example": "日曜日に動物園へ行きます。",
+      "example_reading": "にちようびに どうぶつえんへ いきます。",
+      "translation": "Chủ nhật tôi đi sở thú.",
+      "memory_tip": "動物 (động vật) + 園 (vườn).",
+      "source_page": 70
+    },
+    {
+      "id": "L05-V016",
+      "word": "博物館",
+      "hiragana": "はくぶつかん",
+      "romaji": "hakubutsukan",
+      "meaning_zh": "博物館",
+      "meaning_vi": "bảo tàng",
+      "part_of_speech": "danh từ",
+      "example": "博物館へ行きます。",
+      "example_reading": "はくぶつかんへ いきます。",
+      "translation": "Tôi đi viện bảo tàng.",
+      "memory_tip": "博物 (bác vật) + 館 (quán).",
+      "source_page": 70
+    },
+    {
+      "id": "L05-V017",
+      "word": "夜市",
+      "hiragana": "よいち",
+      "romaji": "yoichi",
+      "meaning_zh": "夜市",
+      "meaning_vi": "chợ đêm",
+      "part_of_speech": "danh từ",
+      "example": "夜、夜市へ行きます。",
+      "example_reading": "よる、よいちへ いきます。",
+      "translation": "Buổi tối tôi đi chợ đêm.",
+      "memory_tip": "夜 (đêm - よ) + 市 (chợ - いち).",
+      "source_page": 70
+    },
+    {
+      "id": "L05-V018",
+      "word": "温泉",
+      "hiragana": "おんせん",
+      "romaji": "onsen",
+      "meaning_zh": "溫泉",
+      "meaning_vi": "suối nước nóng",
+      "part_of_speech": "danh từ",
+      "example": "温泉へ行きます。",
+      "example_reading": "おんせんへ いきます。",
+      "translation": "Tôi đi suối nước nóng.",
+      "memory_tip": "Âm Hán Việt: Ôn (おん) + Tuyền (せん).",
+      "source_page": 70
+    },
+    {
+      "id": "L05-V019",
+      "word": "デパート",
+      "hiragana": "でぱーと",
+      "romaji": "depaato",
+      "meaning_zh": "百貨公司",
+      "meaning_vi": "trung tâm thương mại, cửa hàng bách hóa",
+      "part_of_speech": "danh từ",
+      "example": "デパートへ行きます。",
+      "example_reading": "でぱーとへ いきます。",
+      "translation": "Tôi đi trung tâm thương mại.",
+      "memory_tip": "Viết gọn của department store.",
+      "source_page": 70
+    },
+    {
+      "id": "L05-V020",
+      "word": "スーパー",
+      "hiragana": "すーぱー",
+      "romaji": "suupaa",
+      "meaning_zh": "超市",
+      "meaning_vi": "siêu thị",
+      "part_of_speech": "danh từ",
+      "example": "スーパーへ行きます。",
+      "example_reading": "すーぱーへ いきます。",
+      "translation": "Tôi đi siêu thị.",
+      "memory_tip": "Viết gọn của supermarket.",
+      "source_page": 70
+    }
+  ],
+  "grammar": [
+    {
+      "id": "L05-G001",
+      "pattern": "～は 〈場所〉へ 行きます／来ます／帰ります。",
+      "meaning": "~ đi / đến / về [địa điểm].",
+      "structure": "Chủ ngữ + は + Địa điểm + へ + 行きます / 来ます / 帰ります。",
+      "explanation": "Trợ từ へ (đọc là 'e') đặt sau danh từ địa điểm để chỉ hướng di chuyển của các động từ 行きます (đi), 来ます (đến), 帰ります (về). Khi phủ định hoàn toàn ('không đi đâu cả'), dùng どこへも行きません.",
+      "examples": [
+        {
+          "ja": "わたしは学校へ行きます。",
+          "hiragana": "わたしは がっこうへ いきます。",
+          "romaji": "Watashi wa gakkou e ikimasu.",
+          "vi": "Tôi đi đến trường."
+        },
+        {
+          "ja": "あさってどこへ行きますか。— どこへも行きません。",
+          "hiragana": "あさって どこへ いきますか。— どこへも いきません。",
+          "romaji": "Asatte doko e ikimasu ka. — Doko e mo ikimasen.",
+          "vi": "Ngày kia bạn đi đâu? — Tôi không đi đâu cả."
+        }
+      ],
+      "common_mistakes": [
+        "Đọc trợ từ へ thành 'he' (đúng phải đọc là 'e').",
+        "Dùng khẳng định sau どこへも (phải luôn đi với thể phủ định 行きません)."
+      ]
+    },
+    {
+      "id": "L05-G002",
+      "pattern": "～は 〈交通方式〉で 〈場所〉へ 行きます。",
+      "meaning": "~ đi đến [địa điểm] bằng [phương tiện giao thông].",
+      "structure": "Chủ ngữ + は + Phương tiện + で + Địa điểm + へ + Động từ di chuyển。",
+      "explanation": "Trợ từ で đứng sau phương tiện giao thông để chỉ cách thức di chuyển. Riêng đi bộ (歩いて) KHÔNG dùng trợ từ で.",
+      "examples": [
+        {
+          "ja": "わたしはバスで病院へ行きます。",
+          "hiragana": "わたしは ばすで びょういんへ いきます。",
+          "romaji": "Watashi wa basu de byouin e ikimasu.",
+          "vi": "Tôi đi bệnh viện bằng xe buýt."
+        },
+        {
+          "ja": "わたしは歩いて病院へ行きます。",
+          "hiragana": "わたしは あるいて びょういんへ いきます。",
+          "romaji": "Watashi wa aruite byouin e ikimasu.",
+          "vi": "Tôi đi bộ đến bệnh viện."
+        }
+      ],
+      "common_mistakes": [
+        "Thêm で sau 歩いて (sai: 歩いてで行きます → đúng: 歩いて行きます)."
+      ]
+    },
+    {
+      "id": "L05-G003",
+      "pattern": "～は 〈人〉と 〈場所〉へ 行きます。",
+      "meaning": "~ đi đến [địa điểm] cùng với [ai đó].",
+      "structure": "Chủ ngữ + は + Người + と + Địa điểm + へ + Động từ di chuyển。",
+      "explanation": "Trợ từ と đứng sau danh từ chỉ người biểu thị người cùng thực hiện hành động.",
+      "examples": [
+        {
+          "ja": "わたしは友達と映画館へ行きます。",
+          "hiragana": "わたしは ともだちと えいがかんへ いきます。",
+          "romaji": "Watashi wa tomodachi to eigakan e ikimasu.",
+          "vi": "Tôi đi xem phim cùng với bạn."
+        },
+        {
+          "ja": "わたしは家族と映画館へ行きます。",
+          "hiragana": "わたしは かぞくと えいがかんへ いきます。",
+          "romaji": "Watashi wa kazoku to eigakan e ikimasu.",
+          "vi": "Tôi đi rạp chiếu phim cùng gia đình."
+        }
+      ],
+      "common_mistakes": [
+        "Nhầm lẫn trợ từ と (cùng với ai) và で (bằng phương tiện gì)."
+      ]
+    },
+    {
+      "id": "L05-G004",
+      "pattern": "～の 誕生日は ～月～日です。",
+      "meaning": "Sinh nhật của ~ là ngày ~ tháng ~.",
+      "structure": "Người + の + 誕生日は + Tháng (～月) + Ngày (～日) + です。",
+      "explanation": "Hỏi ngày tháng dùng 何月何日ですか (なんがつなんにちですか). Chú ý cách đọc đặc biệt của 10 ngày đầu tháng và ngày 20 (1日 ついたち, 8日 ようか, 10日 とおか, 20日 はつか).",
+      "examples": [
+        {
+          "ja": "あなたの誕生日は何月何日ですか。— わたしの誕生日は6月10日です。",
+          "hiragana": "あなたの たんじょうびは なんがつなんにちですか。— わたしの たんじょうびは ろくがつとおかです。",
+          "romaji": "Anata no tanjoubi wa nangatsu nannichi desu ka. — Watashi no tanjoubi wa rokugatsu tooka desu.",
+          "vi": "Sinh nhật của bạn là ngày mấy tháng mấy? — Sinh nhật của tôi là ngày 10 tháng 6."
+        }
+      ],
+      "common_mistakes": [
+        "Đọc nhầm 4月 (しがつ), 7月 (しちがつ), 9月 (くがつ) hoặc đọc 1日 thành いちにち thay vì ついたち."
+      ]
+    }
+  ],
+  "dialogues": [],
+  "reading_passages": [],
+  "writing_characters": [
+    {
+      "character": "行きます",
+      "reading": "いきます",
+      "meaning_vi": "đi"
+    },
+    {
+      "character": "帰ります",
+      "reading": "かえります",
+      "meaning_vi": "về"
+    },
+    {
+      "character": "来ます",
+      "reading": "きます",
+      "meaning_vi": "đến"
+    },
+    {
+      "character": "病院",
+      "reading": "びょういん",
+      "meaning_vi": "bệnh viện"
+    },
+    {
+      "character": "映画館",
+      "reading": "えいがかん",
+      "meaning_vi": "rạp chiếu phim"
+    },
+    {
+      "character": "温泉",
+      "reading": "おんせん",
+      "meaning_vi": "suối nước nóng"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L05-E001",
+      "skill": "vocabulary",
+      "type": "multiple_choice",
+      "question": "Từ 「夜市（よいち）」 có nghĩa là gì?",
+      "audio_text": "よいち",
+      "target_text": "Chợ đêm",
+      "options": [
+        "Siêu thị",
+        "Hiệu sách",
+        "Chợ đêm",
+        "Suối nước nóng"
+      ],
+      "correct_answer": "Chợ đêm",
+      "accepted_answers": [
+        "Chợ đêm"
+      ],
+      "explanation_vi": "夜市 (よいち) là chợ đêm.",
+      "difficulty": 1,
+      "source": "ai_generated",
+      "source_page": 70
+    },
+    {
+      "id": "L05-E002",
+      "skill": "listening",
+      "type": "multiple_choice",
+      "question": "Nghe câu sau và chọn phương tiện di chuyển được nhắc đến:",
+      "audio_text": "わたしはMRTで大学へ行きます。",
+      "target_text": "Tàu điện MRT",
+      "options": [
+        "Xe buýt",
+        "Xe máy",
+        "Taxi",
+        "Tàu điện MRT"
+      ],
+      "correct_answer": "Tàu điện MRT",
+      "accepted_answers": [
+        "Tàu điện MRT"
+      ],
+      "explanation_vi": "MRT (エムアールティー) là tàu điện đô thị MRT.",
+      "difficulty": 1,
+      "source": "ai_generated",
+      "source_page": 70
+    },
+    {
+      "id": "L05-E003",
+      "skill": "speaking",
+      "type": "read_aloud",
+      "question": "Đọc to câu tiêu đề Bài 5:",
+      "audio_text": "わたしはMRTで大学へ行きます。",
+      "target_text": "わたしはMRTで大学へ行きます。",
+      "options": [],
+      "correct_answer": "わたしはMRTで大学へ行きます。",
+      "accepted_answers": [
+        "わたしはえむあーるてぃーでだいがくへいきます"
+      ],
+      "explanation_vi": "Chú ý trợ từ へ đọc là 'e' (え).",
+      "difficulty": 1,
+      "source": "ai_generated",
+      "source_page": 70
+    },
+    {
+      "id": "L05-E004",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 1-① (Trang 76): Tạo câu theo mẫu わたしは 〈場所〉へ 行きます。 Từ gợi ý: コンビニ",
+      "audio_text": "わたしはコンビニへ行きます。",
+      "target_text": "わたしはコンビニへ行きます。",
+      "options": [],
+      "correct_answer": "わたしはコンビニへ行きます。",
+      "accepted_answers": [
+        "わたしはコンビニへ行きます"
+      ],
+      "explanation_vi": "Tôi đi cửa hàng tiện lợi.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 76
+    },
+    {
+      "id": "L05-E005",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 1-② (Trang 76): Tạo câu theo mẫu わたしは 〈場所〉へ 行きます。 Từ gợi ý: レストラン",
+      "audio_text": "わたしはレストランへ行きます。",
+      "target_text": "わたしはレストランへ行きます。",
+      "options": [],
+      "correct_answer": "わたしはレストランへ行きます。",
+      "accepted_answers": [
+        "わたしはレストランへ行きます"
+      ],
+      "explanation_vi": "Tôi đi nhà hàng.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 76
+    },
+    {
+      "id": "L05-E006",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 1-③ (Trang 76): Tạo câu theo mẫu わたしは 〈場所〉へ 行きます。 Từ gợi ý: 本屋",
+      "audio_text": "わたしは本屋へ行きます。",
+      "target_text": "わたしは本屋へ行きます。",
+      "options": [],
+      "correct_answer": "わたしは本屋へ行きます。",
+      "accepted_answers": [
+        "わたしは本屋へ行きます",
+        "わたしはほんやへいきます"
+      ],
+      "explanation_vi": "Tôi đi hiệu sách.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 76
+    },
+    {
+      "id": "L05-E007",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 2-① (Trang 76): Tạo câu theo mẫu わたしは 〈交通方式〉で 病院へ 行きます。 Từ gợi ý: 地下鉄で",
+      "audio_text": "わたしは地下鉄で病院へ行きます。",
+      "target_text": "わたしは地下鉄で病院へ行きます。",
+      "options": [],
+      "correct_answer": "わたしは地下鉄で病院へ行きます。",
+      "accepted_answers": [
+        "わたしは地下鉄で病院へ行きます"
+      ],
+      "explanation_vi": "Tôi đi bệnh viện bằng tàu điện ngầm.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 76
+    },
+    {
+      "id": "L05-E008",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 2-② (Trang 76): Tạo câu theo mẫu わたしは 〈交通方式〉で 病院へ 行きます。 Từ gợi ý: タクシーで",
+      "audio_text": "わたしはタクシーで病院へ行きます。",
+      "target_text": "わたしはタクシーで病院へ行きます。",
+      "options": [],
+      "correct_answer": "わたしはタクシーで病院へ行きます。",
+      "accepted_answers": [
+        "わたしはタクシーで病院へ行きます"
+      ],
+      "explanation_vi": "Tôi đi bệnh viện bằng taxi.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 76
+    },
+    {
+      "id": "L05-E009",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 2-③ (Trang 76): Tạo câu theo mẫu đi đến 病院 với từ gợi ý: 歩いて",
+      "audio_text": "わたしは歩いて病院へ行きます。",
+      "target_text": "わたしは歩いて病院へ行きます。",
+      "options": [],
+      "correct_answer": "わたしは歩いて病院へ行きます。",
+      "accepted_answers": [
+        "わたしは歩いて病院へ行きます",
+        "わたしはあるいてびょういんへいきます"
+      ],
+      "explanation_vi": "Lưu ý: 歩いて (đi bộ) KHÔNG đi kèm trợ từ で.",
+      "difficulty": 2,
+      "source": "textbook",
+      "source_page": 76
+    },
+    {
+      "id": "L05-E010",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 3-① (Trang 77): Tạo câu theo mẫu わたしは 〈人〉と 映画館へ 行きます。 Từ gợi ý: 家族",
+      "audio_text": "わたしは家族と映画館へ行きます。",
+      "target_text": "わたしは家族と映画館へ行きます。",
+      "options": [],
+      "correct_answer": "わたしは家族と映画館へ行きます。",
+      "accepted_answers": [
+        "わたしは家族と映画館へ行きます"
+      ],
+      "explanation_vi": "Tôi đi rạp chiếu phim cùng gia đình.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 77
+    },
+    {
+      "id": "L05-E011",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 3-② (Trang 77): Tạo câu theo mẫu わたしは 〈人〉と 映画館へ 行きます。 Từ gợi ý: 彼氏",
+      "audio_text": "わたしは彼氏と映画館へ行きます。",
+      "target_text": "わたしは彼氏と映画館へ行きます。",
+      "options": [],
+      "correct_answer": "わたしは彼氏と映画館へ行きます。",
+      "accepted_answers": [
+        "わたしは彼氏と映画館へ行きます"
+      ],
+      "explanation_vi": "彼氏 (かれし - bạn trai). Tôi đi rạp chiếu phim cùng bạn trai.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 77
+    },
+    {
+      "id": "L05-E012",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 3-③ (Trang 77): Tạo câu theo mẫu わたしは 〈人〉と 映画館へ 行きます。 Từ gợi ý: 陳さん",
+      "audio_text": "わたしは陳さんと映画館へ行きます。",
+      "target_text": "わたしは陳さんと映画館へ行きます。",
+      "options": [],
+      "correct_answer": "わたしは陳さんと映画館へ行きます。",
+      "accepted_answers": [
+        "わたしは陳さんと映画館へ行きます"
+      ],
+      "explanation_vi": "Tôi đi rạp chiếu phim cùng bạn Trần.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 77
+    },
+    {
+      "id": "L05-E013",
+      "skill": "grammar",
+      "type": "dialogue_formation",
+      "question": "文型練習 4-① (Trang 77): Tạo hội thoại hỏi đáp sinh nhật với gợi ý: 8月1日",
+      "audio_text": "あなたの誕生日は何月何日ですか。わたしの誕生日は8月1日です。",
+      "target_text": "A：あなたの誕生日は何月何日ですか。 B：わたしの誕生日は8月1日です。",
+      "options": [],
+      "correct_answer": "A：あなたの誕生日は何月何日ですか。 B：わたしの誕生日は8月1日です。",
+      "accepted_answers": [
+        "わたしの誕生日は8月1日です。"
+      ],
+      "explanation_vi": "8月1日 đọc là はちがつ ついたち.",
+      "difficulty": 2,
+      "source": "textbook",
+      "source_page": 77
+    },
+    {
+      "id": "L05-E014",
+      "skill": "grammar",
+      "type": "dialogue_formation",
+      "question": "文型練習 4-② (Trang 77): Tạo hội thoại hỏi đáp sinh nhật với gợi ý: 12月20日",
+      "audio_text": "あなたの誕生日は何月何日ですか。わたしの誕生日は12月20日です。",
+      "target_text": "A：あなたの誕生日は何月何日ですか。 B：わたしの誕生日は12月20日です。",
+      "options": [],
+      "correct_answer": "A：あなたの誕生日は何月何日ですか。 B：わたしの誕生日は12月20日です。",
+      "accepted_answers": [
+        "わたしの誕生日は12月20日です。"
+      ],
+      "explanation_vi": "12月20日 đọc là じゅうにがつ はつか.",
+      "difficulty": 2,
+      "source": "textbook",
+      "source_page": 77
+    },
+    {
+      "id": "L05-E015",
+      "skill": "grammar",
+      "type": "dialogue_formation",
+      "question": "文型練習 4-③ (Trang 77): Tạo hội thoại hỏi đáp sinh nhật với gợi ý: 7月8日",
+      "audio_text": "あなたの誕生日は何月何日ですか。わたしの誕生日は7月8日です。",
+      "target_text": "A：あなたの誕生日は何月何日ですか。 B：わたしの誕生日は7月8日です。",
+      "options": [],
+      "correct_answer": "A：あなたの誕生日は何月何日ですか。 B：わたしの誕生日は7月8日です。",
+      "accepted_answers": [
+        "わたしの誕生日は7月8日です。"
+      ],
+      "explanation_vi": "7月8日 đọc là しちがつ ようか.",
+      "difficulty": 2,
+      "source": "textbook",
+      "source_page": 77
+    },
+    {
+      "id": "L05-E016",
+      "skill": "reading",
+      "type": "sentence_reordering",
+      "question": "宿題 一-1 (Trang 79): Sắp xếp thành câu hoàn chỉnh: へ／板橋／の／デパート／行きました／先週",
+      "audio_text": "先週板橋のデパートへ行きました。",
+      "target_text": "先週板橋のデパートへ行きました。",
+      "options": [
+        "へ",
+        "板橋",
+        "の",
+        "デパート",
+        "行きました",
+        "先週"
+      ],
+      "correct_answer": "先週板橋のデパートへ行きました。",
+      "accepted_answers": [
+        "先週板橋のデパートへ行きました"
+      ],
+      "explanation_vi": "Tuần trước tôi đã đi trung tâm thương mại ở Bản Kiều.",
+      "difficulty": 2,
+      "source": "textbook",
+      "source_page": 79
+    },
+    {
+      "id": "L05-E017",
+      "skill": "reading",
+      "type": "sentence_reordering",
+      "question": "宿題 一-2 (Trang 79): Sắp xếp thành câu hoàn chỉnh: 環状線／へ／新店／で／行きます／明日",
+      "audio_text": "明日環状線で新店へ行きます。",
+      "target_text": "明日環状線で新店へ行きます。",
+      "options": [
+        "環状線",
+        "へ",
+        "新店",
+        "で",
+        "行きます",
+        "明日"
+      ],
+      "correct_answer": "明日環状線で新店へ行きます。",
+      "accepted_answers": [
+        "明日環状線で新店へ行きます"
+      ],
+      "explanation_vi": "Ngày mai tôi đi Tân Điếm (Xindian) bằng tuyến tàu điện vòng (環状線).",
+      "difficulty": 2,
+      "source": "textbook",
+      "source_page": 79
+    },
+    {
+      "id": "L05-E018",
+      "skill": "reading",
+      "type": "sentence_reordering",
+      "question": "宿題 一-3 (Trang 79): Sắp xếp thành câu hoàn chỉnh: 高雄／台湾新幹線／へ／帰ります／毎月／で",
+      "audio_text": "毎月台湾新幹線で高雄へ帰ります。",
+      "target_text": "毎月台湾新幹線で高雄へ帰ります。",
+      "options": [
+        "高雄",
+        "台湾新幹線",
+        "へ",
+        "帰ります",
+        "毎月",
+        "で"
+      ],
+      "correct_answer": "毎月台湾新幹線で高雄へ帰ります。",
+      "accepted_answers": [
+        "毎月台湾新幹線で高雄へ帰ります"
+      ],
+      "explanation_vi": "Mỗi tháng tôi về Cao Hùng bằng tàu cao tốc Đài Loan.",
+      "difficulty": 2,
+      "source": "textbook",
+      "source_page": 79
+    },
+    {
+      "id": "L05-E019",
+      "skill": "reading",
+      "type": "sentence_reordering",
+      "question": "宿題 一-4 (Trang 79): Sắp xếp thành câu hoàn chỉnh: です／は／の／か／何日／誕生日／何月／林さん",
+      "audio_text": "林さんの誕生日は何月何日ですか。",
+      "target_text": "林さんの誕生日は何月何日ですか。",
+      "options": [
+        "です",
+        "は",
+        "の",
+        "か",
+        "何日",
+        "誕生日",
+        "何月",
+        "林さん"
+      ],
+      "correct_answer": "林さんの誕生日は何月何日ですか。",
+      "accepted_answers": [
+        "林さんの誕生日は何月何日ですか"
+      ],
+      "explanation_vi": "Sinh nhật của bạn Lâm là ngày mấy tháng mấy?",
+      "difficulty": 2,
+      "source": "textbook",
+      "source_page": 79
+    },
+    {
+      "id": "L05-E020",
+      "skill": "grammar",
+      "type": "dialogue_completion",
+      "question": "宿題 二-1 (Trang 79): Trả lời theo gợi ý:\n① 来週 どこへ 行きますか。（体育館）\n② 先月 どこへ 行きましたか。（東京）\n③ あさって どこへ 行きますか。（どこへも）",
+      "audio_text": "体育館へ行きます。東京へ行きました。どこへも行きません。",
+      "target_text": "①体育館へ行きます。 ②東京へ行きました。 ③どこへも行きません。",
+      "options": [],
+      "correct_answer": "①体育館へ行きます。 ②東京へ行きました。 ③どこへも行きません。",
+      "accepted_answers": [
+        "体育館へ行きます。東京へ行きました。どこへも行きません。"
+      ],
+      "explanation_vi": "Chú ý thì quá khứ ở câu ② (先月 → 行きました) và phủ định ở câu ③ (どこへも → 行きません).",
+      "difficulty": 2,
+      "source": "textbook",
+      "source_page": 79
+    },
+    {
+      "id": "L05-E021",
+      "skill": "grammar",
+      "type": "dialogue_completion",
+      "question": "宿題 二-2 (Trang 79): Trả lời theo gợi ý:\n① いつ 新竹へ 帰りますか。（週末）\n② いつ ベトナムへ 行きますか。（夏休みに）\n③ いつ 台北へ 来ますか。（明日）",
+      "audio_text": "週末に帰ります。夏休みに行きます。明日来ます。",
+      "target_text": "①週末に帰ります。 ②夏休みに行きます。 ③明日来ます。",
+      "options": [],
+      "correct_answer": "①週末に帰ります。 ②夏休みに行きます。 ③明日来ます。",
+      "accepted_answers": [
+        "週末に帰ります。夏休みに行きます。明日来ます。",
+        "週末帰ります。夏休みに行きます。明日来ます。"
+      ],
+      "explanation_vi": "Lưu ý: 明日 (ngày mai) không dùng trợ từ に phía sau.",
+      "difficulty": 2,
+      "source": "textbook",
+      "source_page": 79
+    },
+    {
+      "id": "L05-E022",
+      "skill": "writing",
+      "type": "dictation",
+      "question": "Nghe và gõ lại câu tiếng Nhật:",
+      "audio_text": "わたしは歩いて病院へ行きます。",
+      "target_text": "わたしは歩いて病院へ行きます。",
+      "options": [],
+      "correct_answer": "わたしは歩いて病院へ行きます。",
+      "accepted_answers": [
+        "わたしはあるいてびょういんへいきます",
+        "わたしは歩いて病院へ行きます"
+      ],
+      "explanation_vi": "歩いて (あるいて - đi bộ), 病院 (びょういん - bệnh viện).",
+      "difficulty": 2,
+      "source": "ai_generated",
+      "source_page": 76
+    },
+    {
+      "id": "L05-E023",
+      "skill": "review",
+      "type": "multiple_choice",
+      "question": "Chọn câu ĐÚNG ngữ pháp:",
+      "audio_text": "あさってどこへも行きません。",
+      "target_text": "あさってどこへも行きません。",
+      "options": [
+        "わたしは歩いてで学校へ行きます。",
+        "あさってどこへも行きます。",
+        "あさってどこへも行きません。",
+        "明日に台北へ行きます。"
+      ],
+      "correct_answer": "あさってどこへも行きません。",
+      "accepted_answers": [
+        "あさってどこへも行きません。"
+      ],
+      "explanation_vi": "どこへも luôn đi với phủ định 行きません. 歩いて và 明日 không đi với で / に.",
+      "difficulty": 2,
+      "source": "ai_generated",
+      "source_page": 79
+    }
+  ],
+  "missing": [
+    71,
+    72,
+    73,
+    74,
+    75,
+    78
+  ]
+}

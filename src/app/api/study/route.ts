@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { validateDraft } from "@/study";
+import { schoolInfo } from "@/school";
 import { chat } from "@/voices";
 import { access, origin, pool } from "@/server";
 import { ids } from "@/voices";
@@ -111,7 +112,7 @@ export async function POST(req: NextRequest) {
   try {
     if (kind === "checkpoint" || kind === "reset") {
       const review = id.endsWith("-review") && units.has(id.slice(0, -7));
-      const separate = review || id === "ja-school";
+      const separate = review || id === "ja-school" || !!schoolInfo(id);
       const course = id.slice(0, -2),
         index = Number(id.slice(-1));
       if (!separate && (!units.has(course) || !/-[0-3]$/.test(id)))

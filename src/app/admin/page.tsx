@@ -130,7 +130,7 @@ export default function Admin() {
                 {u.finished.length +
                   u.drafts.filter(
                     (d) =>
-                      (d.lesson === "ja-school" ||
+                      (d.lesson.startsWith("ja-school") ||
                         d.lesson.endsWith("-review")) &&
                       d.done,
                   ).length}
@@ -139,7 +139,7 @@ export default function Admin() {
                 .filter(
                   (d) =>
                     !d.done ||
-                    d.lesson === "ja-school" ||
+                    d.lesson.startsWith("ja-school") ||
                     d.lesson.endsWith("-review"),
                 )
                 .map((d) => (

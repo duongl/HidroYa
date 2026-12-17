@@ -2,7 +2,7 @@
 
 Mở từng album để xem trang chủ trên máy tính và điện thoại, menu, lộ trình, tài liệu, từ điển, sổ tay, các bài tập và bảng phát âm. Tên tệp bắt đầu bằng số để dễ so sánh cùng một thao tác giữa bốn ngôn ngữ.
 
-| [Tiếng Nhật · 59 ảnh](nhat/README.md) | [Tiếng Trung · 57 ảnh](trung/README.md) | [Tiếng Anh · 56 ảnh](anh/README.md) | [Tiếng Việt · 58 ảnh](viet/README.md) |
+| [Tiếng Nhật · 65 ảnh](nhat/README.md) | [Tiếng Trung · 57 ảnh](trung/README.md) | [Tiếng Anh · 56 ảnh](anh/README.md) | [Tiếng Việt · 58 ảnh](viet/README.md) |
 | --- | --- | --- | --- |
 | ![Nhật](nhat/01-bia.jpg) | ![Trung](trung/01-bia.jpg) | ![Anh](anh/01-bia.jpg) | ![Việt](viet/01-bia.jpg) |
 
@@ -21,6 +21,8 @@ Mở từng album để xem trang chủ trên máy tính và điện thoại, me
 
 ## Tính năng mới
 
+[Tiếng Nhật học đường](nhat/25-hoc-duong.jpg) · [Chữa bài đặt câu](nhat/62-bai-tap-sach.jpg) · [Bài nghe trên điện thoại](nhat/65-nghe-sach-mobile.jpg)
+
 [Tên và ảnh đại diện trên máy tính](minh-hoa/07-ten-va-anh.jpg) · [Tên và ảnh đại diện trên điện thoại](minh-hoa/08-ten-va-anh-mobile.jpg)
 
 | [Tài khoản trên điện thoại](minh-hoa/03-ca-nhan-mobile.jpg) | [Chỉnh sửa hồ sơ](minh-hoa/04-chinh-sua.jpg) | [Quản trị trên điện thoại](minh-hoa/06-quan-tri-mobile.jpg) |
@@ -33,7 +35,7 @@ Mở từng album để xem trang chủ trên máy tính và điện thoại, me
 
 230 ảnh chụp giao diện [HidroYa](https://hidroya.vercel.app) trong phiên khách, bao gồm các nhóm từ vựng của 26 cấp độ và hướng luyện thi. Các bài tập dùng lượt học mẫu. Mic dùng tín hiệu thử của Chrome. Các ảnh chấm giọng dùng âm thanh mẫu trong bài đưa qua Whisper trên máy. Điểm chỉ minh họa kết quả nhận diện. Phần video chỉ chụp giao diện HidroYa. [Trang quyền riêng tư](nhat/50-quyen-rieng-tu.jpg) dùng chung cho bốn ngôn ngữ.
 
-Các ảnh [tài khoản](minh-hoa/01-tai-khoan.jpg) và [sổ tay sau khi nhập](minh-hoa/02-so-tay.jpg) dùng hồ sơ giả lập trong trình duyệt. Không có thông tin cá nhân, màn hình chọn tài khoản Google hay nội dung riêng của học viên. Cộng thêm bốn ảnh PNG gốc, thư viện có 242 ảnh.
+Các ảnh [tài khoản](minh-hoa/01-tai-khoan.jpg) và [sổ tay sau khi nhập](minh-hoa/02-so-tay.jpg) dùng hồ sơ giả lập trong trình duyệt. Không có thông tin cá nhân, màn hình chọn tài khoản Google hay nội dung riêng của học viên. Cộng thêm bốn ảnh PNG gốc, thư viện có 248 ảnh.
 
 ## Chụp lại
 

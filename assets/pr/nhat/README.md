@@ -172,6 +172,30 @@ Chọn ảnh để xem kích thước gốc. Các thao tác ghi âm dùng tín h
 
 [![Tiếng Nhật học đường](25-hoc-duong.jpg)](25-hoc-duong.jpg)
 
+### Từ vựng và ví dụ
+
+[![Từ vựng và ví dụ](60-tu-vung-sach.jpg)](60-tu-vung-sach.jpg)
+
+### Mẫu câu và ngữ pháp
+
+[![Mẫu câu và ngữ pháp](61-ngu-phap-sach.jpg)](61-ngu-phap-sach.jpg)
+
+### Chữa bài đặt câu
+
+[![Chữa bài đặt câu](62-bai-tap-sach.jpg)](62-bai-tap-sach.jpg)
+
+### Bài đọc song ngữ
+
+[![Bài đọc song ngữ](63-doc-sach.jpg)](63-doc-sach.jpg)
+
+### Bài nghe trên điện thoại
+
+[![Bài nghe trên điện thoại](65-nghe-sach-mobile.jpg)](65-nghe-sach-mobile.jpg)
+
+### Sắp xếp từ thành câu
+
+[![Sắp xếp từ thành câu](64-xep-cau.jpg)](64-xep-cau.jpg)
+
 ### Hội thoại song ngữ
 
 [![Hội thoại song ngữ](26-hoi-thoai.jpg)](26-hoi-thoai.jpg)

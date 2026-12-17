@@ -60,7 +60,7 @@ function ListenBar({ word, locale }: { word: Word; locale: string }) {
 }
 import { scoreSpeech } from "@/score";
 import type { Draft } from "@/study";
-function Recorder({
+export function Recorder({
   sentence,
   locale,
   report,

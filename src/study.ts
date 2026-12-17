@@ -1,10 +1,10 @@
 import { languages, skills, type Lang } from "./data";
-export type Draft = {
-  pos: number;
-  correct?: boolean;
+import { schoolDraft, schoolInfo, type SchoolState } from "./school";
+export type Draft = SchoolState & {
   answer?: string;
-  wrong?: boolean;
   score?: number;
+  correct?: boolean;
+  wrong?: boolean;
   done?: boolean;
   order?: number[];
   answers?: number[];
@@ -17,6 +17,8 @@ export type Study = {
   drafts: Record<string, Draft>;
 };
 export function lessonLabel(id: string) {
+  const lesson = schoolInfo(id);
+  if (lesson) return "Tiếng Nhật học đường · " + lesson.title_vi;
   if (id === "ja-school") return "Tiếng Nhật học đường";
   const [code, level, skill] = id.split("-");
   const lang = languages[code as Lang];
@@ -28,6 +30,7 @@ export function lessonLabel(id: string) {
   ].join(" ");
 }
 export function validateDraft(id: string, d: Draft, n: number): Draft | null {
+  if (schoolInfo(id)) return schoolDraft(id, d);
   if (!d || !Number.isInteger(d.pos) || d.pos < 0) return null;
   if (id === "ja-school" || id.endsWith("-review")) {
     const valid = (i: number) => Number.isInteger(i) && i >= 0 && i < n;

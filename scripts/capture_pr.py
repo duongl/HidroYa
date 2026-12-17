@@ -63,6 +63,48 @@ def shot(page, path, full=False):
     temp.replace(path)
 
 
+def school_pages(p, add):
+    el = p.locator
+    def unit(number):
+        el(".school-menu .list").nth(number-2).click()
+        el(".school-unit").wait_for()
+
+    def tab(name):
+        el(".school-tabs").get_by_text(name, exact=True).click()
+
+    def snap(file, label):
+        el("dialog").evaluate("d => d.scrollTop=0")
+        add(file, label)
+
+    size(p, 1440, 1080)
+    unit(2)
+    el(".school-card summary").first.click()
+    snap("60-tu-vung-sach", "Từ vựng và ví dụ")
+    tab("Ngữ pháp")
+    snap("61-ngu-phap-sach", "Mẫu câu và ngữ pháp")
+    tab("Bài tập")
+    el(".school-quiz textarea").fill("これはスマホです。")
+    el(".school-quiz .primary").click()
+    snap("62-bai-tap-sach", "Chữa bài đặt câu")
+    el("dialog .back-link").click()
+    unit(3)
+    tab("Đọc & hội thoại")
+    snap("63-doc-sach", "Bài đọc song ngữ")
+    tab("Bài tập")
+    el(".school-line select").select_option("12")
+    size(p, 393, 852)
+    snap("65-nghe-sach-mobile", "Bài nghe trên điện thoại")
+    size(p, 1440, 1080)
+    el("dialog .back-link").click()
+    unit(4)
+    tab("Bài tập")
+    el(".school-line select").select_option("12")
+    for word in ["会社の","昼","休み","は","12時","から","1時半","まで","です"]:
+        el(".school-chips").get_by_text(word,exact=True).click()
+    snap("64-xep-cau", "Sắp xếp từ thành câu")
+    el("dialog .back-link").click()
+
+
 def album(browser, base, code):
     slug = LANGS[code]
     group = ROOT / slug
@@ -276,7 +318,9 @@ def album(browser, base, code):
 
     if code == "ja":
         el("main .supplement button").click()
-        modal("25-hoc-duong", "Tiếng Nhật học đường")
+        modal("25-hoc-duong", "Tiếng Nhật học đường", 1440, 1080)
+        school_pages(p, add)
+        el(".school-menu .list").last.click()
         el(".dialogue summary").click()
         modal("26-hoi-thoai", "Hội thoại song ngữ")
         el(".dialogue summary").click()

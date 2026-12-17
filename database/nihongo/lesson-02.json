@@ -1,0 +1,1223 @@
+{
+  "book_id": "nihongo-daisuki-1",
+  "book_title": "日本語大好き 1",
+  "category": "supplement",
+  "language": "ja",
+  "lesson_id": "lesson-02",
+  "lesson_number": 2,
+  "title_ja": "第2課 これは スマホです。",
+  "title_vi": "Bài 2: Đây là điện thoại thông minh.",
+  "pages": [
+    40,
+    41,
+    49
+  ],
+  "objectives": [
+    "Nhận biết và sử dụng các đại từ chỉ thị đồ vật これ, それ, あれ.",
+    "Sử dụng cấu trúc sở hữu và bổ nghĩa danh từ với trợ từ の (N1 の N2 và N の).",
+    "Phân biệt và sử dụng liên thể từ この, その, あの đi kèm danh từ.",
+    "Hỏi và trả lời về tên đồ vật (何ですか) và chủ sở hữu (誰のですか)."
+  ],
+  "vocabulary": [
+    {
+      "id": "L02-V023",
+      "word": "これ",
+      "hiragana": "これ",
+      "romaji": "kore",
+      "meaning_zh": "這個（近稱）",
+      "meaning_vi": "cái này (gần người nói)",
+      "part_of_speech": "đại từ",
+      "example": "これはスマホです。",
+      "example_reading": "これは すまほです。",
+      "translation": "Đây là điện thoại thông minh.",
+      "memory_tip": "Nhóm こ- chỉ vật gần người nói.",
+      "source_page": 40
+    },
+    {
+      "id": "L02-V024",
+      "word": "それ",
+      "hiragana": "それ",
+      "romaji": "sore",
+      "meaning_zh": "那個（中稱）",
+      "meaning_vi": "cái đó (gần người nghe)",
+      "part_of_speech": "đại từ",
+      "example": "それはパソコンです。",
+      "example_reading": "それは ぱそこんです。",
+      "translation": "Đó là máy tính cá nhân.",
+      "memory_tip": "Nhóm そ- chỉ vật gần người nghe.",
+      "source_page": 40
+    },
+    {
+      "id": "L02-V025",
+      "word": "あれ",
+      "hiragana": "あれ",
+      "romaji": "are",
+      "meaning_zh": "那個（遠稱）",
+      "meaning_vi": "cái kia (xa cả hai)",
+      "part_of_speech": "đại từ",
+      "example": "あれは電子辞書です。",
+      "example_reading": "あれは でんしじしょです。",
+      "translation": "Kia là từ điển điện tử.",
+      "memory_tip": "Nhóm あ- chỉ vật xa cả người nói lẫn người nghe.",
+      "source_page": 40
+    },
+    {
+      "id": "L02-V026",
+      "word": "どれ",
+      "hiragana": "どれ",
+      "romaji": "dore",
+      "meaning_zh": "哪個（不定稱）",
+      "meaning_vi": "cái nào",
+      "part_of_speech": "đại từ nghi vấn",
+      "example": "あなたの傘はどれですか。",
+      "example_reading": "あなたの かさは どれですか。",
+      "translation": "Chiếc ô của bạn là cái nào?",
+      "memory_tip": "Dùng để chọn 1 trong từ 3 vật trở lên.",
+      "source_page": 40
+    },
+    {
+      "id": "L02-V027",
+      "word": "この～",
+      "hiragana": "この～",
+      "romaji": "kono~",
+      "meaning_zh": "這個～（近稱）",
+      "meaning_vi": "~ này (đi kèm danh từ)",
+      "part_of_speech": "liên thể từ",
+      "example": "この傘はわたしのです。",
+      "example_reading": "この かさは わたしのです。",
+      "translation": "Chiếc ô này là của tôi.",
+      "memory_tip": "Luôn phải có danh từ đi ngay sau この.",
+      "source_page": 40
+    },
+    {
+      "id": "L02-V028",
+      "word": "その～",
+      "hiragana": "その～",
+      "romaji": "sono~",
+      "meaning_zh": "那個～（中稱）",
+      "meaning_vi": "~ đó (đi kèm danh từ)",
+      "part_of_speech": "liên thể từ",
+      "example": "その地図は学校のです。",
+      "example_reading": "その ちずは がっこうのです。",
+      "translation": "Tấm bản đồ đó là của trường học.",
+      "memory_tip": "Luôn phải có danh từ đi ngay sau その.",
+      "source_page": 40
+    },
+    {
+      "id": "L02-V029",
+      "word": "あの～",
+      "hiragana": "あの～",
+      "romaji": "ano~",
+      "meaning_zh": "那個～（遠稱）",
+      "meaning_vi": "~ kia (đi kèm danh từ)",
+      "part_of_speech": "liên thể từ",
+      "example": "あの車は村井先生のです。",
+      "example_reading": "あの くるまは むらいせんせいのです。",
+      "translation": "Chiếc xe kia là của thầy Murai.",
+      "memory_tip": "Luôn phải có danh từ đi ngay sau あの.",
+      "source_page": 40
+    },
+    {
+      "id": "L02-V030",
+      "word": "どの～",
+      "hiragana": "どの～",
+      "romaji": "dono~",
+      "meaning_zh": "哪個～（不定稱）",
+      "meaning_vi": "~ nào (đi kèm danh từ)",
+      "part_of_speech": "liên thể từ nghi vấn",
+      "example": "どの本ですか。",
+      "example_reading": "どの ほんですか。",
+      "translation": "Là quyển sách nào vậy?",
+      "memory_tip": "Luôn phải có danh từ đi ngay sau どの.",
+      "source_page": 40
+    },
+    {
+      "id": "L02-V031",
+      "word": "スマホ",
+      "hiragana": "すまほ",
+      "romaji": "sumaho",
+      "meaning_zh": "智慧型手機（＝スマートフォン）",
+      "meaning_vi": "điện thoại thông minh (smartphone)",
+      "part_of_speech": "danh từ",
+      "example": "これはスマホです。",
+      "example_reading": "これは すまほです。",
+      "translation": "Đây là điện thoại thông minh.",
+      "memory_tip": "Viết gọn của スマートフォン (smartphone).",
+      "source_page": 40
+    },
+    {
+      "id": "L02-V032",
+      "word": "携帯電話",
+      "hiragana": "けいたいでんわ",
+      "romaji": "keitai denwa",
+      "meaning_zh": "手機（＝携帯）",
+      "meaning_vi": "điện thoại di động",
+      "part_of_speech": "danh từ",
+      "example": "それは携帯電話です。",
+      "example_reading": "それは けいたいでんわです。",
+      "translation": "Đó là điện thoại di động.",
+      "memory_tip": "携帯 (mang theo bên mình) + 電話 (điện thoại).",
+      "source_page": 40
+    },
+    {
+      "id": "L02-V033",
+      "word": "帽子",
+      "hiragana": "ぼうし",
+      "romaji": "boushi",
+      "meaning_zh": "帽子",
+      "meaning_vi": "mũ, nón",
+      "part_of_speech": "danh từ",
+      "example": "それは林さんの帽子です。",
+      "example_reading": "それは りんさんの ぼうしです。",
+      "translation": "Đó là chiếc mũ của bạn Lâm.",
+      "memory_tip": "Âm Hán Việt: Mạo tử.",
+      "source_page": 40
+    },
+    {
+      "id": "L02-V034",
+      "word": "かばん",
+      "hiragana": "かばん",
+      "romaji": "kaban",
+      "meaning_zh": "皮包；書包；手提包",
+      "meaning_vi": "cặp sách, túi xách",
+      "part_of_speech": "danh từ",
+      "example": "わたしのかばんはそれです。",
+      "example_reading": "わたしの かばんは それです。",
+      "translation": "Cái cặp của tôi là cái đó.",
+      "memory_tip": "Thường viết bằng Hiragana かばん.",
+      "source_page": 40
+    },
+    {
+      "id": "L02-V035",
+      "word": "鍵",
+      "hiragana": "かぎ",
+      "romaji": "kagi",
+      "meaning_zh": "鑰匙",
+      "meaning_vi": "chìa khóa",
+      "part_of_speech": "danh từ",
+      "example": "これは鍵です。",
+      "example_reading": "これは かぎです。",
+      "translation": "Đây là chìa khóa.",
+      "memory_tip": "鍵 (kiện) đọc là かぎ.",
+      "source_page": 40
+    },
+    {
+      "id": "L02-V036",
+      "word": "傘",
+      "hiragana": "かさ",
+      "romaji": "kasa",
+      "meaning_zh": "雨傘",
+      "meaning_vi": "ô, dù",
+      "part_of_speech": "danh từ",
+      "example": "この傘はわたしのです。",
+      "example_reading": "この かさは わたしのです。",
+      "translation": "Chiếc ô này là của tôi.",
+      "memory_tip": "Chữ 傘 có hình dáng giống chiếc ô mở ra với nhiều người đứng dưới.",
+      "source_page": 40
+    },
+    {
+      "id": "L02-V037",
+      "word": "学校",
+      "hiragana": "がっこう",
+      "romaji": "gakkou",
+      "meaning_zh": "學校",
+      "meaning_vi": "trường học",
+      "part_of_speech": "danh từ",
+      "example": "その地図は学校のです。",
+      "example_reading": "その ちずは がっこうのです。",
+      "translation": "Tấm bản đồ đó là của trường học.",
+      "memory_tip": "学 (học) + 校 (hiệu) → có âm ngắt っ (がっこう).",
+      "source_page": 40
+    },
+    {
+      "id": "L02-V038",
+      "word": "机",
+      "hiragana": "つくえ",
+      "romaji": "tsukue",
+      "meaning_zh": "桌子",
+      "meaning_vi": "bàn học, bàn làm việc",
+      "part_of_speech": "danh từ",
+      "example": "あなたの机はあれです。",
+      "example_reading": "あなたの つくえは あれです。",
+      "translation": "Cái bàn của bạn là cái kia.",
+      "memory_tip": "Bộ Mộc (木 - gỗ) + 几 (cái ghế/bàn nhỏ).",
+      "source_page": 40
+    },
+    {
+      "id": "L02-V039",
+      "word": "車",
+      "hiragana": "くるま",
+      "romaji": "kuruma",
+      "meaning_zh": "車子",
+      "meaning_vi": "xe ô tô, xe cộ",
+      "part_of_speech": "danh từ",
+      "example": "あの車は村井先生のです。",
+      "example_reading": "あの くるまは むらいせんせいのです。",
+      "translation": "Chiếc xe kia là của thầy Murai.",
+      "memory_tip": "Chữ 車 đứng một mình đọc là くるま.",
+      "source_page": 40
+    },
+    {
+      "id": "L02-V040",
+      "word": "シャーペン",
+      "hiragana": "しゃーぺん",
+      "romaji": "shaapen",
+      "meaning_zh": "自動鉛筆（＝シャープペンシル）",
+      "meaning_vi": "bút chì kim (bút chì bấm)",
+      "part_of_speech": "danh từ",
+      "example": "これはシャーペンです。",
+      "example_reading": "これは しゃーぺんです。",
+      "translation": "Đây là bút chì kim.",
+      "memory_tip": "Từ tiếng Anh kiểu Nhật (和製英語): sharp pencil.",
+      "source_page": 40
+    },
+    {
+      "id": "L02-V041",
+      "word": "ボールペン",
+      "hiragana": "ぼーるぺん",
+      "romaji": "boorupen",
+      "meaning_zh": "原子筆",
+      "meaning_vi": "bút bi",
+      "part_of_speech": "danh từ",
+      "example": "それはボールペンです。",
+      "example_reading": "それは ぼーるぺんです。",
+      "translation": "Đó là bút bi.",
+      "memory_tip": "Phiên âm từ tiếng Anh: ball-point pen.",
+      "source_page": 40
+    },
+    {
+      "id": "L02-V042",
+      "word": "本",
+      "hiragana": "ほん",
+      "romaji": "hon",
+      "meaning_zh": "書本",
+      "meaning_vi": "sách",
+      "part_of_speech": "danh từ",
+      "example": "これはわたしの本です。",
+      "example_reading": "これは わたしの ほんです。",
+      "translation": "Đây là quyển sách của tôi.",
+      "memory_tip": "本 (bản) đọc là ほん.",
+      "source_page": 40
+    },
+    {
+      "id": "L02-V043",
+      "word": "テキスト",
+      "hiragana": "てきすと",
+      "romaji": "tekisuto",
+      "meaning_zh": "教科書；課本",
+      "meaning_vi": "giáo trình, sách học",
+      "part_of_speech": "danh từ",
+      "example": "これは日本語のテキストです。",
+      "example_reading": "これは にほんごの てきすとです。",
+      "translation": "Đây là giáo trình tiếng Nhật.",
+      "memory_tip": "Phiên âm từ tiếng Anh: text(book).",
+      "source_page": 40
+    },
+    {
+      "id": "L02-V044",
+      "word": "教科書",
+      "hiragana": "きょうかしょ",
+      "romaji": "kyoukasho",
+      "meaning_zh": "教科書；課本",
+      "meaning_vi": "sách giáo khoa",
+      "part_of_speech": "danh từ",
+      "example": "それはわたしの教科書です。",
+      "example_reading": "それは わたしの きょうかしょです。",
+      "translation": "Đó là sách giáo khoa của tôi.",
+      "memory_tip": "教 (giáo) + 科 (khoa) + 書 (thư).",
+      "source_page": 40
+    },
+    {
+      "id": "L02-V001",
+      "word": "辞書",
+      "hiragana": "じしょ",
+      "romaji": "jisho",
+      "meaning_zh": "辭典",
+      "meaning_vi": "từ điển",
+      "part_of_speech": "danh từ",
+      "example": "これは英語の辞書です。",
+      "example_reading": "これは えいごの じしょです。",
+      "translation": "Đây là từ điển tiếng Anh.",
+      "memory_tip": "辞 (từ) + 書 (thư/sách) = sách tra từ → từ điển.",
+      "source_page": 41
+    },
+    {
+      "id": "L02-V002",
+      "word": "電子辞書",
+      "hiragana": "でんしじしょ",
+      "romaji": "denshi jisho",
+      "meaning_zh": "電子辭典",
+      "meaning_vi": "kim từ điển, từ điển điện tử",
+      "part_of_speech": "danh từ",
+      "example": "あれは電子辞書です。",
+      "example_reading": "あれは でんしじしょです。",
+      "translation": "Kia là từ điển điện tử.",
+      "memory_tip": "電子 (điện tử) + 辞書 (từ điển).",
+      "source_page": 41
+    },
+    {
+      "id": "L02-V003",
+      "word": "雑誌",
+      "hiragana": "ざっし",
+      "romaji": "zasshi",
+      "meaning_zh": "雜誌",
+      "meaning_vi": "tạp chí",
+      "part_of_speech": "danh từ",
+      "example": "それは音楽の雑誌です。",
+      "example_reading": "それは おんがくの ざっしです。",
+      "translation": "Đó là tạp chí âm nhạc.",
+      "memory_tip": "Âm Hán Việt: Tạp (ざつ→ざっ) + Chí (し).",
+      "source_page": 41
+    },
+    {
+      "id": "L02-V004",
+      "word": "漫画",
+      "hiragana": "まんが",
+      "romaji": "manga",
+      "meaning_zh": "漫畫",
+      "meaning_vi": "truyện tranh, manga",
+      "part_of_speech": "danh từ",
+      "example": "これは日本の漫画です。",
+      "example_reading": "これは にほんの まんがです。",
+      "translation": "Đây là truyện tranh Nhật Bản.",
+      "memory_tip": "Từ rất quen thuộc: Manga.",
+      "source_page": 41
+    },
+    {
+      "id": "L02-V005",
+      "word": "新聞",
+      "hiragana": "しんぶん",
+      "romaji": "shinbun",
+      "meaning_zh": "報紙",
+      "meaning_vi": "báo giấy",
+      "part_of_speech": "danh từ",
+      "example": "日本の新聞はそれです。",
+      "example_reading": "にほんの しんぶんです。/ にほんの しんぶんは それです。",
+      "translation": "Tờ báo Nhật Bản là cái đó.",
+      "memory_tip": "新 (tân/mới) + 聞 (văn/nghe) = tin mới → báo chí.",
+      "source_page": 41
+    },
+    {
+      "id": "L02-V006",
+      "word": "地図",
+      "hiragana": "ちず",
+      "romaji": "chizu",
+      "meaning_zh": "地圖",
+      "meaning_vi": "bản đồ",
+      "part_of_speech": "danh từ",
+      "example": "その地図は学校のです。",
+      "example_reading": "その ちずは がっこうのです。",
+      "translation": "Tấm bản đồ đó là của trường học.",
+      "memory_tip": "地 (địa) + 図 (đồ) = địa đồ → bản đồ.",
+      "source_page": 41
+    },
+    {
+      "id": "L02-V007",
+      "word": "手帳",
+      "hiragana": "てちょう",
+      "romaji": "techou",
+      "meaning_zh": "手帳；行事曆",
+      "meaning_vi": "sổ tay, sổ ghi chép lịch trình",
+      "part_of_speech": "danh từ",
+      "example": "先生の手帳はこれです。",
+      "example_reading": "せんせいの てちょうは これです。",
+      "translation": "Cuốn sổ tay của thầy/cô là cái này.",
+      "memory_tip": "手 (thủ/tay) + 帳 (trướng/sổ) = sổ cầm tay.",
+      "source_page": 41
+    },
+    {
+      "id": "L02-V008",
+      "word": "ノート",
+      "hiragana": "のーと",
+      "romaji": "nooto",
+      "meaning_zh": "筆記本（＝ノートブック）",
+      "meaning_vi": "vở ghi chép",
+      "part_of_speech": "danh từ",
+      "example": "このノートはわたしのです。",
+      "example_reading": "この のーとは わたしのです。",
+      "translation": "Quyển vở này là của tôi.",
+      "memory_tip": "Phiên âm từ tiếng Anh: note (book).",
+      "source_page": 41
+    },
+    {
+      "id": "L02-V009",
+      "word": "カメラ",
+      "hiragana": "かめら",
+      "romaji": "kamera",
+      "meaning_zh": "照相機",
+      "meaning_vi": "máy ảnh",
+      "part_of_speech": "danh từ",
+      "example": "このカメラは友達のです。",
+      "example_reading": "この かめらは ともだちのです。",
+      "translation": "Chiếc máy ảnh này là của bạn tôi.",
+      "memory_tip": "Phiên âm từ tiếng Anh: camera.",
+      "source_page": 41
+    },
+    {
+      "id": "L02-V010",
+      "word": "パソコン",
+      "hiragana": "ぱそこん",
+      "romaji": "pasokon",
+      "meaning_zh": "個人電腦（＝パーソナルコンピューター）",
+      "meaning_vi": "máy tính cá nhân (PC/laptop)",
+      "part_of_speech": "danh từ",
+      "example": "それはパソコンです。",
+      "example_reading": "それは ぱそこんです。",
+      "translation": "Đó là máy tính cá nhân.",
+      "memory_tip": "Viết tắt của Personal (パソ) + Computer (コン).",
+      "source_page": 41
+    },
+    {
+      "id": "L02-V011",
+      "word": "タブレット",
+      "hiragana": "たぶれっと",
+      "romaji": "taburetto",
+      "meaning_zh": "平板電腦",
+      "meaning_vi": "máy tính bảng",
+      "part_of_speech": "danh từ",
+      "example": "このタブレットも林さんのですか。",
+      "example_reading": "この たぶれっとも りんさんのですか。",
+      "translation": "Chiếc máy tính bảng này cũng là của bạn Lâm phải không?",
+      "memory_tip": "Phiên âm từ tiếng Anh: tablet.",
+      "source_page": 41
+    },
+    {
+      "id": "L02-V012",
+      "word": "プレゼント",
+      "hiragana": "ぷれぜんと",
+      "romaji": "purezento",
+      "meaning_zh": "禮物",
+      "meaning_vi": "quà tặng",
+      "part_of_speech": "danh từ",
+      "example": "これは友達のプレゼントです。",
+      "example_reading": "これは ともだちの ぷれぜんとです。",
+      "translation": "Đây là món quà của bạn tôi.",
+      "memory_tip": "Phiên âm từ tiếng Anh: present.",
+      "source_page": 41
+    },
+    {
+      "id": "L02-V013",
+      "word": "お土産",
+      "hiragana": "おみやげ",
+      "romaji": "omiyage",
+      "meaning_zh": "土產；伴手禮",
+      "meaning_vi": "quà lưu niệm, đặc sản mua khi đi du lịch",
+      "part_of_speech": "danh từ",
+      "example": "これは台湾のお土産です。",
+      "example_reading": "これは たいわんの おみやげです。",
+      "translation": "Đây là quà đặc sản Đài Loan.",
+      "memory_tip": "土産 (thổ sản) có cách đọc đặc biệt là みやげ.",
+      "source_page": 41
+    },
+    {
+      "id": "L02-V014",
+      "word": "お菓子",
+      "hiragana": "おかし",
+      "romaji": "okashi",
+      "meaning_zh": "點心；零食",
+      "meaning_vi": "bánh kẹo, đồ ăn vặt",
+      "part_of_speech": "danh từ",
+      "example": "それは日本のお菓子です。",
+      "example_reading": "それは にほんの おかしです。",
+      "translation": "Đó là bánh kẹo Nhật Bản.",
+      "memory_tip": "Tiền tố lịch sự お + 菓子 (quả tử → bánh kẹo).",
+      "source_page": 41
+    },
+    {
+      "id": "L02-V015",
+      "word": "紅茶",
+      "hiragana": "こうちゃ",
+      "romaji": "koucha",
+      "meaning_zh": "紅茶",
+      "meaning_vi": "hồng trà, trà đen",
+      "part_of_speech": "danh từ",
+      "example": "これは紅茶です。",
+      "example_reading": "これは こうちゃです。",
+      "translation": "Đây là hồng trà.",
+      "memory_tip": "紅 (hồng) + 茶 (trà).",
+      "source_page": 41
+    },
+    {
+      "id": "L02-V016",
+      "word": "コーヒー",
+      "hiragana": "こーひー",
+      "romaji": "koohii",
+      "meaning_zh": "咖啡",
+      "meaning_vi": "cà phê",
+      "part_of_speech": "danh từ",
+      "example": "あれはコーヒーです。",
+      "example_reading": "あれは こーひーです。",
+      "translation": "Kia là cà phê.",
+      "memory_tip": "Bắt nguồn từ tiếng Hà Lan: koffie.",
+      "source_page": 41
+    },
+    {
+      "id": "L02-V017",
+      "word": "お茶",
+      "hiragana": "おちゃ",
+      "romaji": "ocha",
+      "meaning_zh": "茶",
+      "meaning_vi": "trà",
+      "part_of_speech": "danh từ",
+      "example": "あれは台湾のお茶です。",
+      "example_reading": "あれは たいわんの おちゃです。",
+      "translation": "Kia là trà Đài Loan.",
+      "memory_tip": "お + 茶 (ちゃ - trà).",
+      "source_page": 41
+    },
+    {
+      "id": "L02-V018",
+      "word": "友達",
+      "hiragana": "ともだち",
+      "romaji": "tomodachi",
+      "meaning_zh": "朋友",
+      "meaning_vi": "bạn bè",
+      "part_of_speech": "danh từ",
+      "example": "このカメラは友達のです。",
+      "example_reading": "この かめらは ともだちのです。",
+      "translation": "Chiếc máy ảnh này là của bạn tôi.",
+      "memory_tip": "友 (hữu/bạn) đọc là とも + 達 (đạt) đọc là だち.",
+      "source_page": 41
+    },
+    {
+      "id": "L02-V019",
+      "word": "音楽",
+      "hiragana": "おんがく",
+      "romaji": "ongaku",
+      "meaning_zh": "音樂",
+      "meaning_vi": "âm nhạc",
+      "part_of_speech": "danh từ",
+      "example": "これは音楽の雑誌です。",
+      "example_reading": "これは おんがくの ざっしです。",
+      "translation": "Đây là tạp chí âm nhạc.",
+      "memory_tip": "Âm Hán Việt: Âm (おん) + Nhạc (がく).",
+      "source_page": 41
+    },
+    {
+      "id": "L02-V020",
+      "word": "英語",
+      "hiragana": "えいご",
+      "romaji": "eigo",
+      "meaning_zh": "英文",
+      "meaning_vi": "tiếng Anh",
+      "part_of_speech": "danh từ",
+      "example": "これは英語の辞書です。",
+      "example_reading": "これは えいごの じしょです。",
+      "translation": "Đây là từ điển tiếng Anh.",
+      "memory_tip": "英 (Anh) + 語 (ngữ).",
+      "source_page": 41
+    },
+    {
+      "id": "L02-V021",
+      "word": "何",
+      "hiragana": "なん",
+      "romaji": "nan",
+      "meaning_zh": "什麼",
+      "meaning_vi": "cái gì",
+      "part_of_speech": "đại từ nghi vấn",
+      "example": "それは何ですか。",
+      "example_reading": "それは なんですか。",
+      "translation": "Cái đó là cái gì vậy?",
+      "memory_tip": "Đứng trước です đọc là なん (何ですか).",
+      "source_page": 41
+    },
+    {
+      "id": "L02-V022",
+      "word": "～君",
+      "hiragana": "～くん",
+      "romaji": "~kun",
+      "meaning_zh": "～君（通常用於稱呼男性同輩或晚輩）",
+      "meaning_vi": "bạn/em ~ (hậu tố gọi nam giới đồng trang lứa hoặc nhỏ tuổi hơn)",
+      "part_of_speech": "hậu tố",
+      "example": "田中君のかばんはこれです。",
+      "example_reading": "たなかくんの かばんは これです。",
+      "translation": "Cái cặp của bạn Tanaka là cái này.",
+      "memory_tip": "Không dùng ～君 cho cấp trên hoặc thầy cô giáo.",
+      "source_page": 41
+    }
+  ],
+  "grammar": [
+    {
+      "id": "L02-G001",
+      "pattern": "これ／それ／あれ は 〈物〉です。",
+      "meaning": "Cái này / Cái đó / Cái kia là [đồ vật].",
+      "structure": "これ / それ / あれ + は + Danh từ (đồ vật) + です。",
+      "explanation": "Dùng đại từ chỉ thị đồ vật làm chủ ngữ để giới thiệu hoặc xác định một vật dựa trên khoảng cách: これ (gần người nói), それ (gần người nghe), あれ (xa cả hai).",
+      "examples": [
+        {
+          "ja": "これは鍵です。",
+          "hiragana": "これは かぎです。",
+          "romaji": "Kore wa kagi desu.",
+          "vi": "Đây là chìa khóa."
+        },
+        {
+          "ja": "それはパソコンです。",
+          "hiragana": "それは ぱそこんです。",
+          "romaji": "Sore wa pasokon desu.",
+          "vi": "Đó là máy tính cá nhân."
+        },
+        {
+          "ja": "あれは電子辞書です。",
+          "hiragana": "あれは でんしじしょです。",
+          "romaji": "Are wa denshi jisho desu.",
+          "vi": "Kia là từ điển điện tử."
+        }
+      ],
+      "common_mistakes": [
+        "Dùng nhầm これ và それ khi trả lời câu hỏi: Người hỏi dùng それ (gần người nghe) thì người trả lời phải đổi thành これ (gần mình).",
+        "Dùng これ/それ/あれ để chỉ người (không lịch sự; chỉ người phải dùng こちら/そちら/あちら hoặc この人)."
+      ]
+    },
+    {
+      "id": "L02-G002",
+      "pattern": "これ／それ／あれ は 〈名詞1〉の 〈名詞2〉です。",
+      "meaning": "Cái này / Cái đó / Cái kia là [Danh từ 2] của / về [Danh từ 1].",
+      "structure": "これ / それ / あれ + は + N1 + の + N2 + です。",
+      "explanation": "Trợ từ の nối hai danh từ, trong đó N1 bổ nghĩa cho N2 (biểu thị sở hữu: わたしの本, nội dung/chủ đề: 英語の辞書, hoặc xuất xứ: 台湾のお茶).",
+      "examples": [
+        {
+          "ja": "これはわたしの本です。",
+          "hiragana": "これは わたしの ほんです。",
+          "romaji": "Kore wa watashi no hon desu.",
+          "vi": "Đây là quyển sách của tôi."
+        },
+        {
+          "ja": "これは英語の辞書です。",
+          "hiragana": "これは えいごの じしょです。",
+          "romaji": "Kore wa eigo no jisho desu.",
+          "vi": "Đây là từ điển tiếng Anh."
+        },
+        {
+          "ja": "あれは台湾のお茶です。",
+          "hiragana": "あれは たいわんの おちゃです。",
+          "romaji": "Are wa Taiwan no ocha desu.",
+          "vi": "Kia là trà Đài Loan."
+        }
+      ],
+      "common_mistakes": [
+        "Đặt ngược thứ tự danh từ theo tiếng Việt (viết sai: 辞書の英語 thay vì 英語の辞書)."
+      ]
+    },
+    {
+      "id": "L02-G003",
+      "pattern": "〈物〉は これ／それ／あれ です。",
+      "meaning": "[Đồ vật] là cái này / cái đó / cái kia.",
+      "structure": "Danh từ (đồ vật) + は + これ / それ / あれ + です。",
+      "explanation": "Đưa danh từ đồ vật lên làm chủ đề câu để chỉ rõ vị trí/vật tương ứng trong số nhiều đồ vật.",
+      "examples": [
+        {
+          "ja": "わたしのかばんはそれです。",
+          "hiragana": "わたしの かばんは それです。",
+          "romaji": "Watashi no kaban wa sore desu.",
+          "vi": "Cái cặp của tôi là cái đó."
+        },
+        {
+          "ja": "先生の手帳はこれです。",
+          "hiragana": "せんせいの てちょうは これです。",
+          "romaji": "Sensei no techou wa kore desu.",
+          "vi": "Cuốn sổ tay của thầy/cô là cái này."
+        }
+      ],
+      "common_mistakes": [
+        "Quên trợ từ は sau cụm danh từ chủ ngữ."
+      ]
+    },
+    {
+      "id": "L02-G004",
+      "pattern": "この／その／あの 〈物〉は ～のです。",
+      "meaning": "[Đồ vật] này / đó / kia là của ~.",
+      "structure": "この / その / あの + Danh từ + は + N (người/tổ chức) + のです。",
+      "explanation": "この/その/あの bắt buộc phải đứng ngay trước danh từ. Ở cuối câu, khi danh từ đã rõ nghĩa từ chủ ngữ, ta lược bỏ danh từ đó và chỉ giữ lại ～のです (của ~).",
+      "examples": [
+        {
+          "ja": "この傘はわたしのです。",
+          "hiragana": "この かさは わたしのです。",
+          "romaji": "Kono kasa wa watashi no desu.",
+          "vi": "Chiếc ô này là của tôi."
+        },
+        {
+          "ja": "その地図は学校のです。",
+          "hiragana": "その ちずは がっこうのです。",
+          "romaji": "Sono chizu wa gakkou no desu.",
+          "vi": "Tấm bản đồ đó là của trường học."
+        },
+        {
+          "ja": "あの車は村井先生のです。",
+          "hiragana": "あの くるまは むらいせんせいのです。",
+          "romaji": "Ano kuruma wa Murai-sensei no desu.",
+          "vi": "Chiếc xe kia là của thầy Murai."
+        }
+      ],
+      "common_mistakes": [
+        "Dùng この/その/あの đứng một mình trước は (sai: このはわたしのです → đúng: これはわたしのです).",
+        "Thiếu の trước です khi nói quyền sở hữu (sai: この傘はわたしです = Chiếc ô này là tôi)."
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "L02-D001",
+      "title": "宿題：スマホとタブレット (Bài tập về nhà trang 49 - Hội thoại hoàn chỉnh)",
+      "lines": [
+        {
+          "speaker": "田中",
+          "line": "それは何ですか。",
+          "hiragana": "それは なんですか。",
+          "romaji": "Sore wa nan desu ka.",
+          "translation": "Cái đó là cái gì vậy?"
+        },
+        {
+          "speaker": "林",
+          "line": "これはスマホです。",
+          "hiragana": "これは すまほです。",
+          "romaji": "Kore wa sumaho desu.",
+          "translation": "Đây là điện thoại thông minh."
+        },
+        {
+          "speaker": "田中",
+          "line": "そのスマホは誰のですか。",
+          "hiragana": "その すまほは だれのですか。",
+          "romaji": "Sono sumaho wa dare no desu ka.",
+          "translation": "Chiếc điện thoại đó là của ai vậy?"
+        },
+        {
+          "speaker": "林",
+          "line": "このスマホはわたしのです。",
+          "hiragana": "この すまほは わたしのです。",
+          "romaji": "Kono sumaho wa watashi no desu.",
+          "translation": "Chiếc điện thoại này là của tôi."
+        },
+        {
+          "speaker": "田中",
+          "line": "このタブレットも林さんのですか。",
+          "hiragana": "この たぶれっとも りんさんのですか。",
+          "romaji": "Kono taburetto mo Rin-san no desu ka.",
+          "translation": "Chiếc máy tính bảng này cũng là của bạn Lâm phải không?"
+        },
+        {
+          "speaker": "林",
+          "line": "はい、そうです。",
+          "hiragana": "はい、そうです。",
+          "romaji": "Hai, sou desu.",
+          "translation": "Vâng, đúng vậy."
+        }
+      ]
+    }
+  ],
+  "reading_passages": [],
+  "writing_characters": [
+    {
+      "character": "辞書",
+      "reading": "じしょ",
+      "meaning_vi": "từ điển"
+    },
+    {
+      "character": "電子辞書",
+      "reading": "でんしじしょ",
+      "meaning_vi": "từ điển điện tử"
+    },
+    {
+      "character": "新聞",
+      "reading": "しんぶん",
+      "meaning_vi": "báo giấy"
+    },
+    {
+      "character": "地図",
+      "reading": "ちず",
+      "meaning_vi": "bản đồ"
+    },
+    {
+      "character": "手帳",
+      "reading": "てちょう",
+      "meaning_vi": "sổ tay"
+    },
+    {
+      "character": "友達",
+      "reading": "ともだち",
+      "meaning_vi": "bạn bè"
+    },
+    {
+      "character": "英語",
+      "reading": "えいご",
+      "meaning_vi": "tiếng Anh"
+    },
+    {
+      "character": "お茶",
+      "reading": "おちゃ",
+      "meaning_vi": "trà"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L02-E001",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 1-①: Tạo câu theo mẫu これ／それ／あれ は 〈物〉です。 Từ gợi ý: これ・スマホ",
+      "audio_text": "これはスマホです。",
+      "target_text": "これはスマホです。",
+      "options": [],
+      "correct_answer": "これはスマホです。",
+      "accepted_answers": [
+        "これはスマホです",
+        "これは スマホです。"
+      ],
+      "explanation_vi": "Áp dụng mẫu câu: これ + は + スマホ + です。 (Đây là điện thoại thông minh.)",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": null
+    },
+    {
+      "id": "L02-E002",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 1-②: Tạo câu theo mẫu これ／それ／あれ は 〈物〉です。 Từ gợi ý: それ・パソコン",
+      "audio_text": "それはパソコンです。",
+      "target_text": "それはパソコンです。",
+      "options": [],
+      "correct_answer": "それはパソコンです。",
+      "accepted_answers": [
+        "それはパソコンです",
+        "それは パソコンです。"
+      ],
+      "explanation_vi": "Áp dụng mẫu câu: それ + は + パソコン + です。 (Đó là máy tính cá nhân.)",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": null
+    },
+    {
+      "id": "L02-E003",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 1-③: Tạo câu theo mẫu これ／それ／あれ は 〈物〉です。 Từ gợi ý: あれ・電子辞書",
+      "audio_text": "あれは電子辞書です。",
+      "target_text": "あれは電子辞書です。",
+      "options": [],
+      "correct_answer": "あれは電子辞書です。",
+      "accepted_answers": [
+        "あれは電子辞書です",
+        "あれは でんしじしょです。"
+      ],
+      "explanation_vi": "Áp dụng mẫu câu: あれ + は + 電子辞書 + です。 (Kia là từ điển điện tử.)",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": null
+    },
+    {
+      "id": "L02-E004",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 2-①: Tạo câu theo mẫu これ／それ／あれ は 〈名詞〉の〈名詞〉です。 Từ gợi ý: これ・英語の辞書",
+      "audio_text": "これは英語の辞書です。",
+      "target_text": "これは英語の辞書です。",
+      "options": [],
+      "correct_answer": "これは英語の辞書です。",
+      "accepted_answers": [
+        "これは英語の辞書です",
+        "これは えいごの じしょです。"
+      ],
+      "explanation_vi": "英語の辞書 = từ điển tiếng Anh. Cả câu: Đây là từ điển tiếng Anh.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": null
+    },
+    {
+      "id": "L02-E005",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 2-②: Tạo câu theo mẫu これ／それ／あれ は 〈名詞〉の〈名詞〉です。 Từ gợi ý: それ・林さんの帽子",
+      "audio_text": "それは林さんの帽子です。",
+      "target_text": "それは林さんの帽子です。",
+      "options": [],
+      "correct_answer": "それは林さんの帽子です。",
+      "accepted_answers": [
+        "それは林さんの帽子です",
+        "それは りんさんの ぼうしです。"
+      ],
+      "explanation_vi": "林さんの帽子 = chiếc mũ của bạn Lâm. Cả câu: Đó là chiếc mũ của bạn Lâm.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": null
+    },
+    {
+      "id": "L02-E006",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 2-③: Tạo câu theo mẫu これ／それ／あれ は 〈名詞〉の〈名詞〉です。 Từ gợi ý: あれ・台湾のお茶",
+      "audio_text": "あれは台湾のお茶です。",
+      "target_text": "あれは台湾のお茶です。",
+      "options": [],
+      "correct_answer": "あれは台湾のお茶です。",
+      "accepted_answers": [
+        "あれは台湾のお茶です",
+        "あれは たいわんの おちゃです。"
+      ],
+      "explanation_vi": "台湾のお茶 = trà Đài Loan. Cả câu: Kia là trà Đài Loan.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": null
+    },
+    {
+      "id": "L02-E007",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 3-①: Tạo câu theo mẫu 〈物〉は これ／それ／あれ です。 Từ gợi ý: 先生の手帳・これ",
+      "audio_text": "先生の手帳はこれです。",
+      "target_text": "先生の手帳はこれです。",
+      "options": [],
+      "correct_answer": "先生の手帳はこれです。",
+      "accepted_answers": [
+        "先生の手帳はこれです",
+        "せんせいの てちょうは これです。"
+      ],
+      "explanation_vi": "Đưa 先生の手帳 làm chủ ngữ: Cuốn sổ tay của thầy/cô là cái này.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": null
+    },
+    {
+      "id": "L02-E008",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 3-②: Tạo câu theo mẫu 〈物〉は これ／それ／あれ です。 Từ gợi ý: 日本の新聞・それ",
+      "audio_text": "日本の新聞はそれです。",
+      "target_text": "日本の新聞はそれです。",
+      "options": [],
+      "correct_answer": "日本の新聞はそれです。",
+      "accepted_answers": [
+        "日本の新聞はそれです",
+        "にほんの しんぶんは それです。"
+      ],
+      "explanation_vi": "Tờ báo Nhật Bản là cái đó.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": null
+    },
+    {
+      "id": "L02-E009",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 3-③: Tạo câu theo mẫu 〈物〉は これ／それ／あれ です。 Từ gợi ý: あなたの机・あれ",
+      "audio_text": "あなたの机はあれです。",
+      "target_text": "あなたの机はあれです。",
+      "options": [],
+      "correct_answer": "あなたの机はあれです。",
+      "accepted_answers": [
+        "あなたの机はあれです",
+        "あなたの つくえは あれです。"
+      ],
+      "explanation_vi": "Cái bàn của bạn là cái kia.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": null
+    },
+    {
+      "id": "L02-E010",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 4-①: Tạo câu theo mẫu この／その／あの 〈物〉は ～のです。 Từ gợi ý: このカメラ・友達",
+      "audio_text": "このカメラは友達のです。",
+      "target_text": "このカメラは友達のです。",
+      "options": [],
+      "correct_answer": "このカメラは友達のです。",
+      "accepted_answers": [
+        "このカメラは友達のです",
+        "この かめらは ともだちのです。"
+      ],
+      "explanation_vi": "Dùng ～のです để thay thế cho 友達のカメラです: Chiếc máy ảnh này là của bạn tôi.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": null
+    },
+    {
+      "id": "L02-E011",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 4-②: Tạo câu theo mẫu この／その／あの 〈物〉は ～のです。 Từ gợi ý: その地図・学校",
+      "audio_text": "その地図は学校のです。",
+      "target_text": "その地図は学校のです。",
+      "options": [],
+      "correct_answer": "その地図は学校のです。",
+      "accepted_answers": [
+        "その地図は学校のです",
+        "その ちずは がっこうのです。"
+      ],
+      "explanation_vi": "Tấm bản đồ đó là của trường học.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": null
+    },
+    {
+      "id": "L02-E012",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 4-③: Tạo câu theo mẫu この／その／あの 〈物〉は ～のです。 Từ gợi ý: あの車・村井先生",
+      "audio_text": "あの車は村井先生のです。",
+      "target_text": "あの車は村井先生のです。",
+      "options": [],
+      "correct_answer": "あの車は村井先生のです。",
+      "accepted_answers": [
+        "あの車は村井先生のです",
+        "あの くるまは むらいせんせいのです。"
+      ],
+      "explanation_vi": "Chiếc xe kia là của thầy Murai.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": null
+    },
+    {
+      "id": "L02-E013",
+      "skill": "grammar",
+      "type": "fill_in_the_blank",
+      "question": "宿題 (Trang 49): Chọn từ thích hợp trong khung [です, のです, ですか, のですか, この, その, あの, これ, それ, あれ] để điền vào 7 chỗ trống trong hội thoại:\n田中：それは 何（ ① ）。\n林：（ ② ）は スマホ（ ③ ）。\n田中：その スマホは 誰（ ④ ）。\n林：この スマホは わたし（ ⑤ ）。\n田中：（ ⑥ ）タブレットも 林さん（ ⑦ ）。\n林：はい、そうです。",
+      "audio_text": "それは何ですか。これはスマホです。そのスマホは誰のですか。このスマホはわたしのです。このタブレットも林さんのですか。はい、そうです。",
+      "target_text": "①ですか ②これ ③です ④のですか ⑤のです ⑥この ⑦のですか",
+      "options": [
+        "です",
+        "のです",
+        "ですか",
+        "のですか",
+        "この",
+        "その",
+        "あの",
+        "これ",
+        "それ",
+        "あれ"
+      ],
+      "correct_answer": "①ですか, ②これ, ③です, ④のですか, ⑤のです, ⑥この, ⑦のですか",
+      "accepted_answers": [
+        "ですか, これ, です, のですか, のです, この, のですか"
+      ],
+      "explanation_vi": "① Câu hỏi 'Là cái gì?' → ですか. ② Điện thoại nằm trước mặt Lâm nên Lâm trả lời これ. ③ Câu khẳng định → です. ④ Hỏi sở hữu 'Của ai?' → のですか. ⑤ Trả lời sở hữu 'Của tôi' → のです. ⑥ Trong tranh máy tính bảng nằm ngay trước mặt Tanaka nên Tanaka dùng この. ⑦ Hỏi 'Cũng là của bạn Lâm phải không?' → のですか.",
+      "difficulty": 2,
+      "source": "textbook",
+      "source_page": 49
+    },
+    {
+      "id": "L02-E014",
+      "skill": "listening",
+      "type": "multiple_choice",
+      "question": "Nghe câu sau và chọn đồ vật được nhắc đến:",
+      "audio_text": "あれは台湾のお土産です。",
+      "target_text": "あれは台湾のお土産です。",
+      "options": [
+        "Quà đặc sản Đài Loan",
+        "Trà Đài Loan",
+        "Từ điển tiếng Anh",
+        "Bánh kẹo Nhật Bản"
+      ],
+      "correct_answer": "Quà đặc sản Đài Loan",
+      "accepted_answers": [
+        "Quà đặc sản Đài Loan"
+      ],
+      "explanation_vi": "台湾のお土産 (taiwan no omiyage) nghĩa là quà đặc sản/quà lưu niệm Đài Loan.",
+      "difficulty": 1,
+      "source": "ai_generated",
+      "source_page": null
+    },
+    {
+      "id": "L02-E015",
+      "skill": "speaking",
+      "type": "read_aloud",
+      "question": "Đọc to câu sau bằng tiếng Nhật (chú ý ngắt nhịp và âm cuối):",
+      "audio_text": "このカメラは友達のです。",
+      "target_text": "このカメラは友達のです。",
+      "options": [],
+      "correct_answer": "このカメラは友達のです。",
+      "accepted_answers": [
+        "このかめらはともだちのです",
+        "このカメラは友達のです"
+      ],
+      "explanation_vi": "Đọc là: Kono kamera wa tomodachi no desu. (Chiếc máy ảnh này là của bạn tôi.)",
+      "difficulty": 1,
+      "source": "ai_generated",
+      "source_page": null
+    },
+    {
+      "id": "L02-E016",
+      "skill": "reading",
+      "type": "translation",
+      "question": "Dịch câu sau sang tiếng Việt: 「そのタブレットは林さんのですか。」",
+      "audio_text": "そのタブレットは林さんのですか。",
+      "target_text": "Chiếc máy tính bảng đó là của bạn Lâm phải không?",
+      "options": [],
+      "correct_answer": "Chiếc máy tính bảng đó là của bạn Lâm phải không?",
+      "accepted_answers": [
+        "Máy tính bảng đó là của Lâm phải không?",
+        "Chiếc máy tính bảng đó là của bạn Lâm phải không?"
+      ],
+      "explanation_vi": "その (đó) + タブレット (máy tính bảng) + は + 林さんの (của bạn Lâm) + ですか (phải không?).",
+      "difficulty": 1,
+      "source": "ai_generated",
+      "source_page": null
+    },
+    {
+      "id": "L02-E017",
+      "skill": "writing",
+      "type": "dictation",
+      "question": "Nghe và gõ lại câu tiếng Nhật (Hiragana hoặc Kanji):",
+      "audio_text": "これは英語の辞書です。",
+      "target_text": "これは英語の辞書です。",
+      "options": [],
+      "correct_answer": "これは英語の辞書です。",
+      "accepted_answers": [
+        "これはえいごのじしょです",
+        "これは英語の辞書です"
+      ],
+      "explanation_vi": "英語 (えいご - tiếng Anh), 辞書 (じしょ - từ điển).",
+      "difficulty": 2,
+      "source": "ai_generated",
+      "source_page": null
+    },
+    {
+      "id": "L02-E018",
+      "skill": "vocabulary",
+      "type": "multiple_choice",
+      "question": "Từ 「手帳（てちょう）」 có nghĩa là gì?",
+      "audio_text": "てちょう",
+      "target_text": "sổ tay",
+      "options": [
+        "Từ điển",
+        "Sổ tay, sổ lịch trình",
+        "Bản đồ",
+        "Tạp chí"
+      ],
+      "correct_answer": "Sổ tay, sổ lịch trình",
+      "accepted_answers": [
+        "Sổ tay, sổ lịch trình"
+      ],
+      "explanation_vi": "手帳 (てちょう) nghĩa là sổ tay, sổ ghi chép lịch trình.",
+      "difficulty": 1,
+      "source": "ai_generated",
+      "source_page": null
+    },
+    {
+      "id": "L02-E019",
+      "skill": "review",
+      "type": "multiple_choice",
+      "question": "Chọn câu đúng ngữ pháp để nói: 'Quyển sách này là của tôi.'",
+      "audio_text": "この本はわたしのです。",
+      "target_text": "この本はわたしのです。",
+      "options": [
+        "これ本はわたしのです。",
+        "この本はわたしです。",
+        "この本はわたしのです。",
+        "このはわたしの本です。"
+      ],
+      "correct_answer": "この本はわたしのです。",
+      "accepted_answers": [
+        "この本はわたしのです。"
+      ],
+      "explanation_vi": "Trước danh từ 本 phải dùng この (không dùng これ). Ở cuối câu phải có の trước です để chỉ sở hữu (của tôi).",
+      "difficulty": 2,
+      "source": "ai_generated",
+      "source_page": null
+    }
+  ],
+  "missing": [
+    42,
+    43,
+    44,
+    45,
+    48
+  ]
+}

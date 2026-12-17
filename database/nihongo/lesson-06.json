@@ -1,0 +1,1478 @@
+{
+  "book_id": "nihongo-daisuki-1",
+  "book_title": "日本語大好き 1",
+  "category": "supplement",
+  "language": "ja",
+  "lesson_id": "lesson-06",
+  "lesson_number": 6,
+  "title_ja": "第6課 毎日 コーヒーを 飲みます。",
+  "title_vi": "Bài 6: Mỗi ngày tôi đều uống cà phê.",
+  "pages": [
+    80,
+    81,
+    85,
+    86,
+    87,
+    89
+  ],
+  "objectives": [
+    "Sử dụng trợ từ を để chỉ tân ngữ trực tiếp của ngoại động từ (ご飯を食べます, コーヒーを飲みます).",
+    "Sử dụng trợ từ で để chỉ địa điểm diễn ra hành động (本屋で雑誌を買いました).",
+    "Rủ rê lịch sự với ～ませんか và đề nghị/đồng ý cùng làm với ～ましょう.",
+    "Phân biệt cách dùng phó từ tần suất (いつも, 時々) và trạng từ chỉ thời gian (毎朝 / 今朝, 毎晩 / 今晩) đi kèm thì hiện tại và quá khứ."
+  ],
+  "vocabulary": [
+    {
+      "id": "L06-V001",
+      "word": "見ます",
+      "hiragana": "みます",
+      "romaji": "mimasu",
+      "meaning_zh": "觀看",
+      "meaning_vi": "xem, nhìn",
+      "part_of_speech": "động từ nhóm 2",
+      "example": "映画を見ます。",
+      "example_reading": "えいがを みます。",
+      "translation": "Tôi xem phim.",
+      "memory_tip": "見 (kiến/nhìn).",
+      "source_page": 80
+    },
+    {
+      "id": "L06-V002",
+      "word": "聞きます",
+      "hiragana": "ききます",
+      "romaji": "kikimasu",
+      "meaning_zh": "聆聽",
+      "meaning_vi": "nghe, hỏi",
+      "part_of_speech": "động từ nhóm 1",
+      "example": "音楽を聞きます。",
+      "example_reading": "おんがくを ききます。",
+      "translation": "Tôi nghe nhạc.",
+      "memory_tip": "聞 (văn/nghe) có chữ 耳 (tai) ở giữa.",
+      "source_page": 80
+    },
+    {
+      "id": "L06-V003",
+      "word": "食べます",
+      "hiragana": "たべます",
+      "romaji": "tabemasu",
+      "meaning_zh": "食用",
+      "meaning_vi": "ăn",
+      "part_of_speech": "động từ nhóm 2",
+      "example": "わたしはご飯を食べます。",
+      "example_reading": "わたしは ごはんを たべます。",
+      "translation": "Tôi ăn cơm.",
+      "memory_tip": "食 (thực/ăn).",
+      "source_page": 80
+    },
+    {
+      "id": "L06-V004",
+      "word": "飲みます",
+      "hiragana": "のみます",
+      "romaji": "nomimasu",
+      "meaning_zh": "飲用",
+      "meaning_vi": "uống",
+      "part_of_speech": "động từ nhóm 1",
+      "example": "毎日コーヒーを飲みます。",
+      "example_reading": "まいにち こーひーを のみます。",
+      "translation": "Mỗi ngày tôi đều uống cà phê.",
+      "memory_tip": "飲 (ẩm/uống).",
+      "source_page": 80
+    },
+    {
+      "id": "L06-V005",
+      "word": "読みます",
+      "hiragana": "よみます",
+      "romaji": "yomimasu",
+      "meaning_zh": "閱讀",
+      "meaning_vi": "đọc",
+      "part_of_speech": "động từ nhóm 1",
+      "example": "漫画を読みます。",
+      "example_reading": "まんがを よみます。",
+      "translation": "Tôi đọc truyện tranh.",
+      "memory_tip": "読 (độc/đọc).",
+      "source_page": 80
+    },
+    {
+      "id": "L06-V006",
+      "word": "買います",
+      "hiragana": "かいます",
+      "romaji": "kaimasu",
+      "meaning_zh": "購買",
+      "meaning_vi": "mua",
+      "part_of_speech": "động từ nhóm 1",
+      "example": "本屋で雑誌を買いました。",
+      "example_reading": "ほんやで ざっしを かいました。",
+      "translation": "Tôi đã mua tạp chí ở hiệu sách.",
+      "memory_tip": "買 (mãi/mua) có bộ Bối (貝 - tiền tệ).",
+      "source_page": 80
+    },
+    {
+      "id": "L06-V007",
+      "word": "話します",
+      "hiragana": "はなします",
+      "romaji": "hanashimasu",
+      "meaning_zh": "說話；講話",
+      "meaning_vi": "nói chuyện, trò chuyện",
+      "part_of_speech": "động từ nhóm 1",
+      "example": "友達と話します。",
+      "example_reading": "ともだちと はなします。",
+      "translation": "Tôi nói chuyện với bạn.",
+      "memory_tip": "話 (thoại/nói).",
+      "source_page": 80
+    },
+    {
+      "id": "L06-V008",
+      "word": "会います",
+      "hiragana": "あいます",
+      "romaji": "aimasu",
+      "meaning_zh": "遇見；碰面",
+      "meaning_vi": "gặp gỡ",
+      "part_of_speech": "động từ nhóm 1",
+      "example": "友達と会います。",
+      "example_reading": "ともだちと あいます。",
+      "translation": "Tôi gặp bạn.",
+      "memory_tip": "Có thể dùng 友達に会います hoặc 友達と会います.",
+      "source_page": 80
+    },
+    {
+      "id": "L06-V009",
+      "word": "働きます",
+      "hiragana": "はたらきます",
+      "romaji": "hatarakimasu",
+      "meaning_zh": "工作；勞動",
+      "meaning_vi": "làm việc, lao động",
+      "part_of_speech": "động từ nhóm 1",
+      "example": "会社で働きます。",
+      "example_reading": "かいしゃで はたらきます。",
+      "translation": "Tôi làm việc ở công ty.",
+      "memory_tip": "働 gồm Nhân (亻 - người) + 動 (chuyển động) = lao động.",
+      "source_page": 80
+    },
+    {
+      "id": "L06-V010",
+      "word": "分かります",
+      "hiragana": "わかります",
+      "romaji": "wakarimasu",
+      "meaning_zh": "知道；明白",
+      "meaning_vi": "hiểu, biết",
+      "part_of_speech": "động từ nhóm 1",
+      "example": "日本語が分かります。",
+      "example_reading": "にほんごが わかります。",
+      "translation": "Tôi hiểu tiếng Nhật.",
+      "memory_tip": "Đi với trợ từ が (～が分かります).",
+      "source_page": 80
+    },
+    {
+      "id": "L06-V011",
+      "word": "浴びます",
+      "hiragana": "あびます",
+      "romaji": "abimasu",
+      "meaning_zh": "淋浴；沐浴",
+      "meaning_vi": "tắm (vòi sen)",
+      "part_of_speech": "động từ nhóm 2",
+      "example": "シャワーを浴びます。",
+      "example_reading": "しゃわーを あびます。",
+      "translation": "Tôi tắm vòi hoa sen.",
+      "memory_tip": "Thường đi cụm cố định: シャワーを浴びます.",
+      "source_page": 80
+    },
+    {
+      "id": "L06-V012",
+      "word": "します",
+      "hiragana": "します",
+      "romaji": "shimasu",
+      "meaning_zh": "做",
+      "meaning_vi": "làm, chơi (thể thao/game)",
+      "part_of_speech": "động từ nhóm 3",
+      "example": "バスケをします。",
+      "example_reading": "ばすけを します。",
+      "translation": "Tôi chơi bóng rổ.",
+      "memory_tip": "Động từ đa năng nhất trong tiếng Nhật.",
+      "source_page": 80
+    },
+    {
+      "id": "L06-V013",
+      "word": "散歩します",
+      "hiragana": "さんぽします",
+      "romaji": "sanpo shimasu",
+      "meaning_zh": "散步",
+      "meaning_vi": "đi dạo, tản bộ",
+      "part_of_speech": "động từ nhóm 3",
+      "example": "散歩をしましょう。",
+      "example_reading": "さんぽを しましょう。",
+      "translation": "Chúng ta đi dạo nhé.",
+      "memory_tip": "散 (tản) + 歩 (bộ).",
+      "source_page": 80
+    },
+    {
+      "id": "L06-V014",
+      "word": "食事します",
+      "hiragana": "しょくじします",
+      "romaji": "shokuji shimasu",
+      "meaning_zh": "吃飯；用餐",
+      "meaning_vi": "dùng bữa, ăn cơm",
+      "part_of_speech": "động từ nhóm 3",
+      "example": "友達と食事をします。",
+      "example_reading": "ともだちと しょくじを します。",
+      "translation": "Tôi dùng bữa cùng bạn.",
+      "memory_tip": "食 (thực) + 事 (sự).",
+      "source_page": 80
+    },
+    {
+      "id": "L06-V015",
+      "word": "今朝",
+      "hiragana": "けさ",
+      "romaji": "kesa",
+      "meaning_zh": "今早",
+      "meaning_vi": "sáng nay",
+      "part_of_speech": "danh từ",
+      "example": "今朝10時に起きました。",
+      "example_reading": "けさ じゅうじに おきました。",
+      "translation": "Sáng nay tôi đã thức dậy lúc 10 giờ.",
+      "memory_tip": "Cách đọc đặc biệt: 今朝 đọc là けさ.",
+      "source_page": 80
+    },
+    {
+      "id": "L06-V016",
+      "word": "今夜",
+      "hiragana": "こんや",
+      "romaji": "konya",
+      "meaning_zh": "今晚",
+      "meaning_vi": "tối nay, đêm nay",
+      "part_of_speech": "danh từ",
+      "example": "今夜映画を見ます。",
+      "example_reading": "こんや えいがを みます。",
+      "translation": "Tối nay tôi sẽ xem phim.",
+      "memory_tip": "Tương đương với 今晩 (こんばん).",
+      "source_page": 80
+    },
+    {
+      "id": "L06-V017",
+      "word": "ゆうべ",
+      "hiragana": "ゆうべ",
+      "romaji": "yuube",
+      "meaning_zh": "昨晚",
+      "meaning_vi": "tối hôm qua",
+      "part_of_speech": "danh từ",
+      "example": "ゆうべドラマを見ました。",
+      "example_reading": "ゆうべ どらまを みました。",
+      "translation": "Tối hôm qua tôi đã xem phim truyền hình.",
+      "memory_tip": "Luôn đi với thì quá khứ.",
+      "source_page": 80
+    },
+    {
+      "id": "L06-V018",
+      "word": "バスケ",
+      "hiragana": "ばすけ",
+      "romaji": "basuke",
+      "meaning_zh": "籃球（＝バスケットボール）",
+      "meaning_vi": "bóng rổ",
+      "part_of_speech": "danh từ",
+      "example": "明日一緒にバスケをしませんか。",
+      "example_reading": "あした いっしょに ばすけを しませんか。",
+      "translation": "Ngày mai cùng đi chơi bóng rổ không?",
+      "memory_tip": "Viết gọn của バスケットボール (basketball).",
+      "source_page": 80
+    },
+    {
+      "id": "L06-V019",
+      "word": "シャワー",
+      "hiragana": "しゃわー",
+      "romaji": "shawaa",
+      "meaning_zh": "淋浴；蓮蓬頭",
+      "meaning_vi": "vòi hoa sen",
+      "part_of_speech": "danh từ",
+      "example": "シャワーを浴びます。",
+      "example_reading": "しゃわーを あびます。",
+      "translation": "Tôi tắm vòi hoa sen.",
+      "memory_tip": "Phiên âm từ tiếng Anh: shower.",
+      "source_page": 80
+    },
+    {
+      "id": "L06-V020",
+      "word": "ご飯",
+      "hiragana": "ごはん",
+      "romaji": "gohan",
+      "meaning_zh": "飯食",
+      "meaning_vi": "cơm, bữa ăn",
+      "part_of_speech": "danh từ",
+      "example": "わたしはご飯を食べます。",
+      "example_reading": "わたしは ごはんを たべます。",
+      "translation": "Tôi ăn cơm.",
+      "memory_tip": "ご + 飯 (phạn/cơm).",
+      "source_page": 80
+    },
+    {
+      "id": "L06-V021",
+      "word": "朝ご飯",
+      "hiragana": "あさごはん",
+      "romaji": "asagohan",
+      "meaning_zh": "早餐",
+      "meaning_vi": "bữa sáng",
+      "part_of_speech": "danh từ",
+      "example": "朝ご飯は何も食べませんでした。",
+      "example_reading": "あさごはんは なにも たべませんでした。",
+      "translation": "Bữa sáng tôi đã không ăn gì cả.",
+      "memory_tip": "朝 (sáng) + ご飯 (cơm).",
+      "source_page": 80
+    },
+    {
+      "id": "L06-V022",
+      "word": "昼ご飯",
+      "hiragana": "ひるごはん",
+      "romaji": "hirugohan",
+      "meaning_zh": "午餐",
+      "meaning_vi": "bữa trưa",
+      "part_of_speech": "danh từ",
+      "example": "昼ご飯を食べます。",
+      "example_reading": "ひるごはんを たべます。",
+      "translation": "Tôi ăn trưa.",
+      "memory_tip": "昼 (trưa) + ご飯 (cơm).",
+      "source_page": 80
+    },
+    {
+      "id": "L06-V023",
+      "word": "晩ご飯",
+      "hiragana": "ばんごはん",
+      "romaji": "bangohan",
+      "meaning_zh": "晚餐",
+      "meaning_vi": "bữa tối",
+      "part_of_speech": "danh từ",
+      "example": "一緒に晩ご飯を食べませんか。",
+      "example_reading": "いっしょに ばんごはんを たべませんか。",
+      "translation": "Cùng ăn tối với tôi không?",
+      "memory_tip": "晩 (tối) + ご飯 (cơm).",
+      "source_page": 80
+    },
+    {
+      "id": "L06-V024",
+      "word": "定食",
+      "hiragana": "ていしょく",
+      "romaji": "teishoku",
+      "meaning_zh": "套餐；定食",
+      "meaning_vi": "cơm phần, set cơm (teishoku)",
+      "part_of_speech": "danh từ",
+      "example": "唐揚げ定食を食べます。",
+      "example_reading": "からあげていしょくを たべます。",
+      "translation": "Tôi ăn cơm phần gà chiên.",
+      "memory_tip": "定 (định) + 食 (thực) = suất ăn định sẵn.",
+      "source_page": 80
+    },
+    {
+      "id": "L06-V025",
+      "word": "焼肉",
+      "hiragana": "やきにく",
+      "romaji": "yakiniku",
+      "meaning_zh": "烤肉",
+      "meaning_vi": "thịt nướng",
+      "part_of_speech": "danh từ",
+      "example": "今晩友達と焼肉を食べます。",
+      "example_reading": "こんばん ともだちと やきにくを たべます。",
+      "translation": "Tối nay tôi ăn thịt nướng với bạn.",
+      "memory_tip": "焼 (nướng) + 肉 (thịt).",
+      "source_page": 80
+    },
+    {
+      "id": "L06-V026",
+      "word": "唐揚げ",
+      "hiragana": "からあげ",
+      "romaji": "karaage",
+      "meaning_zh": "日式炸雞",
+      "meaning_vi": "gà rán kiểu Nhật (karaage)",
+      "part_of_speech": "danh từ",
+      "example": "わたしは唐揚げ定食を食べます。",
+      "example_reading": "わたしは からあげていしょくを たべます。",
+      "translation": "Tôi ăn suất cơm gà rán kiểu Nhật.",
+      "memory_tip": "Món ăn Nhật rất phổ biến: Karaage.",
+      "source_page": 80
+    },
+    {
+      "id": "L06-V027",
+      "word": "弁当",
+      "hiragana": "べんとう",
+      "romaji": "bentou",
+      "meaning_zh": "便當",
+      "meaning_vi": "cơm hộp (bento)",
+      "part_of_speech": "danh từ",
+      "example": "コンビニで弁当を買いました。",
+      "example_reading": "こんびにで べんとうを かいました。",
+      "translation": "Tôi đã mua cơm hộp ở cửa hàng tiện lợi.",
+      "memory_tip": "Thường thêm お phía trước thành お弁当.",
+      "source_page": 81
+    },
+    {
+      "id": "L06-V028",
+      "word": "パン",
+      "hiragana": "ぱん",
+      "romaji": "pan",
+      "meaning_zh": "麵包",
+      "meaning_vi": "bánh mì",
+      "part_of_speech": "danh từ",
+      "example": "朝ご飯はいつもパンを食べます。",
+      "example_reading": "あさごはんは いつも ぱんを たべます。",
+      "translation": "Bữa sáng tôi luôn ăn bánh mì.",
+      "memory_tip": "Bắt nguồn từ tiếng Bồ Đào Nha: pão.",
+      "source_page": 81
+    },
+    {
+      "id": "L06-V029",
+      "word": "サンドイッチ",
+      "hiragana": "さんどいっち",
+      "romaji": "sandoicchi",
+      "meaning_zh": "三明治",
+      "meaning_vi": "bánh mì kẹp (sandwich)",
+      "part_of_speech": "danh từ",
+      "example": "わたしはサンドイッチを食べます。",
+      "example_reading": "わたしは さんどいっちを たべます。",
+      "translation": "Tôi ăn bánh mì sandwich.",
+      "memory_tip": "Phiên âm từ tiếng Anh: sandwich.",
+      "source_page": 81
+    },
+    {
+      "id": "L06-V030",
+      "word": "ケーキ",
+      "hiragana": "けーき",
+      "romaji": "keeki",
+      "meaning_zh": "蛋糕",
+      "meaning_vi": "bánh ngọt, bánh kem",
+      "part_of_speech": "danh từ",
+      "example": "わたしはケーキを食べます。",
+      "example_reading": "わたしは けーきを たべます。",
+      "translation": "Tôi ăn bánh kem.",
+      "memory_tip": "Phiên âm từ tiếng Anh: cake.",
+      "source_page": 81
+    },
+    {
+      "id": "L06-V031",
+      "word": "牛乳",
+      "hiragana": "ぎゅうにゅう",
+      "romaji": "gyuunyuu",
+      "meaning_zh": "牛奶",
+      "meaning_vi": "sữa bò tươi",
+      "part_of_speech": "danh từ",
+      "example": "スーパーで牛乳を買いました。",
+      "example_reading": "すーぱーで ぎゅうにゅうを かいました。",
+      "translation": "Tôi đã mua sữa ở siêu thị.",
+      "memory_tip": "牛 (ngưu/bò) + 乳 (nhũ/sữa).",
+      "source_page": 81
+    },
+    {
+      "id": "L06-V032",
+      "word": "ガム",
+      "hiragana": "がむ",
+      "romaji": "gamu",
+      "meaning_zh": "口香糖（＝チューインガム）",
+      "meaning_vi": "kẹo cao su",
+      "part_of_speech": "danh từ",
+      "example": "コンビニでガムを買いました。",
+      "example_reading": "こんびにで がむを かいました。",
+      "translation": "Tôi đã mua kẹo cao su ở cửa hàng tiện lợi.",
+      "memory_tip": "Viết gọn của chewing gum.",
+      "source_page": 81
+    },
+    {
+      "id": "L06-V033",
+      "word": "SNS",
+      "hiragana": "えすえぬえす",
+      "romaji": "esu-enu-esu",
+      "meaning_zh": "社群軟體；社群網站",
+      "meaning_vi": "mạng xã hội (SNS)",
+      "part_of_speech": "danh từ",
+      "example": "毎日SNSを見ます。",
+      "example_reading": "まいにち えすえぬえすを みます。",
+      "translation": "Mỗi ngày tôi đều xem mạng xã hội.",
+      "memory_tip": "Viết tắt của Social Networking Site.",
+      "source_page": 81
+    },
+    {
+      "id": "L06-V034",
+      "word": "インスタ",
+      "hiragana": "いんすた",
+      "romaji": "insuta",
+      "meaning_zh": "Instagram（＝インスタグラム）",
+      "meaning_vi": "Instagram",
+      "part_of_speech": "danh từ",
+      "example": "インスタをしました。",
+      "example_reading": "いんすたを しました。",
+      "translation": "Tôi đã lướt Instagram.",
+      "memory_tip": "Viết gọn của Instagram.",
+      "source_page": 81
+    },
+    {
+      "id": "L06-V035",
+      "word": "ドラマ",
+      "hiragana": "どらま",
+      "romaji": "dorama",
+      "meaning_zh": "電視劇；戲劇",
+      "meaning_vi": "phim truyền hình, phim bộ",
+      "part_of_speech": "danh từ",
+      "example": "ドラマを見ます。",
+      "example_reading": "どらまを みます。",
+      "translation": "Tôi xem phim truyền hình.",
+      "memory_tip": "Phiên âm từ tiếng Anh: drama.",
+      "source_page": 81
+    },
+    {
+      "id": "L06-V036",
+      "word": "ネットドラマ",
+      "hiragana": "ねっとどらま",
+      "romaji": "netto dorama",
+      "meaning_zh": "網路劇",
+      "meaning_vi": "phim chiếu mạng (web drama)",
+      "part_of_speech": "danh từ",
+      "example": "うちでネットドラマを見ます。",
+      "example_reading": "うちで ねっとどらまを みます。",
+      "translation": "Tôi xem phim chiếu mạng ở nhà.",
+      "memory_tip": "net + drama.",
+      "source_page": 81
+    },
+    {
+      "id": "L06-V037",
+      "word": "映画",
+      "hiragana": "えいが",
+      "romaji": "eiga",
+      "meaning_zh": "電影",
+      "meaning_vi": "phim điện ảnh",
+      "part_of_speech": "danh từ",
+      "example": "先週誰と映画を見ましたか。",
+      "example_reading": "せんしゅう だれと えいがを みましたか。",
+      "translation": "Tuần trước bạn đã xem phim với ai?",
+      "memory_tip": "映 (ánh/chiếu) + 画 (họa/hình).",
+      "source_page": 81
+    },
+    {
+      "id": "L06-V038",
+      "word": "パーティー",
+      "hiragana": "ぱーてぃー",
+      "romaji": "paatii",
+      "meaning_zh": "宴會；茶會",
+      "meaning_vi": "bữa tiệc (party)",
+      "part_of_speech": "danh từ",
+      "example": "一緒にパーティーへ行きませんか。",
+      "example_reading": "いっしょに ぱーてぃーへ いきませんか。",
+      "translation": "Cùng đi dự tiệc không?",
+      "memory_tip": "Phiên âm từ tiếng Anh: party.",
+      "source_page": 81
+    },
+    {
+      "id": "L06-V039",
+      "word": "カフェ（ー）",
+      "hiragana": "かふぇ（ー）",
+      "romaji": "kafe(e)",
+      "meaning_zh": "咖啡廳",
+      "meaning_vi": "quán cà phê",
+      "part_of_speech": "danh từ",
+      "example": "カフェでコーヒーを飲みます。",
+      "example_reading": "かふぇで こーひーを のみます。",
+      "translation": "Tôi uống cà phê ở quán cà phê.",
+      "memory_tip": "Bắt nguồn từ tiếng Pháp: café.",
+      "source_page": 81
+    },
+    {
+      "id": "L06-V040",
+      "word": "～屋",
+      "hiragana": "～や",
+      "romaji": "~ya",
+      "meaning_zh": "～店",
+      "meaning_vi": "cửa hàng ~, tiệm ~",
+      "part_of_speech": "hậu tố",
+      "example": "パン屋でパンを買いました。",
+      "example_reading": "ぱんやで ぱんを かいました。",
+      "translation": "Tôi đã mua bánh mì ở tiệm bánh mì.",
+      "memory_tip": "本屋 (tiệm sách), パン屋 (tiệm bánh mì).",
+      "source_page": 81
+    },
+    {
+      "id": "L06-V041",
+      "word": "部屋",
+      "hiragana": "へや",
+      "romaji": "heya",
+      "meaning_zh": "房間",
+      "meaning_vi": "căn phòng",
+      "part_of_speech": "danh từ",
+      "example": "部屋で音楽を聞きます。",
+      "example_reading": "へやで おんがくを ききます。",
+      "translation": "Tôi nghe nhạc trong phòng.",
+      "memory_tip": "Cách đọc đặc biệt: 部屋 đọc là へや.",
+      "source_page": 81
+    },
+    {
+      "id": "L06-V042",
+      "word": "店",
+      "hiragana": "みせ",
+      "romaji": "mise",
+      "meaning_zh": "店鋪；商店",
+      "meaning_vi": "cửa hàng, tiệm",
+      "part_of_speech": "danh từ",
+      "example": "その店でケーキを買いました。",
+      "example_reading": "その みせで けーきを かいました。",
+      "translation": "Tôi đã mua bánh kem ở cửa hàng đó.",
+      "memory_tip": "店 (điếm) đọc là みせ.",
+      "source_page": 81
+    },
+    {
+      "id": "L06-V043",
+      "word": "正門",
+      "hiragana": "せいもん",
+      "romaji": "seimon",
+      "meaning_zh": "正門",
+      "meaning_vi": "cổng chính",
+      "part_of_speech": "danh từ",
+      "example": "正門で会いましょう。",
+      "example_reading": "せいもんで あいましょう。",
+      "translation": "Chúng ta gặp nhau ở cổng chính nhé.",
+      "memory_tip": "正 (chính) + 門 (môn/cổng).",
+      "source_page": 81
+    },
+    {
+      "id": "L06-V044",
+      "word": "OL",
+      "hiragana": "おーえる",
+      "romaji": "oo-eru",
+      "meaning_zh": "女性上班族",
+      "meaning_vi": "nhân viên văn phòng nữ (Office Lady)",
+      "part_of_speech": "danh từ",
+      "example": "姉はOLです。",
+      "example_reading": "あねは おーえるです。",
+      "translation": "Chị gái tôi là nhân viên văn phòng.",
+      "memory_tip": "Từ tiếng Anh kiểu Nhật: office + lady.",
+      "source_page": 81
+    },
+    {
+      "id": "L06-V045",
+      "word": "姉",
+      "hiragana": "あね",
+      "romaji": "ane",
+      "meaning_zh": "姊姊",
+      "meaning_vi": "chị gái (của mình)",
+      "part_of_speech": "danh từ",
+      "example": "姉とデパートへ行きました。",
+      "example_reading": "あねと でぱーとへ いきました。",
+      "translation": "Tôi đã đi trung tâm thương mại với chị gái.",
+      "memory_tip": "Dùng 姉 khi nói về chị mình với người ngoài; gọi chị người khác là お姉さん.",
+      "source_page": 81
+    },
+    {
+      "id": "L06-V046",
+      "word": "外",
+      "hiragana": "そと",
+      "romaji": "soto",
+      "meaning_zh": "外面",
+      "meaning_vi": "bên ngoài",
+      "part_of_speech": "danh từ",
+      "example": "外で食事をします。",
+      "example_reading": "そとで しょくじを します。",
+      "translation": "Tôi ăn cơm bên ngoài.",
+      "memory_tip": "外 (ngoại) đọc là そと.",
+      "source_page": 81
+    },
+    {
+      "id": "L06-V047",
+      "word": "時々",
+      "hiragana": "ときどき",
+      "romaji": "tokidoki",
+      "meaning_zh": "有時",
+      "meaning_vi": "thỉnh thoảng, đôi khi",
+      "part_of_speech": "phó từ",
+      "example": "時々カフェで勉強します。",
+      "example_reading": "ときどき かふぇで べんきょうします。",
+      "translation": "Thỉnh thoảng tôi học bài ở quán cà phê.",
+      "memory_tip": "時 (thời/lúc) lặp lại 2 lần.",
+      "source_page": 81
+    },
+    {
+      "id": "L06-V048",
+      "word": "いつも",
+      "hiragana": "いつも",
+      "romaji": "itsumo",
+      "meaning_zh": "經常；總是",
+      "meaning_vi": "luôn luôn, lúc nào cũng",
+      "part_of_speech": "phó từ",
+      "example": "朝ご飯はいつもパンを食べます。",
+      "example_reading": "あさごはんは いつも ぱんを たべます。",
+      "translation": "Bữa sáng tôi luôn ăn bánh mì.",
+      "memory_tip": "いつ (khi nào) + も = lúc nào cũng.",
+      "source_page": 81
+    },
+    {
+      "id": "L06-V049",
+      "word": "ちょっと",
+      "hiragana": "ちょっと",
+      "romaji": "chotto",
+      "meaning_zh": "稍微；一點點",
+      "meaning_vi": "một chút, hơi",
+      "part_of_speech": "phó từ",
+      "example": "ちょっと休みましょう。",
+      "example_reading": "ちょっと やすみましょう。",
+      "translation": "Chúng ta nghỉ một chút nhé.",
+      "memory_tip": "Rất hay dùng trong giao tiếp hàng ngày.",
+      "source_page": 81
+    },
+    {
+      "id": "L06-V050",
+      "word": "特に",
+      "hiragana": "とくに",
+      "romaji": "tokuni",
+      "meaning_zh": "特別；尤其",
+      "meaning_vi": "đặc biệt, nhất là",
+      "part_of_speech": "phó từ",
+      "example": "特にありません。",
+      "example_reading": "とくに ありません。",
+      "translation": "Không có gì đặc biệt.",
+      "memory_tip": "特 (đặc) + に.",
+      "source_page": 81
+    },
+    {
+      "id": "L06-V051",
+      "word": "また",
+      "hiragana": "また",
+      "romaji": "mata",
+      "meaning_zh": "再；又",
+      "meaning_vi": "lại, nữa, hẹn gặp lại",
+      "part_of_speech": "phó từ",
+      "example": "また会いましょう。",
+      "example_reading": "また あいましょう。",
+      "translation": "Hẹn gặp lại nhé.",
+      "memory_tip": "Cụm quen thuộc: また明日 (Hẹn gặp lại ngày mai).",
+      "source_page": 81
+    },
+    {
+      "id": "L06-V052",
+      "word": "何",
+      "hiragana": "なに",
+      "romaji": "nani",
+      "meaning_zh": "什麼；哪個",
+      "meaning_vi": "cái gì (đứng trước を, が, も)",
+      "part_of_speech": "đại từ nghi vấn",
+      "example": "昨日何をしましたか。",
+      "example_reading": "きのう なにを しましたか。",
+      "translation": "Hôm qua bạn đã làm gì?",
+      "memory_tip": "Trước を/も đọc là なに (何を, 何も); trước です đọc là なん (何ですか).",
+      "source_page": 81
+    },
+    {
+      "id": "L06-V053",
+      "word": "それから",
+      "hiragana": "それから",
+      "romaji": "sorekara",
+      "meaning_zh": "然後",
+      "meaning_vi": "sau đó, rồi thì",
+      "part_of_speech": "liên từ",
+      "example": "インスタをしました。それから、日本語を勉強しました。",
+      "example_reading": "いんすたを しました。それから、にほんごを べんきょうしました。",
+      "translation": "Tôi đã lướt Instagram. Sau đó tôi học tiếng Nhật.",
+      "memory_tip": "Dùng để nối 2 hành động xảy ra nối tiếp nhau.",
+      "source_page": 81
+    }
+  ],
+  "grammar": [
+    {
+      "id": "L06-G001",
+      "pattern": "～は 〈物〉を 〈他動詞〉ます。",
+      "meaning": "~ làm [hành động] đối với [đồ vật/tân ngữ].",
+      "structure": "Chủ ngữ + は + Danh từ (tân ngữ) + を + Ngoại động từ-ます。",
+      "explanation": "Trợ từ を (đọc là 'o') đánh dấu tân ngữ trực tiếp chịu tác động của động từ (食べます, 飲みます, 見ます, 聞きます, 読みます, 買います, します).",
+      "examples": [
+        {
+          "ja": "わたしはご飯を食べます。",
+          "hiragana": "わたしは ごはんを たべます。",
+          "romaji": "Watashi wa gohan o tabemasu.",
+          "vi": "Tôi ăn cơm."
+        },
+        {
+          "ja": "毎日コーヒーを飲みます。",
+          "hiragana": "まいにち こーひーを のみます。",
+          "romaji": "Mainichi koohii o nomimasu.",
+          "vi": "Mỗi ngày tôi đều uống cà phê."
+        }
+      ],
+      "common_mistakes": [
+        "Dùng trợ từ は hoặc が thay cho を trước các ngoại động từ như 食べます, 買います."
+      ]
+    },
+    {
+      "id": "L06-G002",
+      "pattern": "～は 〈場所〉で ～を ～ます。",
+      "meaning": "~ làm [hành động] tại [địa điểm].",
+      "structure": "Chủ ngữ + は + Địa điểm + で + Tân ngữ + を + Động từ-ます。",
+      "explanation": "Trợ từ で đứng sau danh từ chỉ địa điểm nơi hành động diễn ra (mua ở hiệu sách, học ở thư viện, nghỉ ở nhà).",
+      "examples": [
+        {
+          "ja": "わたしは本屋で雑誌を買いました。",
+          "hiragana": "わたしは ほんやで ざっしを かいました。",
+          "romaji": "Watashi wa honya de zasshi o kaimashita.",
+          "vi": "Tôi đã mua tạp chí ở hiệu sách."
+        },
+        {
+          "ja": "うちで休みました。",
+          "hiragana": "うちで やすみました。",
+          "romaji": "Uchi de yasumimashita.",
+          "vi": "Tôi đã nghỉ ngơi ở nhà."
+        }
+      ],
+      "common_mistakes": [
+        "Dùng に thay cho で với động từ hành động (sai: 図書館に勉強します → đúng: 図書館で勉強します)."
+      ]
+    },
+    {
+      "id": "L06-G003",
+      "pattern": "（一緒に）～ませんか。",
+      "meaning": "Cùng ~ với tôi nhé? / Bạn có muốn ~ không?",
+      "structure": "（一緒に）+ Động từ bỏ ます + ませんか。",
+      "explanation": "Cách rủ rê, mời mọc lịch sự tôn trọng ý kiến của người nghe.",
+      "examples": [
+        {
+          "ja": "明日一緒にバスケをしませんか。",
+          "hiragana": "あした いっしょに ばすけを しませんか。",
+          "romaji": "Ashita issho ni basuke o shimasen ka.",
+          "vi": "Ngày mai cùng chơi bóng rổ không?"
+        },
+        {
+          "ja": "一緒にパーティーへ行きませんか。",
+          "hiragana": "いっしょに ぱーてぃーへ いきませんか。",
+          "romaji": "Issho ni paatii e ikimasen ka.",
+          "vi": "Cùng đi dự tiệc với mình không?"
+        }
+      ],
+      "common_mistakes": [
+        "Hiểu nhầm ～ませんか là câu hỏi phủ định thông thường ('Bạn không đi à?') thay vì lời rủ rê."
+      ]
+    },
+    {
+      "id": "L06-G004",
+      "pattern": "～ましょう。",
+      "meaning": "Hãy cùng ~ nhé! / Chúng ta ~ thôi!",
+      "structure": "Động từ bỏ ます + ましょう。",
+      "explanation": "Dùng để đề nghị cùng làm một việc gì đó hoặc để vui vẻ đồng ý với lời rủ rê ～ませんか (ええ、いいですね。～ましょう。).",
+      "examples": [
+        {
+          "ja": "コーヒーを飲みましょう。",
+          "hiragana": "こーひーを のみましょう。",
+          "romaji": "Koohii o nomimashou.",
+          "vi": "Chúng ta cùng uống cà phê nhé."
+        },
+        {
+          "ja": "ちょっと休みましょう。",
+          "hiragana": "ちょっと やすみましょう。",
+          "romaji": "Chotto yasumimashou.",
+          "vi": "Chúng ta nghỉ một chút nhé."
+        }
+      ],
+      "common_mistakes": [
+        "Dùng ～ましょう để rủ cấp trên (nên dùng ～ませんか sẽ lịch sự hơn)."
+      ]
+    },
+    {
+      "id": "L06-G005",
+      "pattern": "何も ～ません／～ませんでした。",
+      "meaning": "Không ~ cái gì cả / Đã không ~ cái gì cả.",
+      "structure": "何も + Động từ thể phủ định (～ません / ～ませんでした)。",
+      "explanation": "Nghi vấn từ 何 (なに) kết hợp với も đi cùng động từ phủ định mang nghĩa phủ định hoàn toàn.",
+      "examples": [
+        {
+          "ja": "朝ご飯は何も食べませんでした。",
+          "hiragana": "あさごはんは なにも たべませんでした。",
+          "romaji": "Asagohan wa nani mo tabemasen deshita.",
+          "vi": "Bữa sáng tôi đã không ăn gì cả."
+        }
+      ],
+      "common_mistakes": [
+        "Thêm を vào sau 何も (sai: 何もを食べませんでした → đúng: 何も食べませんでした)."
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "L06-D001",
+      "title": "会話練習 1 (Trang 85): Hỏi về hoạt động ngày hôm qua",
+      "lines": [
+        {
+          "speaker": "A",
+          "line": "昨日何をしましたか。",
+          "hiragana": "きのう なにを しましたか。",
+          "romaji": "Kinou nani o shimashita ka.",
+          "translation": "Hôm qua bạn đã làm gì?"
+        },
+        {
+          "speaker": "B",
+          "line": "インスタをしました。それから、日本語を勉強しました。",
+          "hiragana": "いんすたを しました。それから、にほんごを べんきょうしました。",
+          "romaji": "Insuta o shimashita. Sorekara, nihongo o benkyou shimashita.",
+          "translation": "Tôi đã lướt Instagram. Sau đó tôi học tiếng Nhật."
+        }
+      ]
+    },
+    {
+      "id": "L06-D002",
+      "title": "会話練習 2 (Trang 85): Hỏi về hoạt động Chủ nhật",
+      "lines": [
+        {
+          "speaker": "A",
+          "line": "日曜日、アルバイトをしましたか。",
+          "hiragana": "にちようび、あるばいとを しましたか。",
+          "romaji": "Nichiyoubi, arubaito o shimashita ka.",
+          "translation": "Chủ nhật bạn có đi làm thêm không?"
+        },
+        {
+          "speaker": "B",
+          "line": "いいえ、しませんでした。うちで休みました。",
+          "hiragana": "いいえ、しませんでした。うちで やすみました。",
+          "romaji": "Iie, shimasen deshita. Uchi de yasumimashita.",
+          "translation": "Không, tôi không đi làm. Tôi đã nghỉ ngơi ở nhà."
+        },
+        {
+          "speaker": "A",
+          "line": "そうですか。",
+          "hiragana": "そうですか。",
+          "romaji": "Sou desu ka.",
+          "translation": "Thế à."
+        }
+      ]
+    },
+    {
+      "id": "L06-D003",
+      "title": "会話練習 3 (Trang 85): Rủ đi chơi bóng rổ",
+      "lines": [
+        {
+          "speaker": "A",
+          "line": "明日一緒にバスケをしませんか。",
+          "hiragana": "あした いっしょに ばすけを しませんか。",
+          "romaji": "Ashita issho ni basuke o shimasen ka.",
+          "translation": "Ngày mai cùng chơi bóng rổ không?"
+        },
+        {
+          "speaker": "B",
+          "line": "ええ、いいですね。しましょう。",
+          "hiragana": "ええ、いいですね。しましょう。",
+          "romaji": "Ee, ii desu ne. Shimashou.",
+          "translation": "Ừ, hay đấy. Chơi đi!"
+        }
+      ]
+    }
+  ],
+  "reading_passages": [
+    {
+      "id": "L06-R001",
+      "title": "宿題 二 (Trang 89): Thói quen buổi sáng và ngày Chủ nhật (Đoạn văn hoàn chỉnh)",
+      "source_page": 89,
+      "sentences": [
+        {
+          "ja": "わたしは毎朝6時半に起きます。",
+          "hiragana": "わたしは まいあさ ろくじはんに おきます。",
+          "romaji": "Watashi wa maiasa rokujihan ni okimasu.",
+          "translation": "Mỗi sáng tôi thức dậy lúc 6 giờ rưỡi."
+        },
+        {
+          "ja": "朝ご飯はいつもパンを食べます。",
+          "hiragana": "あさごはんは いつも ぱんを たべます。",
+          "romaji": "Asagohan wa itsumo pan o tabemasu.",
+          "translation": "Bữa sáng tôi luôn ăn bánh mì."
+        },
+        {
+          "ja": "そして、コーヒーを飲みます。",
+          "hiragana": "そして、こーひーを のみます。",
+          "romaji": "Soshite, koohii o nomimasu.",
+          "translation": "Và tôi uống cà phê."
+        },
+        {
+          "ja": "今日は日曜日です。今は昼12時です。",
+          "hiragana": "きょうは にちようびです。いまは ひる じゅうにじです。",
+          "romaji": "Kyou wa nichiyoubi desu. Ima wa hiru juuniji desu.",
+          "translation": "Hôm nay là Chủ nhật. Bây giờ là 12 giờ trưa."
+        },
+        {
+          "ja": "今朝10時に起きました。",
+          "hiragana": "けさ じゅうじに おきました。",
+          "romaji": "Kesa juuji ni okimashita.",
+          "translation": "Sáng nay tôi đã thức dậy lúc 10 giờ."
+        },
+        {
+          "ja": "朝ご飯は何も食べませんでした。",
+          "hiragana": "あさごはんは なにも たべませんでした。",
+          "romaji": "Asagohan wa nani mo tabemasen deshita.",
+          "translation": "Bữa sáng tôi đã không ăn gì cả."
+        },
+        {
+          "ja": "今晩友達と焼肉を食べます。",
+          "hiragana": "こんばん ともだちと やきにくを たべます。",
+          "romaji": "Konban tomodachi to yakiniku o tabemasu.",
+          "translation": "Tối nay tôi sẽ đi ăn thịt nướng với bạn."
+        }
+      ]
+    }
+  ],
+  "writing_characters": [
+    {
+      "character": "見ます",
+      "reading": "みます",
+      "meaning_vi": "xem"
+    },
+    {
+      "character": "聞きます",
+      "reading": "ききます",
+      "meaning_vi": "nghe"
+    },
+    {
+      "character": "食べます",
+      "reading": "たべます",
+      "meaning_vi": "ăn"
+    },
+    {
+      "character": "飲みます",
+      "reading": "のみます",
+      "meaning_vi": "uống"
+    },
+    {
+      "character": "読みます",
+      "reading": "よみます",
+      "meaning_vi": "đọc"
+    },
+    {
+      "character": "買います",
+      "reading": "かいます",
+      "meaning_vi": "mua"
+    },
+    {
+      "character": "映画",
+      "reading": "えいが",
+      "meaning_vi": "phim điện ảnh"
+    },
+    {
+      "character": "部屋",
+      "reading": "へや",
+      "meaning_vi": "căn phòng"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L06-E001",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 1-① (Trang 86): Tạo câu theo mẫu わたしは ～を 食べます。 Từ gợi ý: サンドイッチ",
+      "audio_text": "わたしはサンドイッチを食べます。",
+      "target_text": "わたしはサンドイッチを食べます。",
+      "options": [],
+      "correct_answer": "わたしはサンドイッチを食べます。",
+      "accepted_answers": [
+        "わたしはサンドイッチを食べます"
+      ],
+      "explanation_vi": "Tôi ăn bánh mì sandwich.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 86
+    },
+    {
+      "id": "L06-E002",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 1-② (Trang 86): Tạo câu theo mẫu わたしは ～を 食べます。 Từ gợi ý: 唐揚げ定食",
+      "audio_text": "わたしは唐揚げ定食を食べます。",
+      "target_text": "わたしは唐揚げ定食を食べます。",
+      "options": [],
+      "correct_answer": "わたしは唐揚げ定食を食べます。",
+      "accepted_answers": [
+        "わたしは唐揚げ定食を食べます"
+      ],
+      "explanation_vi": "Tôi ăn cơm phần gà rán kiểu Nhật.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 86
+    },
+    {
+      "id": "L06-E003",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 1-③ (Trang 86): Tạo câu theo mẫu わたしは ～を 食べます。 Từ gợi ý: ケーキ",
+      "audio_text": "わたしはケーキを食べます。",
+      "target_text": "わたしはケーキを食べます。",
+      "options": [],
+      "correct_answer": "わたしはケーキを食べます。",
+      "accepted_answers": [
+        "わたしはケーキを食べます"
+      ],
+      "explanation_vi": "Tôi ăn bánh kem.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 86
+    },
+    {
+      "id": "L06-E004",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 2-① (Trang 86): Tạo câu theo mẫu わたしは 〈場所〉で ～を 買いました。 Từ gợi ý: パン屋・パン",
+      "audio_text": "わたしはパン屋でパンを買いました。",
+      "target_text": "わたしはパン屋でパンを買いました。",
+      "options": [],
+      "correct_answer": "わたしはパン屋でパンを買いました。",
+      "accepted_answers": [
+        "わたしはパン屋でパンを買いました"
+      ],
+      "explanation_vi": "Tôi đã mua bánh mì ở tiệm bánh mì.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 86
+    },
+    {
+      "id": "L06-E005",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 2-② (Trang 86): Tạo câu theo mẫu わたしは 〈場所〉で ～を 買いました。 Từ gợi ý: スーパー・牛乳",
+      "audio_text": "わたしはスーパーで牛乳を買いました。",
+      "target_text": "わたしはスーパーで牛乳を買いました。",
+      "options": [],
+      "correct_answer": "わたしはスーパーで牛乳を買いました。",
+      "accepted_answers": [
+        "わたしはスーパーで牛乳を買いました"
+      ],
+      "explanation_vi": "Tôi đã mua sữa ở siêu thị.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 86
+    },
+    {
+      "id": "L06-E006",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 2-③ (Trang 86): Tạo câu theo mẫu わたしは 〈場所〉で ～を 買いました。 Từ gợi ý: コンビニ・ガム",
+      "audio_text": "わたしはコンビニでガムを買いました。",
+      "target_text": "わたしはコンビニでガムを買いました。",
+      "options": [],
+      "correct_answer": "わたしはコンビニでガムを買いました。",
+      "accepted_answers": [
+        "わたしはコンビニでガムを買いました"
+      ],
+      "explanation_vi": "Tôi đã mua kẹo cao su ở cửa hàng tiện lợi.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 86
+    },
+    {
+      "id": "L06-E007",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 3-① (Trang 87): Chuyển thành câu rủ rê 一緒に ～ませんか。 Từ gợi ý: 晩ご飯を食べます",
+      "audio_text": "一緒に晩ご飯を食べませんか。",
+      "target_text": "一緒に晩ご飯を食べませんか。",
+      "options": [],
+      "correct_answer": "一緒に晩ご飯を食べませんか。",
+      "accepted_answers": [
+        "一緒に晩ご飯を食べませんか"
+      ],
+      "explanation_vi": "Cùng ăn tối với tôi không?",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 87
+    },
+    {
+      "id": "L06-E008",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 3-② (Trang 87): Chuyển thành câu rủ rê 一緒に ～ませんか。 Từ gợi ý: 音楽を聞きます",
+      "audio_text": "一緒に音楽を聞きませんか。",
+      "target_text": "一緒に音楽を聞きませんか。",
+      "options": [],
+      "correct_answer": "一緒に音楽を聞きませんか。",
+      "accepted_answers": [
+        "一緒に音楽を聞きませんか"
+      ],
+      "explanation_vi": "Cùng nghe nhạc không?",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 87
+    },
+    {
+      "id": "L06-E009",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 3-③ (Trang 87): Chuyển thành câu rủ rê 一緒に ～ませんか。 Từ gợi ý: 映画を見ます",
+      "audio_text": "一緒に映画を見ませんか。",
+      "target_text": "一緒に映画を見ませんか。",
+      "options": [],
+      "correct_answer": "一緒に映画を見ませんか。",
+      "accepted_answers": [
+        "一緒に映画を見ませんか"
+      ],
+      "explanation_vi": "Cùng xem phim không?",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 87
+    },
+    {
+      "id": "L06-E010",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 4-① (Trang 87): Chuyển thành câu đề nghị ～ましょう。 Từ gợi ý: 駅で会います",
+      "audio_text": "駅で会いましょう。",
+      "target_text": "駅で会いましょう。",
+      "options": [],
+      "correct_answer": "駅で会いましょう。",
+      "accepted_answers": [
+        "駅で会いましょう"
+      ],
+      "explanation_vi": "Chúng ta gặp nhau ở nhà ga nhé.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 87
+    },
+    {
+      "id": "L06-E011",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 4-② (Trang 87): Chuyển thành câu đề nghị ～ましょう。 Từ gợi ý: 散歩をします",
+      "audio_text": "散歩をしましょう。",
+      "target_text": "散歩をしましょう。",
+      "options": [],
+      "correct_answer": "散歩をしましょう。",
+      "accepted_answers": [
+        "散歩をしましょう"
+      ],
+      "explanation_vi": "Chúng ta đi dạo nhé.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 87
+    },
+    {
+      "id": "L06-E012",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 4-③ (Trang 87): Chuyển thành câu đề nghị ～ましょう。 Từ gợi ý: ちょっと休みます",
+      "audio_text": "ちょっと休みましょう。",
+      "target_text": "ちょっと休みましょう。",
+      "options": [],
+      "correct_answer": "ちょっと休みましょう。",
+      "accepted_answers": [
+        "ちょっと休みましょう"
+      ],
+      "explanation_vi": "Chúng ta nghỉ một chút nhé.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 87
+    },
+    {
+      "id": "L06-E013",
+      "skill": "reading",
+      "type": "sentence_reordering",
+      "question": "宿題 一-1 (Trang 89): Sắp xếp thành câu hoàn chỉnh: は／で／を／どこ／何／午後／しますか／陳さん",
+      "audio_text": "陳さんは午後どこで何をしますか。",
+      "target_text": "陳さんは午後どこで何をしますか。",
+      "options": [
+        "は",
+        "で",
+        "を",
+        "どこ",
+        "何",
+        "午後",
+        "しますか",
+        "陳さん"
+      ],
+      "correct_answer": "陳さんは午後どこで何をしますか。",
+      "accepted_answers": [
+        "陳さんは午後どこで何をしますか",
+        "午後陳さんはどこで何をしますか"
+      ],
+      "explanation_vi": "Buổi chiều bạn Trần sẽ làm gì ở đâu?",
+      "difficulty": 2,
+      "source": "textbook",
+      "source_page": 89
+    },
+    {
+      "id": "L06-E014",
+      "skill": "reading",
+      "type": "sentence_reordering",
+      "question": "宿題 一-2 (Trang 89): Sắp xếp thành câu hoàn chỉnh: と／を／見ましたか／誰／映画／先週",
+      "audio_text": "先週誰と映画を見ましたか。",
+      "target_text": "先週誰と映画を見ましたか。",
+      "options": [
+        "と",
+        "を",
+        "見ましたか",
+        "誰",
+        "映画",
+        "先週"
+      ],
+      "correct_answer": "先週誰と映画を見ましたか。",
+      "accepted_answers": [
+        "先週誰と映画を見ましたか"
+      ],
+      "explanation_vi": "Tuần trước bạn đã xem phim với ai?",
+      "difficulty": 2,
+      "source": "textbook",
+      "source_page": 89
+    },
+    {
+      "id": "L06-E015",
+      "skill": "reading",
+      "type": "sentence_reordering",
+      "question": "宿題 一-3 (Trang 89): Sắp xếp thành câu hoàn chỉnh: と／に／へ／一緒／行きませんか／わたし／パーティー／来週",
+      "audio_text": "来週わたしと一緒にパーティーへ行きませんか。",
+      "target_text": "来週わたしと一緒にパーティーへ行きませんか。",
+      "options": [
+        "と",
+        "に",
+        "へ",
+        "一緒",
+        "行きませんか",
+        "わたし",
+        "パーティー",
+        "来週"
+      ],
+      "correct_answer": "来週わたしと一緒にパーティーへ行きませんか。",
+      "accepted_answers": [
+        "来週わたしと一緒にパーティーへ行きませんか"
+      ],
+      "explanation_vi": "Tuần sau bạn có muốn đi dự tiệc cùng tôi không?",
+      "difficulty": 2,
+      "source": "textbook",
+      "source_page": 89
+    },
+    {
+      "id": "L06-E016",
+      "skill": "reading",
+      "type": "sentence_reordering",
+      "question": "宿題 一-4 (Trang 89): Sắp xếp thành câu hoàn chỉnh: は／で／を／コーヒー／鈴木さん／買いました／コンビニ",
+      "audio_text": "鈴木さんはコンビニでコーヒーを買いました。",
+      "target_text": "鈴木さんはコンビニでコーヒーを買いました。",
+      "options": [
+        "は",
+        "で",
+        "を",
+        "コーヒー",
+        "鈴木さん",
+        "買いました",
+        "コンビニ"
+      ],
+      "correct_answer": "鈴木さんはコンビニでコーヒーを買いました。",
+      "accepted_answers": [
+        "鈴木さんはコンビニでコーヒーを買いました"
+      ],
+      "explanation_vi": "Anh Suzuki đã mua cà phê ở cửa hàng tiện lợi.",
+      "difficulty": 2,
+      "source": "textbook",
+      "source_page": 89
+    },
+    {
+      "id": "L06-E017",
+      "skill": "grammar",
+      "type": "multiple_choice_cloze",
+      "question": "宿題 二 (Trang 89): Khoanh tròn từ thích hợp cho 7 ngoặc đơn trong đoạn văn:\n① わたしは（毎朝 / 今朝）6時半に起きます。\n② 朝ご飯はいつもパンを（食べます / 食べました）。\n③ そして、コーヒーを（飲みます / 飲みました）。\n今日は日曜日です。今は昼12時です。\n④ （毎朝 / 今朝）10時に起きました。\n⑤ 朝ご飯は何も（食べます / 食べました / 食べません / 食べませんでした）。\n⑥⑦ （毎晩 / 今晩）友達と焼肉を（食べます / 食べました）。",
+      "audio_text": "わたしは毎朝6時半に起きます。朝ご飯はいつもパンを食べます。そして、コーヒーを飲みます。今日は日曜日です。今は昼12時です。今朝10時に起きました。朝ご飯は何も食べませんでした。今晩友達と焼肉を食べます。",
+      "target_text": "①毎朝 ②食べます ③飲みます ④今朝 ⑤食べませんでした ⑥今晩 ⑦食べます",
+      "options": [],
+      "correct_answer": "①毎朝, ②食べます, ③飲みます, ④今朝, ⑤食べませんでした, ⑥今晩, ⑦食べます",
+      "accepted_answers": [
+        "毎朝, 食べます, 飲みます, 今朝, 食べませんでした, 今晩, 食べます"
+      ],
+      "explanation_vi": "①②③ Nói về thói quen hàng ngày (起きます, いつも) → 毎朝, 食べます, 飲みます. ④⑤ Bây giờ là 12 giờ trưa, kể lại chuyện sáng nay → 今朝, 何も + 食べませんでした (phủ định quá khứ). ⑥⑦ Kế hoạch tối nay (chưa diễn ra) → 今晩, 食べます.",
+      "difficulty": 2,
+      "source": "textbook",
+      "source_page": 89
+    },
+    {
+      "id": "L06-E018",
+      "skill": "listening",
+      "type": "multiple_choice",
+      "question": "Nghe đoạn hội thoại và cho biết người nói B đã làm gì vào Chủ nhật:",
+      "audio_text": "日曜日、アルバイトをしましたか。いいえ、しませんでした。うちで休みました。",
+      "target_text": "Nghỉ ngơi ở nhà",
+      "options": [
+        "Đi làm thêm",
+        "Nghỉ ngơi ở nhà",
+        "Đi xem phim",
+        "Học ở thư viện"
+      ],
+      "correct_answer": "Nghỉ ngơi ở nhà",
+      "accepted_answers": [
+        "Nghỉ ngơi ở nhà"
+      ],
+      "explanation_vi": "B nói: 'いいえ、しませんでした。うちで休みました。' (Không, tôi không làm thêm. Tôi đã nghỉ ở nhà.)",
+      "difficulty": 1,
+      "source": "ai_generated",
+      "source_page": 85
+    },
+    {
+      "id": "L06-E019",
+      "skill": "speaking",
+      "type": "read_aloud",
+      "question": "Đọc to lời rủ rê sau với ngữ điệu tự nhiên:",
+      "audio_text": "明日一緒にバスケをしませんか。",
+      "target_text": "明日一緒にバスケをしませんか。",
+      "options": [],
+      "correct_answer": "明日一緒にバスケをしませんか。",
+      "accepted_answers": [
+        "あしたいっしょにばすけをしませんか"
+      ],
+      "explanation_vi": "Đọc là: Ashita issho ni basuke o shimasen ka.",
+      "difficulty": 1,
+      "source": "ai_generated",
+      "source_page": 85
+    },
+    {
+      "id": "L06-E020",
+      "skill": "writing",
+      "type": "dictation",
+      "question": "Nghe và viết lại câu tiếng Nhật:",
+      "audio_text": "わたしは本屋で雑誌を買いました。",
+      "target_text": "わたしは本屋で雑誌を買いました。",
+      "options": [],
+      "correct_answer": "わたしは本屋で雑誌を買いました。",
+      "accepted_answers": [
+        "わたしはほんやでざっしをかいました",
+        "わたしは本屋で雑誌を買いました"
+      ],
+      "explanation_vi": "本屋 (ほんや - hiệu sách), 雑誌 (ざっし - tạp chí), 買いました (かいました - đã mua).",
+      "difficulty": 2,
+      "source": "ai_generated",
+      "source_page": 86
+    },
+    {
+      "id": "L06-E021",
+      "skill": "vocabulary",
+      "type": "multiple_choice",
+      "question": "Từ 「それから」 có nghĩa là gì?",
+      "audio_text": "それから",
+      "target_text": "Sau đó, rồi thì",
+      "options": [
+        "Thỉnh thoảng",
+        "Luôn luôn",
+        "Sau đó, rồi thì",
+        "Đặc biệt"
+      ],
+      "correct_answer": "Sau đó, rồi thì",
+      "accepted_answers": [
+        "Sau đó, rồi thì"
+      ],
+      "explanation_vi": "それから là liên từ nối 2 hành động tiếp nối nhau: 'sau đó, rồi thì'.",
+      "difficulty": 1,
+      "source": "ai_generated",
+      "source_page": 81
+    },
+    {
+      "id": "L06-E022",
+      "skill": "review",
+      "type": "multiple_choice",
+      "question": "Chọn cặp trợ từ đúng: 「鈴木さんは コンビニ（ ① ）コーヒー（ ② ）買いました。」",
+      "audio_text": "鈴木さんはコンビニでコーヒーを買いました。",
+      "target_text": "①で ②を",
+      "options": [
+        "①に ②を",
+        "①で ②を",
+        "①へ ②が",
+        "①で ②が"
+      ],
+      "correct_answer": "①で ②を",
+      "accepted_answers": [
+        "①で ②を"
+      ],
+      "explanation_vi": "Địa điểm diễn ra hành động mua sắm dùng で (コンビニで), tân ngữ của 買いました dùng を (コーヒーを).",
+      "difficulty": 2,
+      "source": "ai_generated",
+      "source_page": 89
+    }
+  ],
+  "missing": [
+    82,
+    83,
+    84,
+    88
+  ]
+}

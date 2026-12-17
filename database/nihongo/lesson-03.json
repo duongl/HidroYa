@@ -1,0 +1,1515 @@
+{
+  "book_id": "nihongo-daisuki-1",
+  "book_title": "日本語大好き 1",
+  "category": "supplement",
+  "language": "ja",
+  "lesson_id": "lesson-03",
+  "lesson_number": 3,
+  "title_ja": "第3課 ここは 板橋駅です。",
+  "title_vi": "Bài 3: Đây là ga Bản Kiều (Banqiao).",
+  "pages": [
+    50,
+    51,
+    52,
+    53,
+    56,
+    57,
+    59
+  ],
+  "objectives": [
+    "Sử dụng đại từ chỉ thị địa điểm ここ, そこ, あそこ, どこ và dạng lịch sự こちら, そちら, あちら, どちら.",
+    "Hỏi và chỉ đường, vị trí phòng ban, tầng lầu (何階ですか).",
+    "Giới thiệu người một cách lịch sự với こちらは～さんです.",
+    "Hỏi và trả lời về xuất xứ, thương hiệu (どこの〈物〉ですか) và giá tiền (いくらですか)."
+  ],
+  "vocabulary": [
+    {
+      "id": "L03-V001",
+      "word": "ここ",
+      "hiragana": "ここ",
+      "romaji": "koko",
+      "meaning_zh": "這裡（近稱）",
+      "meaning_vi": "ở đây, chỗ này (gần người nói)",
+      "part_of_speech": "đại từ",
+      "example": "ここは致理科技大学です。",
+      "example_reading": "ここは ちりかぎだいがくです。",
+      "translation": "Đây là Đại học Khoa học Kỹ thuật Trí Lý.",
+      "memory_tip": "Nhóm こ- luôn chỉ vị trí gần người nói.",
+      "source_page": 50
+    },
+    {
+      "id": "L03-V002",
+      "word": "そこ",
+      "hiragana": "そこ",
+      "romaji": "soko",
+      "meaning_zh": "那裡（中稱）",
+      "meaning_vi": "ở đó, chỗ đó (gần người nghe)",
+      "part_of_speech": "đại từ",
+      "example": "そこは学生寮です。",
+      "example_reading": "そこは がくせいりょうです。",
+      "translation": "Chỗ đó là ký túc xá sinh viên.",
+      "memory_tip": "Nhóm そ- luôn chỉ vị trí gần người nghe.",
+      "source_page": 50
+    },
+    {
+      "id": "L03-V003",
+      "word": "あそこ",
+      "hiragana": "あそこ",
+      "romaji": "asoko",
+      "meaning_zh": "那裡（遠稱）",
+      "meaning_vi": "ở kia, chỗ kia (xa cả hai)",
+      "part_of_speech": "đại từ",
+      "example": "トイレはあそこです。",
+      "example_reading": "といれは あそこです。",
+      "translation": "Nhà vệ sinh ở đằng kia.",
+      "memory_tip": "Nhóm あ- chỉ vị trí xa cả người nói lẫn người nghe.",
+      "source_page": 50
+    },
+    {
+      "id": "L03-V004",
+      "word": "どこ",
+      "hiragana": "どこ",
+      "romaji": "doko",
+      "meaning_zh": "哪裡（不定稱）",
+      "meaning_vi": "ở đâu, chỗ nào",
+      "part_of_speech": "đại từ nghi vấn",
+      "example": "駅はどこですか。",
+      "example_reading": "えきは どこですか。",
+      "translation": "Nhà ga ở đâu vậy?",
+      "memory_tip": "Nhóm ど- luôn là từ để hỏi.",
+      "source_page": 50
+    },
+    {
+      "id": "L03-V005",
+      "word": "こちら",
+      "hiragana": "こちら",
+      "romaji": "kochira",
+      "meaning_zh": "這邊（近稱）；這位",
+      "meaning_vi": "phía này (lịch sự của ここ); vị này",
+      "part_of_speech": "đại từ",
+      "example": "こちらは留学生の田中さんです。",
+      "example_reading": "こちらは りゅうがくせいの たなかさんです。",
+      "translation": "Đây là bạn Tanaka, du học sinh.",
+      "memory_tip": "Vừa chỉ phương hướng lịch sự, vừa dùng để giới thiệu người.",
+      "source_page": 50
+    },
+    {
+      "id": "L03-V006",
+      "word": "そちら",
+      "hiragana": "そちら",
+      "romaji": "sochira",
+      "meaning_zh": "那邊（中稱）",
+      "meaning_vi": "phía đó (lịch sự của そこ)",
+      "part_of_speech": "đại từ",
+      "example": "事務室はそちらです。",
+      "example_reading": "じむしつは そちらです。",
+      "translation": "Văn phòng ở phía đó.",
+      "memory_tip": "Dạng lịch sự của そこ.",
+      "source_page": 50
+    },
+    {
+      "id": "L03-V007",
+      "word": "あちら",
+      "hiragana": "あちら",
+      "romaji": "achira",
+      "meaning_zh": "那邊（遠稱）",
+      "meaning_vi": "phía kia (lịch sự của あそこ)",
+      "part_of_speech": "đại từ",
+      "example": "図書館はあちらですか。",
+      "example_reading": "としょかんは あちらですか。",
+      "translation": "Thư viện ở phía kia phải không?",
+      "memory_tip": "Dạng lịch sự của あそこ.",
+      "source_page": 50
+    },
+    {
+      "id": "L03-V008",
+      "word": "どちら",
+      "hiragana": "どちら",
+      "romaji": "dochira",
+      "meaning_zh": "哪邊（不定稱）",
+      "meaning_vi": "phía nào, ở đâu (lịch sự của どこ)",
+      "part_of_speech": "đại từ nghi vấn",
+      "example": "すみません。受付はどちらですか。",
+      "example_reading": "すみません。うけつけは どちらですか。",
+      "translation": "Xin lỗi, quầy lễ tân ở phía nào vậy?",
+      "memory_tip": "Dùng どちら hỏi đường sẽ lịch sự hơn どこ.",
+      "source_page": 50
+    },
+    {
+      "id": "L03-V009",
+      "word": "自転車",
+      "hiragana": "じてんしゃ",
+      "romaji": "jitensha",
+      "meaning_zh": "腳踏車",
+      "meaning_vi": "xe đạp",
+      "part_of_speech": "danh từ",
+      "example": "自転車はあそこです。",
+      "example_reading": "じてんしゃは あそこです。",
+      "translation": "Xe đạp ở đằng kia.",
+      "memory_tip": "自 (tự) + 転 (chuyển/lăn) + 車 (xa/xe).",
+      "source_page": 50
+    },
+    {
+      "id": "L03-V010",
+      "word": "テニスコート",
+      "hiragana": "てにすこーと",
+      "romaji": "tenisu kooto",
+      "meaning_zh": "網球場",
+      "meaning_vi": "sân quần vợt (tennis)",
+      "part_of_speech": "danh từ",
+      "example": "あそこはテニスコートです。",
+      "example_reading": "あそこは てにすこーとです。",
+      "translation": "Đằng kia là sân tennis.",
+      "memory_tip": "Phiên âm từ tiếng Anh: tennis court.",
+      "source_page": 50
+    },
+    {
+      "id": "L03-V011",
+      "word": "建物",
+      "hiragana": "たてもの",
+      "romaji": "tatemono",
+      "meaning_zh": "建築物",
+      "meaning_vi": "tòa nhà, công trình kiến trúc",
+      "part_of_speech": "danh từ",
+      "example": "この建物は図書館です。",
+      "example_reading": "この たてものは としょかんです。",
+      "translation": "Tòa nhà này là thư viện.",
+      "memory_tip": "建 (xây dựng - たてる) + 物 (vật - もの).",
+      "source_page": 50
+    },
+    {
+      "id": "L03-V012",
+      "word": "駅",
+      "hiragana": "えき",
+      "romaji": "eki",
+      "meaning_zh": "車站",
+      "meaning_vi": "nhà ga",
+      "part_of_speech": "danh từ",
+      "example": "ここは板橋駅です。",
+      "example_reading": "ここは ばんちゃおえきです。",
+      "translation": "Đây là ga Bản Kiều.",
+      "memory_tip": "駅 (dịch/trạm dừng) đọc là えき.",
+      "source_page": 50
+    },
+    {
+      "id": "L03-V013",
+      "word": "会社",
+      "hiragana": "かいしゃ",
+      "romaji": "kaisha",
+      "meaning_zh": "公司",
+      "meaning_vi": "công ty",
+      "part_of_speech": "danh từ",
+      "example": "会社はあちらです。",
+      "example_reading": "かいしゃは あちらです。",
+      "translation": "Công ty ở phía kia.",
+      "memory_tip": "会 (hội) + 社 (xã) = công ty.",
+      "source_page": 50
+    },
+    {
+      "id": "L03-V014",
+      "word": "ロビー",
+      "hiragana": "ろびー",
+      "romaji": "robii",
+      "meaning_zh": "大廳",
+      "meaning_vi": "sảnh lớn, hành lang chờ",
+      "part_of_speech": "danh từ",
+      "example": "ここはロビーです。",
+      "example_reading": "ここは ろびーです。",
+      "translation": "Đây là đại sảnh.",
+      "memory_tip": "Phiên âm từ tiếng Anh: lobby.",
+      "source_page": 50
+    },
+    {
+      "id": "L03-V015",
+      "word": "受付",
+      "hiragana": "うけつけ",
+      "romaji": "uketsuke",
+      "meaning_zh": "櫃檯；詢問處",
+      "meaning_vi": "quầy lễ tân, quầy tiếp đón",
+      "part_of_speech": "danh từ",
+      "example": "受付のカウンターは2階です。",
+      "example_reading": "うけつけの かうんたーは にかいです。",
+      "translation": "Quầy lễ tân ở tầng 2.",
+      "memory_tip": "受 (tiếp nhận) + 付 (đính kèm/chuyển giao).",
+      "source_page": 50
+    },
+    {
+      "id": "L03-V016",
+      "word": "カウンター",
+      "hiragana": "かうんたー",
+      "romaji": "kauntaa",
+      "meaning_zh": "櫃檯；收銀台",
+      "meaning_vi": "quầy giao dịch, quầy thu ngân",
+      "part_of_speech": "danh từ",
+      "example": "受付のカウンターは2階です。",
+      "example_reading": "うけつけの かうんたーは にかいです。",
+      "translation": "Quầy lễ tân ở tầng 2.",
+      "memory_tip": "Phiên âm từ tiếng Anh: counter.",
+      "source_page": 50
+    },
+    {
+      "id": "L03-V017",
+      "word": "売り場",
+      "hiragana": "うりば",
+      "romaji": "uriba",
+      "meaning_zh": "賣場",
+      "meaning_vi": "quầy bán hàng",
+      "part_of_speech": "danh từ",
+      "example": "時計の売り場は3階です。",
+      "example_reading": "とけいの うりばは さんがいです。",
+      "translation": "Quầy bán đồng hồ ở tầng 3.",
+      "memory_tip": "売り (bán) + 場 (nơi chốn).",
+      "source_page": 50
+    },
+    {
+      "id": "L03-V018",
+      "word": "図書館",
+      "hiragana": "としょかん",
+      "romaji": "toshokan",
+      "meaning_zh": "圖書館",
+      "meaning_vi": "thư viện",
+      "part_of_speech": "danh từ",
+      "example": "ここは図書館です。",
+      "example_reading": "ここは としょかんです。",
+      "translation": "Đây là thư viện.",
+      "memory_tip": "図 (đồ) + 書 (thư) + 館 (quán).",
+      "source_page": 50
+    },
+    {
+      "id": "L03-V019",
+      "word": "教室",
+      "hiragana": "きょうしつ",
+      "romaji": "kyoushitsu",
+      "meaning_zh": "教室",
+      "meaning_vi": "phòng học, lớp học",
+      "part_of_speech": "danh từ",
+      "example": "教室はここです。",
+      "example_reading": "きょうしつは ここです。",
+      "translation": "Phòng học ở ngay đây.",
+      "memory_tip": "教 (giáo) + 室 (thất).",
+      "source_page": 50
+    },
+    {
+      "id": "L03-V020",
+      "word": "研究室",
+      "hiragana": "けんきゅうしつ",
+      "romaji": "kenkyuushitsu",
+      "meaning_zh": "研究室",
+      "meaning_vi": "phòng nghiên cứu",
+      "part_of_speech": "danh từ",
+      "example": "研究室はあちらです。",
+      "example_reading": "けんきゅうしつは あちらです。",
+      "translation": "Phòng nghiên cứu ở phía kia.",
+      "memory_tip": "研究 (nghiên cứu) + 室 (phòng).",
+      "source_page": 50
+    },
+    {
+      "id": "L03-V021",
+      "word": "事務室",
+      "hiragana": "じむしつ",
+      "romaji": "jimushitsu",
+      "meaning_zh": "辦公室",
+      "meaning_vi": "văn phòng, phòng giáo vụ",
+      "part_of_speech": "danh từ",
+      "example": "事務室は何階ですか。",
+      "example_reading": "じむしつは なんがいですか。",
+      "translation": "Văn phòng ở tầng mấy vậy?",
+      "memory_tip": "事務 (sự vụ/hành chính) + 室 (phòng).",
+      "source_page": 50
+    },
+    {
+      "id": "L03-V022",
+      "word": "学生寮",
+      "hiragana": "がくせいりょう",
+      "romaji": "gakuseiryou",
+      "meaning_zh": "宿舍",
+      "meaning_vi": "ký túc xá sinh viên",
+      "part_of_speech": "danh từ",
+      "example": "学生寮はあちらです。",
+      "example_reading": "がくせいりょうは あちらです。",
+      "translation": "Ký túc xá sinh viên ở phía kia.",
+      "memory_tip": "学生 (học sinh/sinh viên) + 寮 (liêu/ký túc xá).",
+      "source_page": 50
+    },
+    {
+      "id": "L03-V023",
+      "word": "エレベーター",
+      "hiragana": "えれべーたー",
+      "romaji": "erebeetaa",
+      "meaning_zh": "電梯",
+      "meaning_vi": "thang máy",
+      "part_of_speech": "danh từ",
+      "example": "エレベーターはそちらです。",
+      "example_reading": "えれべーたーは そちらです。",
+      "translation": "Thang máy ở phía đó.",
+      "memory_tip": "Phiên âm từ tiếng Anh: elevator.",
+      "source_page": 50
+    },
+    {
+      "id": "L03-V024",
+      "word": "お手洗い",
+      "hiragana": "おてあらい",
+      "romaji": "otearai",
+      "meaning_zh": "洗手間；廁所",
+      "meaning_vi": "nhà vệ sinh (cách nói lịch sự)",
+      "part_of_speech": "danh từ",
+      "example": "お手洗いは2階と3階です。",
+      "example_reading": "おてあらいは にかいと さんがいです。",
+      "translation": "Nhà vệ sinh ở tầng 2 và tầng 3.",
+      "memory_tip": "Nghĩa đen là 'chỗ rửa tay' (手洗い), lịch sự hơn トイレ.",
+      "source_page": 50
+    },
+    {
+      "id": "L03-V025",
+      "word": "トイレ",
+      "hiragana": "といれ",
+      "romaji": "toire",
+      "meaning_zh": "廁所",
+      "meaning_vi": "nhà vệ sinh, toilet",
+      "part_of_speech": "danh từ",
+      "example": "トイレはあそこです。",
+      "example_reading": "といれは あそこです。",
+      "translation": "Nhà vệ sinh ở đằng kia.",
+      "memory_tip": "Phiên âm từ tiếng Anh: toilet.",
+      "source_page": 51
+    },
+    {
+      "id": "L03-V026",
+      "word": "電話",
+      "hiragana": "でんわ",
+      "romaji": "denwa",
+      "meaning_zh": "電話",
+      "meaning_vi": "điện thoại",
+      "part_of_speech": "danh từ",
+      "example": "電話はそこです。",
+      "example_reading": "でんわは そこです。",
+      "translation": "Điện thoại ở chỗ đó.",
+      "memory_tip": "電 (điện) + 話 (thoại).",
+      "source_page": 51
+    },
+    {
+      "id": "L03-V027",
+      "word": "眼鏡",
+      "hiragana": "めがね",
+      "romaji": "megane",
+      "meaning_zh": "眼鏡",
+      "meaning_vi": "kính mắt",
+      "part_of_speech": "danh từ",
+      "example": "眼鏡はそこです。",
+      "example_reading": "めがねは そこです。",
+      "translation": "Cặp kính ở chỗ đó.",
+      "memory_tip": "眼 (mắt - め) + 鏡 (gương/kính - かがみ→がね).",
+      "source_page": 51
+    },
+    {
+      "id": "L03-V028",
+      "word": "バッグ",
+      "hiragana": "ばっぐ",
+      "romaji": "baggu",
+      "meaning_zh": "包包",
+      "meaning_vi": "túi xách",
+      "part_of_speech": "danh từ",
+      "example": "シャネルのバッグです。",
+      "example_reading": "しゃねるの ばっぐです。",
+      "translation": "Là túi xách của Chanel.",
+      "memory_tip": "Phiên âm từ tiếng Anh: bag.",
+      "source_page": 51
+    },
+    {
+      "id": "L03-V029",
+      "word": "時計",
+      "hiragana": "とけい",
+      "romaji": "tokei",
+      "meaning_zh": "時鐘；手錶",
+      "meaning_vi": "đồng hồ (treo tường / đeo tay)",
+      "part_of_speech": "danh từ",
+      "example": "それはスイスの時計です。",
+      "example_reading": "それは すいすの とけいです。",
+      "translation": "Đó là đồng hồ Thụy Sĩ.",
+      "memory_tip": "時 (thời gian) + 計 (đo đếm).",
+      "source_page": 51
+    },
+    {
+      "id": "L03-V030",
+      "word": "靴",
+      "hiragana": "くつ",
+      "romaji": "kutsu",
+      "meaning_zh": "鞋子",
+      "meaning_vi": "giày",
+      "part_of_speech": "danh từ",
+      "example": "この靴はイタリアのです。",
+      "example_reading": "この くつは いたりあのです。",
+      "translation": "Đôi giày này là của Ý.",
+      "memory_tip": "靴 đọc là くつ.",
+      "source_page": 51
+    },
+    {
+      "id": "L03-V031",
+      "word": "ギター",
+      "hiragana": "ぎたー",
+      "romaji": "gitaa",
+      "meaning_zh": "吉他",
+      "meaning_vi": "đàn ghi-ta",
+      "part_of_speech": "danh từ",
+      "example": "これはギターです。",
+      "example_reading": "これは ぎたーです。",
+      "translation": "Đây là đàn ghi-ta.",
+      "memory_tip": "Phiên âm từ tiếng Anh: guitar.",
+      "source_page": 51
+    },
+    {
+      "id": "L03-V032",
+      "word": "ワイン",
+      "hiragana": "わいん",
+      "romaji": "wain",
+      "meaning_zh": "葡萄酒；酒類",
+      "meaning_vi": "rượu vang",
+      "part_of_speech": "danh từ",
+      "example": "それはフランスのワインです。",
+      "example_reading": "それは ふらんすの わいんです。",
+      "translation": "Đó là rượu vang Pháp.",
+      "memory_tip": "Phiên âm từ tiếng Anh: wine.",
+      "source_page": 51
+    },
+    {
+      "id": "L03-V033",
+      "word": "チョコ",
+      "hiragana": "ちょこ",
+      "romaji": "choko",
+      "meaning_zh": "巧克力（＝チョコレート）",
+      "meaning_vi": "sô-cô-la",
+      "part_of_speech": "danh từ",
+      "example": "フランスのチョコです。",
+      "example_reading": "ふらんすの ちょこです。",
+      "translation": "Là sô-cô-la của Pháp.",
+      "memory_tip": "Viết gọn của チョコレート (chocolate).",
+      "source_page": 51
+    },
+    {
+      "id": "L03-V034",
+      "word": "パイナップルケーキ",
+      "hiragana": "ぱいなっぷるけーき",
+      "romaji": "painappuru keeki",
+      "meaning_zh": "鳳梨酥",
+      "meaning_vi": "bánh dứa (đặc sản Đài Loan)",
+      "part_of_speech": "danh từ",
+      "example": "それは台湾のパイナップルケーキです。",
+      "example_reading": "それは たいわんの ぱいなっぷるけーきです。",
+      "translation": "Đó là bánh dứa Đài Loan.",
+      "memory_tip": "Pineapple + cake.",
+      "source_page": 51
+    },
+    {
+      "id": "L03-V035",
+      "word": "（お）国",
+      "hiragana": "（お）くに",
+      "romaji": "(o)kuni",
+      "meaning_zh": "（您的）國家；故鄉",
+      "meaning_vi": "đất nước, quê hương (thêm お khi hỏi người khác)",
+      "part_of_speech": "danh từ",
+      "example": "お国はどちらですか。",
+      "example_reading": "おくには どちらですか。",
+      "translation": "Quê hương / Đất nước của anh/chị ở đâu vậy?",
+      "memory_tip": "Không dùng お国 khi nói về nước của chính mình.",
+      "source_page": 51
+    },
+    {
+      "id": "L03-V036",
+      "word": "中国",
+      "hiragana": "ちゅうごく",
+      "romaji": "Chuugoku",
+      "meaning_zh": "中國",
+      "meaning_vi": "Trung Quốc",
+      "part_of_speech": "danh từ riêng",
+      "example": "これは中国のお茶です。",
+      "example_reading": "これは ちゅうごくの おちゃです。",
+      "translation": "Đây là trà Trung Quốc.",
+      "memory_tip": "中 (trung) + 国 (quốc).",
+      "source_page": 51
+    },
+    {
+      "id": "L03-V037",
+      "word": "フランス",
+      "hiragana": "ふらんす",
+      "romaji": "Furansu",
+      "meaning_zh": "法國",
+      "meaning_vi": "nước Pháp",
+      "part_of_speech": "danh từ riêng",
+      "example": "フランスのチョコです。",
+      "example_reading": "ふらんすの ちょこです。",
+      "translation": "Là sô-cô-la Pháp.",
+      "memory_tip": "Phiên âm từ France.",
+      "source_page": 51
+    },
+    {
+      "id": "L03-V038",
+      "word": "イタリア",
+      "hiragana": "いたりあ",
+      "romaji": "Itaria",
+      "meaning_zh": "義大利",
+      "meaning_vi": "nước Ý (Italia)",
+      "part_of_speech": "danh từ riêng",
+      "example": "イタリアの靴です。",
+      "example_reading": "いたりあの くつです。",
+      "translation": "Là giày của Ý.",
+      "memory_tip": "Phiên âm từ Italia.",
+      "source_page": 51
+    },
+    {
+      "id": "L03-V039",
+      "word": "ドイツ",
+      "hiragana": "どいつ",
+      "romaji": "Doitsu",
+      "meaning_zh": "德國",
+      "meaning_vi": "nước Đức",
+      "part_of_speech": "danh từ riêng",
+      "example": "これはドイツの車です。",
+      "example_reading": "これは どいつの くるまです。",
+      "translation": "Đây là xe hơi của Đức.",
+      "memory_tip": "Bắt nguồn từ tiếng Hà Lan: Duits.",
+      "source_page": 51
+    },
+    {
+      "id": "L03-V040",
+      "word": "スイス",
+      "hiragana": "すいす",
+      "romaji": "Suisu",
+      "meaning_zh": "瑞士",
+      "meaning_vi": "Thụy Sĩ",
+      "part_of_speech": "danh từ riêng",
+      "example": "スイスの時計です。",
+      "example_reading": "すいすの とけいです。",
+      "translation": "Là đồng hồ Thụy Sĩ.",
+      "memory_tip": "Bắt nguồn từ tiếng Pháp: Suisse.",
+      "source_page": 51
+    },
+    {
+      "id": "L03-V041",
+      "word": "いくら",
+      "hiragana": "いくら",
+      "romaji": "ikura",
+      "meaning_zh": "多少；多少錢",
+      "meaning_vi": "bao nhiêu tiền",
+      "part_of_speech": "đại từ nghi vấn",
+      "example": "これはいくらですか。",
+      "example_reading": "これは いくらですか。",
+      "translation": "Cái này bao nhiêu tiền vậy?",
+      "memory_tip": "Luôn dùng khi hỏi giá cả.",
+      "source_page": 51
+    },
+    {
+      "id": "L03-V042",
+      "word": "～元",
+      "hiragana": "～げん",
+      "romaji": "~gen",
+      "meaning_zh": "～元",
+      "meaning_vi": "~ tệ / ~ Đài tệ (đơn vị tiền tệ)",
+      "part_of_speech": "hậu tố",
+      "example": "320元です。",
+      "example_reading": "さんびゃくにじゅうげんです。",
+      "translation": "Là 320 Đài tệ.",
+      "memory_tip": "Đơn vị tiền dùng phổ biến trong giáo trình tại Đài Loan.",
+      "source_page": 51
+    },
+    {
+      "id": "L03-V043",
+      "word": "～円",
+      "hiragana": "～えん",
+      "romaji": "~en",
+      "meaning_zh": "～日圓",
+      "meaning_vi": "~ Yên (tiền Nhật Bản)",
+      "part_of_speech": "hậu tố",
+      "example": "500円です。",
+      "example_reading": "ごひゃくえんです。",
+      "translation": "Là 500 Yên.",
+      "memory_tip": "円 đọc là えん.",
+      "source_page": 51
+    },
+    {
+      "id": "L03-V044",
+      "word": "～階〔～階〕",
+      "hiragana": "～かい〔～がい〕",
+      "romaji": "~kai [~gai]",
+      "meaning_zh": "～樓",
+      "meaning_vi": "tầng ~ (lầu ~)",
+      "part_of_speech": "hậu tố",
+      "example": "お手洗いは2階と3階です。",
+      "example_reading": "おてあらいは にかいと さんがいです。",
+      "translation": "Nhà vệ sinh ở tầng 2 và tầng 3.",
+      "memory_tip": "Lưu ý biến âm: 3階 (さんがい), 何階 (なんがい).",
+      "source_page": 51
+    },
+    {
+      "id": "L03-V045",
+      "word": "じゃ",
+      "hiragana": "じゃ",
+      "romaji": "ja",
+      "meaning_zh": "那麼（＝では）",
+      "meaning_vi": "vậy thì, thế thì",
+      "part_of_speech": "liên từ",
+      "example": "じゃ、これをください。",
+      "example_reading": "じゃ、これを ください。",
+      "translation": "Vậy thì cho tôi lấy cái này.",
+      "memory_tip": "Dạng nói tự nhiên của では.",
+      "source_page": 51
+    },
+    {
+      "id": "L03-V046",
+      "word": "～を ください。",
+      "hiragana": "～を ください。",
+      "romaji": "~o kudasai.",
+      "meaning_zh": "請給我～。",
+      "meaning_vi": "Xin cho tôi ~ (dùng khi mua hàng, gọi món)",
+      "part_of_speech": "cụm cố định",
+      "example": "これをください。",
+      "example_reading": "これを ください。",
+      "translation": "Cho tôi lấy cái này.",
+      "memory_tip": "Mẫu câu mua sắm cơ bản nhất trong tiếng Nhật.",
+      "source_page": 51
+    },
+    {
+      "id": "L03-V047",
+      "word": "あのう～",
+      "hiragana": "あのう～",
+      "romaji": "anou~",
+      "meaning_zh": "請問～",
+      "meaning_vi": "à..., xin lỗi cho hỏi...",
+      "part_of_speech": "thán từ",
+      "example": "あのう、駅はどこですか。",
+      "example_reading": "あのう、えきは どこですか。",
+      "translation": "Xin lỗi cho hỏi, nhà ga ở đâu vậy ạ?",
+      "memory_tip": "Dùng để bắt chuyện lịch sự với người lạ.",
+      "source_page": 51
+    },
+    {
+      "id": "L03-V048",
+      "word": "ええ",
+      "hiragana": "ええ",
+      "romaji": "ee",
+      "meaning_zh": "嗯；是的（表示肯定）",
+      "meaning_vi": "ừ, vâng (biểu thị sự đồng ý)",
+      "part_of_speech": "thán từ",
+      "example": "ええ、そうです。",
+      "example_reading": "ええ、そうです。",
+      "translation": "Vâng, đúng vậy.",
+      "memory_tip": "Thân mật hơn はい một chút nhưng vẫn lịch sự.",
+      "source_page": 51
+    },
+    {
+      "id": "L03-V049",
+      "word": "～ね。",
+      "hiragana": "～ね。",
+      "romaji": "~ne.",
+      "meaning_zh": "～吧；～呢。（表示確認）",
+      "meaning_vi": "~ nhỉ / ~ nhé / ~ phải không (xác nhận, đồng cảm)",
+      "part_of_speech": "trợ từ cuối câu",
+      "example": "台湾のお茶ですね。",
+      "example_reading": "たいわんの おちゃですね。",
+      "translation": "Là trà Đài Loan nhỉ.",
+      "memory_tip": "Đặt cuối câu để xác nhận thông tin với người nghe.",
+      "source_page": 51
+    }
+  ],
+  "grammar": [
+    {
+      "id": "L03-G001",
+      "pattern": "ここ／そこ／あそこ は 〈場所〉です。",
+      "meaning": "Ở đây / Ở đó / Ở kia là [địa điểm].",
+      "structure": "ここ / そこ / あそこ + は + Danh từ địa điểm + です。",
+      "explanation": "Giới thiệu tên của một địa điểm dựa vào khoảng cách với người nói và người nghe.",
+      "examples": [
+        {
+          "ja": "ここは致理科技大学です。",
+          "hiragana": "ここは ちりかぎだいがくです。",
+          "romaji": "Koko wa Chiri Kagi Daigaku desu.",
+          "vi": "Đây là Đại học Khoa học Kỹ thuật Trí Lý."
+        },
+        {
+          "ja": "そこは学生寮です。",
+          "hiragana": "そこは がくせいりょうです。",
+          "romaji": "Soko wa gakuseiryou desu.",
+          "vi": "Chỗ đó là ký túc xá sinh viên."
+        }
+      ],
+      "common_mistakes": [
+        "Dùng これ/それ/あれ thay cho ここ/そこ/あそこ khi chỉ địa điểm."
+      ]
+    },
+    {
+      "id": "L03-G002",
+      "pattern": "〈場所・物・人〉は ここ／そこ／あそこ です。",
+      "meaning": "[Địa điểm / Đồ vật / Người] ở đây / ở đó / ở kia.",
+      "structure": "Danh từ + は + ここ / そこ / あそこ + です。",
+      "explanation": "Nói rõ vị trí của một địa điểm, đồ vật hoặc người nào đó. Câu hỏi dùng どこですか hoặc どちらですか (lịch sự).",
+      "examples": [
+        {
+          "ja": "トイレはあそこです。",
+          "hiragana": "といれは あそこです。",
+          "romaji": "Toire wa asoko desu.",
+          "vi": "Nhà vệ sinh ở đằng kia."
+        },
+        {
+          "ja": "駅はどこですか。",
+          "hiragana": "えきは どこですか。",
+          "romaji": "Eki wa doko desu ka.",
+          "vi": "Nhà ga ở đâu vậy?"
+        },
+        {
+          "ja": "事務室は何階ですか。",
+          "hiragana": "じむしつは なんがいですか。",
+          "romaji": "Jimushitsu wa nangai desu ka.",
+          "vi": "Văn phòng ở tầng mấy vậy?"
+        }
+      ],
+      "common_mistakes": [
+        "Đọc sai 何階 thành なんか (đúng phải là なんがい)."
+      ]
+    },
+    {
+      "id": "L03-G003",
+      "pattern": "～は こちら／そちら／あちら です。",
+      "meaning": "~ ở phía này / phía đó / phía kia (lịch sự).",
+      "structure": "Danh từ + は + こちら / そちら / あちら + です。",
+      "explanation": "Cách nói lịch sự của ここ/そこ/あそこ, thường dùng khi chỉ đường, tiếp khách hoặc trong môi trường trường học, công sở. Ngoài ra こちらは～さんです dùng để giới thiệu người.",
+      "examples": [
+        {
+          "ja": "すみません。受付はどちらですか。— そちらです。",
+          "hiragana": "すみません。うけつけは どちらですか。— そちらです。",
+          "romaji": "Sumimasen. Uketsuke wa dochira desu ka. — Sochira desu.",
+          "vi": "Xin lỗi, quầy lễ tân ở phía nào vậy? — Ở phía đó ạ."
+        },
+        {
+          "ja": "こちらは留学生の田中さんです。",
+          "hiragana": "こちらは りゅうがくせいの たなかさんです。",
+          "romaji": "Kochira wa ryuugakusei no Tanaka-san desu.",
+          "vi": "Đây là bạn Tanaka, du học sinh."
+        }
+      ],
+      "common_mistakes": [
+        "Dùng どこですか khi nói với người lớn tuổi hoặc nhân viên lễ tân thay vì dùng どちらですか cho lịch sự."
+      ]
+    },
+    {
+      "id": "L03-G004",
+      "pattern": "これ／それ／あれ は 〈産地／ブランド〉の 〈物〉です。",
+      "meaning": "Cái này / Cái đó / Cái kia là [đồ vật] của [nơi sản xuất / thương hiệu].",
+      "structure": "これ/それ/あれ + は + N (quốc gia/thương hiệu) + の + N (đồ vật) + です。",
+      "explanation": "Diễn đạt xuất xứ hoặc thương hiệu của một sản phẩm. Khi hỏi xuất xứ/thương hiệu, dùng nghi vấn từ どこの.",
+      "examples": [
+        {
+          "ja": "それはどこのお茶ですか。— 台湾のお茶です。",
+          "hiragana": "それは どこの おちゃですか。— たいわんの おちゃです。",
+          "romaji": "Sore wa doko no ocha desu ka. — Taiwan no ocha desu.",
+          "vi": "Đó là trà của nước nào vậy? — Là trà Đài Loan."
+        },
+        {
+          "ja": "それはスイスの時計です。",
+          "hiragana": "それは すいすの とけいです。",
+          "romaji": "Sore wa Suisu no tokei desu.",
+          "vi": "Đó là đồng hồ Thụy Sĩ."
+        }
+      ],
+      "common_mistakes": [
+        "Quên trợ từ の sau どこ (sai: どこお茶ですか → đúng: どこのお茶ですか)."
+      ]
+    },
+    {
+      "id": "L03-G005",
+      "pattern": "これは いくらですか。— ～元／～円です。",
+      "meaning": "Cái này bao nhiêu tiền? — Là ~ tệ / ~ yên.",
+      "structure": "Danh từ / これ + は + いくらですか。",
+      "explanation": "Mẫu câu hỏi giá tiền của đồ vật và cách trả lời với đơn vị tiền tệ (元: げん, 円: えん).",
+      "examples": [
+        {
+          "ja": "これはいくらですか。— 320元です。",
+          "hiragana": "これは いくらですか。— さんびゃくにじゅうげんです。",
+          "romaji": "Kore wa ikura desu ka. — Sanbyaku-nijuu-gen desu.",
+          "vi": "Cái này bao nhiêu tiền? — 320 Đài tệ."
+        }
+      ],
+      "common_mistakes": [
+        "Đọc sai âm biến của hàng trăm: 300 là さんびゃく (không phải さんひゃく)."
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "L03-D001",
+      "title": "文型練習 3 (Trang 57): Hỏi đường lịch sự",
+      "lines": [
+        {
+          "speaker": "A",
+          "line": "すみません。受付はどちらですか。",
+          "hiragana": "すみません。うけつけは どちらですか。",
+          "romaji": "Sumimasen. Uketsuke wa dochira desu ka.",
+          "translation": "Xin lỗi, quầy lễ tân ở phía nào vậy ạ?"
+        },
+        {
+          "speaker": "B",
+          "line": "そちらです。",
+          "hiragana": "そちらです。",
+          "romaji": "Sochira desu.",
+          "translation": "Ở phía đó ạ."
+        }
+      ]
+    },
+    {
+      "id": "L03-D002",
+      "title": "文型練習 4 (Trang 57): Hỏi xuất xứ / thương hiệu",
+      "lines": [
+        {
+          "speaker": "A",
+          "line": "それはどこのお茶ですか。",
+          "hiragana": "それは どこの おちゃですか。",
+          "romaji": "Sore wa doko no ocha desu ka.",
+          "translation": "Đó là trà của nơi nào vậy?"
+        },
+        {
+          "speaker": "B",
+          "line": "台湾のお茶です。",
+          "hiragana": "たいわんの おちゃです。",
+          "romaji": "Taiwan no ocha desu.",
+          "translation": "Là trà của Đài Loan."
+        }
+      ]
+    }
+  ],
+  "reading_passages": [
+    {
+      "id": "L03-R001",
+      "title": "本文 (Trang 53): 致理科技大学",
+      "source_page": 53,
+      "sentences": [
+        {
+          "ja": "ここは致理科技大学です。",
+          "hiragana": "ここは ちりかぎだいがくです。",
+          "romaji": "Koko wa Chiri Kagi Daigaku desu.",
+          "translation": "Đây là Đại học Khoa học Kỹ thuật Trí Lý."
+        },
+        {
+          "ja": "事務室はそちらです。",
+          "hiragana": "じむしつは そちらです。",
+          "romaji": "Jimushitsu wa sochira desu.",
+          "translation": "Văn phòng ở phía đó."
+        },
+        {
+          "ja": "教室はあちらです。",
+          "hiragana": "きょうしつは あちらです。",
+          "romaji": "Kyoushitsu wa achira desu.",
+          "translation": "Phòng học ở phía kia."
+        },
+        {
+          "ja": "この建物は図書館です。",
+          "hiragana": "この たてものは としょかんです。",
+          "romaji": "Kono tatemono wa toshokan desu.",
+          "translation": "Tòa nhà này là thư viện."
+        },
+        {
+          "ja": "受付のカウンターは2階です。",
+          "hiragana": "うけつけの かうんたーは にかいです。",
+          "romaji": "Uketsuke no kauntaa wa nikai desu.",
+          "translation": "Quầy lễ tân ở tầng 2."
+        },
+        {
+          "ja": "日本語の雑誌はこちらです。",
+          "hiragana": "にほんごの ざっしは こちらです。",
+          "romaji": "Nihongo no zasshi wa kochira desu.",
+          "translation": "Tạp chí tiếng Nhật ở phía này."
+        },
+        {
+          "ja": "パソコンはそちらです。",
+          "hiragana": "ぱそこんは そちらです。",
+          "romaji": "Pasokon wa sochira desu.",
+          "translation": "Máy tính ở phía đó."
+        },
+        {
+          "ja": "研究室はあちらです。",
+          "hiragana": "けんきゅうしつは あちらです。",
+          "romaji": "Kenkyuushitsu wa achira desu.",
+          "translation": "Phòng nghiên cứu ở phía kia."
+        },
+        {
+          "ja": "お手洗いは2階と3階です。",
+          "hiragana": "おてあらいは にかいと さんがいです。",
+          "romaji": "Otearai wa nikai to sangai desu.",
+          "translation": "Nhà vệ sinh ở tầng 2 và tầng 3."
+        }
+      ]
+    }
+  ],
+  "writing_characters": [
+    {
+      "character": "図書館",
+      "reading": "としょかん",
+      "meaning_vi": "thư viện"
+    },
+    {
+      "character": "教室",
+      "reading": "きょうしつ",
+      "meaning_vi": "phòng học"
+    },
+    {
+      "character": "事務室",
+      "reading": "じむしつ",
+      "meaning_vi": "văn phòng"
+    },
+    {
+      "character": "研究室",
+      "reading": "けんきゅうしつ",
+      "meaning_vi": "phòng nghiên cứu"
+    },
+    {
+      "character": "学生寮",
+      "reading": "がくせいりょう",
+      "meaning_vi": "ký túc xá sinh viên"
+    },
+    {
+      "character": "建物",
+      "reading": "たてもの",
+      "meaning_vi": "tòa nhà"
+    },
+    {
+      "character": "受付",
+      "reading": "うけつけ",
+      "meaning_vi": "quầy lễ tân"
+    },
+    {
+      "character": "時計",
+      "reading": "とけい",
+      "meaning_vi": "đồng hồ"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L03-E001",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 1-① (Trang 56): Tạo câu theo mẫu ここ／そこ／あそこ は 〈場所〉です。 Từ gợi ý: ここ・新北市",
+      "audio_text": "ここは新北市です。",
+      "target_text": "ここは新北市です。",
+      "options": [],
+      "correct_answer": "ここは新北市です。",
+      "accepted_answers": [
+        "ここは新北市です",
+        "ここは しんほくしです。"
+      ],
+      "explanation_vi": "新北市 (しんほくし - Thành phố Tân Bắc). Cả câu: Đây là thành phố Tân Bắc.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 56
+    },
+    {
+      "id": "L03-E002",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 1-② (Trang 56): Tạo câu theo mẫu ここ／そこ／あそこ は 〈場所〉です。 Từ gợi ý: そこ・学生寮",
+      "audio_text": "そこは学生寮です。",
+      "target_text": "そこは学生寮です。",
+      "options": [],
+      "correct_answer": "そこは学生寮です。",
+      "accepted_answers": [
+        "そこは学生寮です",
+        "そこは がくせいりょうです。"
+      ],
+      "explanation_vi": "Chỗ đó là ký túc xá sinh viên.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 56
+    },
+    {
+      "id": "L03-E003",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 1-③ (Trang 56): Tạo câu theo mẫu ここ／そこ／あそこ は 〈場所〉です。 Từ gợi ý: あそこ・テニスコート",
+      "audio_text": "あそこはテニスコートです。",
+      "target_text": "あそこはテニスコートです。",
+      "options": [],
+      "correct_answer": "あそこはテニスコートです。",
+      "accepted_answers": [
+        "あそこはテニスコートです",
+        "あそこは てにすこーとです。"
+      ],
+      "explanation_vi": "Đằng kia là sân tennis.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 56
+    },
+    {
+      "id": "L03-E004",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 2-① (Trang 56): Tạo câu theo mẫu 〈場所・物・人〉は ここ／そこ／あそこ です。 Từ gợi ý: 教室・ここ",
+      "audio_text": "教室はここです。",
+      "target_text": "教室はここです。",
+      "options": [],
+      "correct_answer": "教室はここです。",
+      "accepted_answers": [
+        "教室はここです",
+        "きょうしつは ここです。"
+      ],
+      "explanation_vi": "Phòng học ở ngay đây.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 56
+    },
+    {
+      "id": "L03-E005",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 2-② (Trang 56): Tạo câu theo mẫu 〈場所・物・人〉は ここ／そこ／あそこ です。 Từ gợi ý: 眼鏡・そこ",
+      "audio_text": "眼鏡はそこです。",
+      "target_text": "眼鏡はそこです。",
+      "options": [],
+      "correct_answer": "眼鏡はそこです。",
+      "accepted_answers": [
+        "眼鏡はそこです",
+        "めがねは そこです。"
+      ],
+      "explanation_vi": "Cặp kính ở chỗ đó.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 56
+    },
+    {
+      "id": "L03-E006",
+      "skill": "grammar",
+      "type": "sentence_formation",
+      "question": "文型練習 2-③ (Trang 56): Tạo câu theo mẫu 〈場所・物・人〉は ここ／そこ／あそこ です。 Từ gợi ý: 田中さん・あそこ",
+      "audio_text": "田中さんはあそこです。",
+      "target_text": "田中さんはあそこです。",
+      "options": [],
+      "correct_answer": "田中さんはあそこです。",
+      "accepted_answers": [
+        "田中さんはあそこです",
+        "たなかさんは あそこです。"
+      ],
+      "explanation_vi": "Bạn Tanaka ở đằng kia.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 56
+    },
+    {
+      "id": "L03-E007",
+      "skill": "grammar",
+      "type": "dialogue_formation",
+      "question": "文型練習 3-① (Trang 57): Hoàn thành hội thoại hỏi và chỉ vị trí lịch sự. Từ gợi ý: 事務室・こちら",
+      "audio_text": "すみません。事務室はどちらですか。こちらです。",
+      "target_text": "A：すみません。事務室はどちらですか。 B：こちらです。",
+      "options": [],
+      "correct_answer": "A：すみません。事務室はどちらですか。 B：こちらです。",
+      "accepted_answers": [
+        "A:すみません。事務室はどちらですか。 B:こちらです。"
+      ],
+      "explanation_vi": "Dùng すみません。～はどちらですか để hỏi lịch sự và trả lời こちらです.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 57
+    },
+    {
+      "id": "L03-E008",
+      "skill": "grammar",
+      "type": "dialogue_formation",
+      "question": "文型練習 3-② (Trang 57): Hoàn thành hội thoại hỏi và chỉ vị trí lịch sự. Từ gợi ý: エレベーター・そちら",
+      "audio_text": "すみません。エレベーターはどちらですか。そちらです。",
+      "target_text": "A：すみません。エレベーターはどちらですか。 B：そちらです。",
+      "options": [],
+      "correct_answer": "A：すみません。エレベーターはどちらですか。 B：そちらです。",
+      "accepted_answers": [
+        "A:すみません。エレベーターはどちらですか。 B:そちらです。"
+      ],
+      "explanation_vi": "Xin lỗi, thang máy ở phía nào ạ? — Ở phía đó ạ.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 57
+    },
+    {
+      "id": "L03-E009",
+      "skill": "grammar",
+      "type": "dialogue_formation",
+      "question": "文型練習 3-③ (Trang 57): Hoàn thành hội thoại hỏi và chỉ vị trí lịch sự. Từ gợi ý: 学生寮・あちら",
+      "audio_text": "すみません。学生寮はどちらですか。あちらです。",
+      "target_text": "A：すみません。学生寮はどちらですか。 B：あちらです。",
+      "options": [],
+      "correct_answer": "A：すみません。学生寮はどちらですか。 B：あちらです。",
+      "accepted_answers": [
+        "A:すみません。学生寮はどちらですか。 B:あちらです。"
+      ],
+      "explanation_vi": "Xin lỗi, ký túc xá sinh viên ở phía nào ạ? — Ở phía kia ạ.",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 57
+    },
+    {
+      "id": "L03-E010",
+      "skill": "grammar",
+      "type": "dialogue_formation",
+      "question": "文型練習 4-① (Trang 57): Hoàn thành hội thoại hỏi thương hiệu/xuất xứ. Từ gợi ý: バッグ・シャネル",
+      "audio_text": "それはどこのバッグですか。シャネルのバッグです。",
+      "target_text": "A：それはどこのバッグですか。 B：シャネルのバッグです。",
+      "options": [],
+      "correct_answer": "A：それはどこのバッグですか。 B：シャネルのバッグです。",
+      "accepted_answers": [
+        "A:それはどこのバッグですか。 B:シャネルのバッグです。"
+      ],
+      "explanation_vi": "Đó là túi xách của hãng nào vậy? — Là túi xách của Chanel.",
+      "difficulty": 2,
+      "source": "textbook",
+      "source_page": 57
+    },
+    {
+      "id": "L03-E011",
+      "skill": "grammar",
+      "type": "dialogue_formation",
+      "question": "文型練習 4-② (Trang 57): Hoàn thành hội thoại hỏi thương hiệu/xuất xứ. Từ gợi ý: チョコ・フランス",
+      "audio_text": "それはどこのチョコですか。フランスのチョコです。",
+      "target_text": "A：それはどこのチョコですか。 B：フランスのチョコです。",
+      "options": [],
+      "correct_answer": "A：それはどこのチョコですか。 B：フランスのチョコです。",
+      "accepted_answers": [
+        "A:それはどこのチョコですか。 B:フランスのチョコです。"
+      ],
+      "explanation_vi": "Đó là sô-cô-la của nước nào vậy? — Là sô-cô-la của Pháp.",
+      "difficulty": 2,
+      "source": "textbook",
+      "source_page": 57
+    },
+    {
+      "id": "L03-E012",
+      "skill": "grammar",
+      "type": "dialogue_formation",
+      "question": "文型練習 4-③ (Trang 57): Hoàn thành hội thoại hỏi thương hiệu/xuất xứ. Từ gợi ý: 時計・スイス",
+      "audio_text": "それはどこの時計ですか。スイスの時計です。",
+      "target_text": "A：それはどこの時計ですか。 B：スイスの時計です。",
+      "options": [],
+      "correct_answer": "A：それはどこの時計ですか。 B：スイスの時計です。",
+      "accepted_answers": [
+        "A:それはどこの時計ですか。 B:スイスの時計です。"
+      ],
+      "explanation_vi": "Đó là đồng hồ của nước nào vậy? — Là đồng hồ của Thụy Sĩ.",
+      "difficulty": 2,
+      "source": "textbook",
+      "source_page": 57
+    },
+    {
+      "id": "L03-E013",
+      "skill": "listening",
+      "type": "multiple_choice",
+      "question": "Nghe đoạn âm thanh và cho biết nhà vệ sinh nằm ở tầng mấy:",
+      "audio_text": "お手洗いは2階と3階です。",
+      "target_text": "お手洗いは2階と3階です。",
+      "options": [
+        "Tầng 1 và tầng 2",
+        "Tầng 2 và tầng 3",
+        "Chỉ ở tầng 2",
+        "Chỉ ở tầng 3"
+      ],
+      "correct_answer": "Tầng 2 và tầng 3",
+      "accepted_answers": [
+        "Tầng 2 và tầng 3"
+      ],
+      "explanation_vi": "2階 (にかい - tầng 2) と (và) 3階 (さんがい - tầng 3).",
+      "difficulty": 1,
+      "source": "ai_generated",
+      "source_page": 53
+    },
+    {
+      "id": "L03-E014",
+      "skill": "speaking",
+      "type": "read_aloud",
+      "question": "Đọc to câu hỏi giá tiền và câu trả lời sau:",
+      "audio_text": "これはいくらですか。320元です。",
+      "target_text": "これはいくらですか。320元です。",
+      "options": [],
+      "correct_answer": "これはいくらですか。320元です。",
+      "accepted_answers": [
+        "これはいくらですか さんびゃくにじゅうげんです"
+      ],
+      "explanation_vi": "Chú ý phát âm 320元 là さんびゃくにじゅうげん (sanbyaku-nijuu-gen).",
+      "difficulty": 2,
+      "source": "ai_generated",
+      "source_page": 52
+    },
+    {
+      "id": "L03-E015",
+      "skill": "reading",
+      "type": "multiple_choice",
+      "question": "Dựa vào bài đọc 本文 (trang 53), quầy lễ tân (受付のカウンター) nằm ở đâu?",
+      "audio_text": "受付のカウンターは2階です。",
+      "target_text": "Tầng 2",
+      "options": [
+        "Tầng 1",
+        "Tầng 2",
+        "Tầng 3",
+        "Trong phòng nghiên cứu"
+      ],
+      "correct_answer": "Tầng 2",
+      "accepted_answers": [
+        "Tầng 2"
+      ],
+      "explanation_vi": "Bài đọc ghi rõ: 「受付のカウンターは2階です。」 (Quầy lễ tân ở tầng 2).",
+      "difficulty": 1,
+      "source": "ai_generated",
+      "source_page": 53
+    },
+    {
+      "id": "L03-E016",
+      "skill": "writing",
+      "type": "dictation",
+      "question": "Nghe và viết lại câu tiếng Nhật:",
+      "audio_text": "この建物は図書館です。",
+      "target_text": "この建物は図書館です。",
+      "options": [],
+      "correct_answer": "この建物は図書館です。",
+      "accepted_answers": [
+        "このたてものはとしょかんです",
+        "この建物は図書館です"
+      ],
+      "explanation_vi": "建物 (たてもの - tòa nhà), 図書館 (としょかん - thư viện).",
+      "difficulty": 2,
+      "source": "ai_generated",
+      "source_page": 53
+    },
+    {
+      "id": "L03-E017",
+      "skill": "vocabulary",
+      "type": "multiple_choice",
+      "question": "Từ 「パイナップルケーキ」 có nghĩa là gì?",
+      "audio_text": "パイナップルケーキ",
+      "target_text": "Bánh dứa",
+      "options": [
+        "Bánh ngọt sô-cô-la",
+        "Bánh dứa",
+        "Rượu vang",
+        "Quầy bán hàng"
+      ],
+      "correct_answer": "Bánh dứa",
+      "accepted_answers": [
+        "Bánh dứa"
+      ],
+      "explanation_vi": "パイナップルケーキ (pineapple cake / 鳳梨酥) là món bánh dứa nổi tiếng của Đài Loan.",
+      "difficulty": 1,
+      "source": "ai_generated",
+      "source_page": 51
+    },
+    {
+      "id": "L03-E018",
+      "skill": "review",
+      "type": "multiple_choice",
+      "question": "Điền từ đúng vào chỗ trống: 「それは（　　）の時計ですか。」—「スイスの時計です。」",
+      "audio_text": "それはどこの時計ですか。",
+      "target_text": "どこ",
+      "options": [
+        "だれ",
+        "なん",
+        "どこ",
+        "いくら"
+      ],
+      "correct_answer": "どこ",
+      "accepted_answers": [
+        "どこ"
+      ],
+      "explanation_vi": "Hỏi xuất xứ/quốc gia của sản phẩm dùng どこの〈物〉ですか.",
+      "difficulty": 2,
+      "source": "ai_generated",
+      "source_page": 57
+    },
+    {
+      "id": "L03-E019",
+      "skill": "grammar",
+      "type": "fill_in_the_blank",
+      "question": "宿題 1 (Trang 59): Chọn từ thích hợp trong khung [どれ, どちら, どこ, 何階, どの, 何, 誰, 何歳, いくら] điền vào chỗ trống:\nA：すみません。トイレは（　　）ですか。\nB：あちらです。",
+      "audio_text": "すみません。トイレはどちらですか。あちらです。",
+      "target_text": "どちら",
+      "options": [
+        "どれ",
+        "どちら",
+        "どこ",
+        "何階",
+        "どの",
+        "何",
+        "誰",
+        "何歳",
+        "いくら"
+      ],
+      "correct_answer": "どちら",
+      "accepted_answers": [
+        "どちら",
+        "どこ"
+      ],
+      "explanation_vi": "B trả lời 'あちらです' (ở phía kia - lịch sự), nên câu hỏi tương ứng là 'どちらですか' (ở phía nào ạ?).",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 59
+    },
+    {
+      "id": "L03-E020",
+      "skill": "grammar",
+      "type": "fill_in_the_blank",
+      "question": "宿題 2 (Trang 59): Chọn từ thích hợp điền vào chỗ trống:\nA：王さんは（　　）ですか。\nB：2階の教室です。",
+      "audio_text": "王さんはどこですか。2階の教室です。",
+      "target_text": "どこ",
+      "options": [
+        "どれ",
+        "どちら",
+        "どこ",
+        "何階",
+        "どの",
+        "何",
+        "誰",
+        "何歳",
+        "いくら"
+      ],
+      "correct_answer": "どこ",
+      "accepted_answers": [
+        "どこ",
+        "どちら"
+      ],
+      "explanation_vi": "B trả lời địa điểm cụ thể là '2階の教室です' (ở phòng học tầng 2), nên phải hỏi bằng 'どこ' (ở đâu), không dùng '何階' (tầng mấy).",
+      "difficulty": 2,
+      "source": "textbook",
+      "source_page": 59
+    },
+    {
+      "id": "L03-E021",
+      "skill": "grammar",
+      "type": "fill_in_the_blank",
+      "question": "宿題 3 (Trang 59): Chọn từ thích hợp điền vào chỗ trống:\nA：王さんは（　　）ですか。\nB：二十歳です。",
+      "audio_text": "王さんは何歳ですか。二十歳です。",
+      "target_text": "何歳",
+      "options": [
+        "どれ",
+        "どちら",
+        "どこ",
+        "何階",
+        "どの",
+        "何",
+        "誰",
+        "何歳",
+        "いくら"
+      ],
+      "correct_answer": "何歳",
+      "accepted_answers": [
+        "何歳",
+        "なんさい"
+      ],
+      "explanation_vi": "B trả lời '二十歳です' (はたち - 20 tuổi), nên câu hỏi là '何歳' (bao nhiêu tuổi).",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 59
+    },
+    {
+      "id": "L03-E022",
+      "skill": "grammar",
+      "type": "fill_in_the_blank",
+      "question": "宿題 4 (Trang 59): Chọn từ thích hợp điền vào chỗ trống:\nA：応用日本語学科の事務室は（　　）ですか。\nB：5階です。",
+      "audio_text": "応用日本語学科の事務室は何階ですか。5階です。",
+      "target_text": "何階",
+      "options": [
+        "どれ",
+        "どちら",
+        "どこ",
+        "何階",
+        "どの",
+        "何",
+        "誰",
+        "何歳",
+        "いくら"
+      ],
+      "correct_answer": "何階",
+      "accepted_answers": [
+        "何階",
+        "なんがい"
+      ],
+      "explanation_vi": "B trả lời '5階です' (tầng 5), nên câu hỏi là '何階' (tầng mấy).",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 59
+    },
+    {
+      "id": "L03-E023",
+      "skill": "grammar",
+      "type": "fill_in_the_blank",
+      "question": "宿題 5 (Trang 59): Chọn từ thích hợp điền vào chỗ trống:\nA：お国は（　　）ですか。\nB：アメリカです。",
+      "audio_text": "お国はどちらですか。アメリカです。",
+      "target_text": "どちら",
+      "options": [
+        "どれ",
+        "どちら",
+        "どこ",
+        "何階",
+        "どの",
+        "何",
+        "誰",
+        "何歳",
+        "いくら"
+      ],
+      "correct_answer": "どちら",
+      "accepted_answers": [
+        "どちら"
+      ],
+      "explanation_vi": "Mẫu câu lịch sự hỏi quê quán/quốc tịch: 'お国はどちらですか' (Đất nước của anh/chị ở đâu ạ?).",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 59
+    },
+    {
+      "id": "L03-E024",
+      "skill": "grammar",
+      "type": "fill_in_the_blank",
+      "question": "宿題 6 (Trang 59): Chọn từ thích hợp điền vào chỗ trống:\nA：これは（　　）の自転車ですか。\nB：台湾のです。",
+      "audio_text": "これはどこの自転車ですか。台湾のです。",
+      "target_text": "どこ",
+      "options": [
+        "どれ",
+        "どちら",
+        "どこ",
+        "何階",
+        "どの",
+        "何",
+        "誰",
+        "何歳",
+        "いくら"
+      ],
+      "correct_answer": "どこ",
+      "accepted_answers": [
+        "どこ"
+      ],
+      "explanation_vi": "Hỏi xuất xứ sản phẩm dùng 'どこの〈物〉ですか' (Xe đạp của nước nào?).",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 59
+    },
+    {
+      "id": "L03-E025",
+      "skill": "grammar",
+      "type": "fill_in_the_blank",
+      "question": "宿題 7 (Trang 59): Chọn từ thích hợp điền vào chỗ trống:\nA：この自転車は（　　）ですか。\nB：9,000元です。",
+      "audio_text": "この自転車はいくらですか。9000元です。",
+      "target_text": "いくら",
+      "options": [
+        "どれ",
+        "どちら",
+        "どこ",
+        "何階",
+        "どの",
+        "何",
+        "誰",
+        "何歳",
+        "いくら"
+      ],
+      "correct_answer": "いくら",
+      "accepted_answers": [
+        "いくら"
+      ],
+      "explanation_vi": "B trả lời giá tiền '9,000元です' (きゅうせんげん - 9.000 Đài tệ), nên câu hỏi là 'いくら' (bao nhiêu tiền).",
+      "difficulty": 1,
+      "source": "textbook",
+      "source_page": 59
+    }
+  ],
+  "missing": [
+    54,
+    55,
+    58
+  ]
+}
